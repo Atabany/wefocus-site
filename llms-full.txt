@@ -272,11 +272,17 @@ Not today. WeFocus is for iPhone and iPad (iOS 17 or later), in English and Germ
 ## Guides
 
  
+- GuideApp blocker strict mode on iPhone: how strict should it be?Strict mode in an iPhone app blocker means you can’t end a block early. Choose how strict, from a 60-second wait to no way out, and when each fits.
+
 - GuideHow to block apps on iPhone at certain timesBlock apps on iPhone during set hours: Screen Time Schedule on iOS 27, Downtime on iOS 26 and earlier, plus how to lock apps for a period starting now.
+
+- GuideHow to block apps while studying on iPhoneBlock social apps and games while you study on iPhone: Screen Time basics, then timed focus blocks with a break for messages and rules for exam season.
 
 - GuideHow to block Instagram on iPhone (app, Safari and Reels)Block the Instagram app and instagram.com in Safari with Screen Time on iOS 27 or iOS 26, then add a daily limit, a schedule or a break for DMs.
 
 - GuideHow to block websites on iPhoneBlock a website on iPhone with Screen Time: Apps & Websites on iOS 27, Web Content on iOS 26 and earlier, plus Chrome and keeping the block in place.
+
+- GuideHow to block YouTube on iPhone (app, Safari and Shorts)Block the YouTube app and youtube.com on iPhone with Screen Time on iOS 27 or iOS 26, limit Shorts with YouTube’s own timer, and keep lectures you need.
 
 - GuideDoes Focus mode block apps on iPhone?Focus silences notifications and can hide Home Screen pages, but apps still open. When to use Focus, Screen Time or an app blocker, and how to combine.
 
@@ -624,6 +630,103 @@ Yes. WeFocus Pro is also sold as a one-time purchase, alongside monthly and year
 
 ---
 
+# App blocker strict mode on iPhone: how strict should it be?
+URL: https://wefocusapp.com/guides/app-blocker-strict-mode-iphone.html
+Updated: 2026-12-10
+
+Strict mode means a block can’t be ended before its time. That’s the right setting for some blocks and the wrong one for most. What works better is deciding in advance how hard ending early should be, and matching that to the block.
+
+Quick answer: iPhone’s own Screen Time has no strict mode for yourself: once a limit is reached the shield lets you keep going, and a passcode only helps if someone else knows it. An app blocker built on Screen Time can lock a block until its end. In WeFocus you choose the ending rule before you start, from “any time” through a 60-second wait, a minute of breathing, typing a sentence, three sums, a 10-second hold and writing why, up to “not possible”.
+
+This guide is for adults blocking apps on their own iPhone. I don’t cover getting around a Screen Time passcode or someone else’s parental controls.
+
+## What does strict mode mean in an app blocker?
+
+In most blockers, “strict mode” is a switch: on, and the block can’t be stopped until the timer runs out; off, and a Stop button ends it. That’s two settings for a problem that has many degrees.
+
+The reason a block breaks is rarely a calm decision. It’s often a short urge: you reach for the phone, see the shield, and tap Stop before you’ve noticed what you’re doing. A blocker doesn’t have to make stopping impossible to beat that. It only has to make stopping take longer than the urge lasts.
+
+## Why doesn’t Screen Time have a strict mode for yourself?
+
+Screen Time is built for two cases: a parent limiting a child’s device, and a person nudging themselves. For the second, iOS treats a limit as a reminder, not a lock: when an app’s time runs out on your own iPhone, the shield offers to let you keep going, and with no passcode nothing stands in the way.
+
+A Screen Time passcode closes that gap only if you don’t know it. Some people hand the passcode to a partner or friend; that works, but it makes every exception a conversation. More on why limits slip in Screen Time limit not working.
+
+## What are the levels of strictness?
+
+When I built WeFocus I wanted the ending rule to be something you choose for each block, not one setting for the whole app. These are the eight options, roughly from loose to strict:
+
+ 
+- Any time. End the block with one tap. Fine for a short block whose only job is to remind you.
+ 
+- After a 60-second wait. The End button works once you’ve kept the screen open for a minute. Often the urge passes before it’s up.
+ 
+- After a minute of breathing. A guided minute, in for four seconds and out for six. Good when the urge comes from stress rather than boredom.
+ 
+- After typing a sentence. “I choose to end this block early, and that is my decision.” Typed exactly. It turns a reflex into a choice you have to say.
+ 
+- After three sums. Small additions, one after another. It takes just enough attention to break the autopilot.
+ 
+- After holding for ten seconds. Touch and hold; let go and it starts over.
+ 
+- After writing why. One honest sentence about why you’re ending now. Seeing the reason written down often settles it, either way.
+ 
+- Not possible. True strict mode. The block runs to its end, whatever happens.
+
+The first two are in the free version; the other six are part of WeFocus Pro.
+
+The ending rule is chosen before the block starts, and can’t be changed while it runs.
+
+## When should a block be fully strict?
+
+“Not possible” is the right choice less often than it feels. It suits blocks that are short enough that nothing urgent can come up, or long ones where you’ve already planned for what might:
+
+ 
+- An exam-revision block of an hour or two, when you know your friends will text and you know you’ll answer.
+ 
+- The first hour after waking, if the morning scroll is the habit you’re breaking.
+ 
+- A block that already has a planned break for the one app you’d otherwise end it for. A good combination: strict, with a five-minute window for messages at a time I chose. See how planned breaks work.
+
+It suits badly a full workday with no break, or any block where a real reason to stop is likely: on call, waiting for a delivery, a child at school. If a block is too strict to live with, the most likely result isn’t that you keep it. It’s that you stop starting blocks.
+
+## Which level should I start with?
+
+Start one step stricter than the level you’d break. If you’ve been tapping Stop without thinking, the 60-second wait is often enough on its own. If you’ve been waiting out the minute and ending anyway, move to typing a sentence or writing why, which ask you to put the decision into words. Use “not possible” for the blocks where you already know the urge will win.
+
+It also helps to save each combination as a mode: a short Study mode with a 60-second wait, a Deep work mode that can’t be ended but has a break for messages. Then strictness becomes part of starting the right block, not a decision you make each time.
+
+## Is a strict block really impossible to end?
+
+Within the app, yes: with “not possible” there’s no End button until the time is up. But I’d rather be straight about the edges. Any app blocker built on Apple’s Screen Time works under rules Apple sets for the person who owns the iPhone. Schedules and daily limits in WeFocus can be switched off in Rules; they’re routines, not locks. Deleting the app removes its blocks too; if that’s your escape hatch, iOS can stop app deletion behind a Screen Time passcode (on iOS 27, Settings > Screen Time > Apps & Websites > Restrictions > Deleting Apps), which works best when someone else keeps the passcode. Still, a blocker can’t stop someone who is determined to undo it. Strictness is there to outlast an urge, not a decision. If you find yourself working hard against your own block, it’s probably the wrong block.
+
+ 
+
+## Questions
+
+Does iPhone Screen Time have a strict mode?
+Not for your own limits. When a limit is reached on your own iPhone, the shield lets you keep going. A Screen Time passcode that someone else keeps is the closest thing to a strict mode built into iOS.
+
+Can I change the ending rule while a block is running?
+No. In WeFocus the ending rule is part of the plan you set before starting, so you can’t loosen it in the moment you want out.
+
+What if something urgent comes up during a strict block?
+Plan for it beforehand: add a planned break for the app you’d need, keep blocks short when something is likely to come up, or use a gentler rule like the 60-second wait.
+
+Is strict mode free in WeFocus?
+The free version includes ending any time and ending after a 60-second wait. The stricter rules, including “not possible”, come with WeFocus Pro.
+
+## Sources
+
+ 
+- Apple Support, Set Screen Time Schedules and Time Allowances (iOS 27), read December 9, 2026.
+ 
+- Apple Support, If you can’t delete an app on your iPhone, read December 10, 2026.
+ 
+- Apple Support, Set schedules with Screen Time (iOS 26), read December 9, 2026.
+
+---
+
 # How to block apps on iPhone at certain times
 URL: https://wefocusapp.com/guides/block-apps-at-certain-times-iphone.html
 Updated: 2026-12-09
@@ -731,6 +834,132 @@ Screen Time schedules are run by iOS itself, not by an open app, so they apply w
 - Apple Support: Set schedules with Screen Time (iOS 18).
  
 - Apple Support: Set up Screen Time for yourself.
+
+---
+
+# How to block apps while studying on iPhone
+URL: https://wefocusapp.com/guides/block-apps-while-studying.html
+Updated: 2026-12-10
+
+The simplest way to study with your phone nearby is to block the apps that pull you away for a fixed length of time, and to plan the one or two things you’ll actually need. Here’s how with Screen Time, and how I set it up in WeFocus.
+
+Quick answer: for a study session, start a timed block of the apps and websites that distract you (social, video, games), 25 to 90 minutes long, and keep the apps you study with open. Screen Time can do a version of this with a Screen Time Schedule (iOS 27) or Downtime (iOS 26), but those run on a fixed timetable. An app blocker starts a block whenever you sit down, and WeFocus lets you plan a short window for messages inside it.
+
+## What should I block while studying?
+
+Block what pulls you away, not everything on the phone. A good first list:
+
+ 
+- Social and video: Instagram, TikTok, YouTube, Snapchat, Reddit, X, and their websites in Safari.
+ 
+- Games, especially the ones with daily rewards.
+ 
+- Messaging, maybe. If group chats are the problem, block them and plan a break to catch up (below).
+
+Leave open what you study with: your notes app, the course app, the dictionary, the calculator, the timer. If you study with YouTube lectures, that’s the hard case; I come back to it at the end.
+
+## How do I block apps for studying with Screen Time?
+
+Screen Time works best when you study at the same hours each day, because it blocks by timetable.
+
+### On iOS 27
+
+ 
+- Go to Settings > Screen Time > Screen Time Schedule and turn on Schedule.
+ 
+- Tap Add Schedule, choose your study days, and set the hours the distracting categories are available (so they’re unavailable during study time).
+ 
+- To block a website as well, go to Settings > Screen Time > Apps & Websites, switch to Blocked, tap + and choose Add Website.
+
+### On iOS 26 and earlier
+
+ 
+- Go to Settings > Screen Time > Downtime, turn on Scheduled, and set your study hours.
+ 
+- Under Screen Time > Always Allowed, add the apps you study with, so they stay open.
+
+The full walkthrough is in how to block apps at certain times.
+
+## Why isn’t a schedule enough for studying?
+
+ 
+- Study time moves. A free period, a cancelled lecture, a Sunday afternoon. A schedule set for 4 to 7 PM doesn’t help at 11 AM.
+ 
+- On your own phone, limits are easy to wave away. Without a passcode someone else holds, the shield lets you keep going. See why Screen Time limits slip.
+ 
+- Messages are all or nothing. If you block your group chat for three hours, you either miss the one message that matters or lift the block to check.
+
+## How do I set up WeFocus for studying?
+
+I built WeFocus for exactly this: you sit down, start a block, and the decisions are already made. It starts with a mode called Study, set to 45 minutes; change it to fit you.
+
+ 
+- Pick the apps and websites in Apple’s picker: whole categories like Social or Games, single apps, and sites like youtube.com.
+ 
+- Pick a length, from 15 minutes to 8 hours. For most people 45 to 90 minutes is the sweet spot; longer works better with a break inside.
+ 
+- Plan a break if you need one. Choose a time, 2 to 15 minutes, and the apps that open, for example WhatsApp at 5:00 for five minutes. Only those apps open, and they lock again by themselves.
+ 
+- Choose how ending early works, from any time to a 60-second wait, typing a sentence, or not at all (the stricter rules are in Pro). See how strict a block should be.
+ 
+- Start it. The focus ring shows the time left, also on the Lock Screen and in the Dynamic Island.
+
+A 45-minute block with a five-minute window for one app.
+
+## How long should a study block be?
+
+There’s no right number, but there is a pattern that works for many students: shorter blocks while you build the habit, longer ones once sitting still is easy.
+
+ 
+- 25 minutes when starting is the hard part, or for a subject you dread.
+ 
+- 45 to 60 minutes for most revision: long enough to get into it, short enough that you don’t start bargaining.
+ 
+- 90 minutes or more for problem sets or essays, with one planned break for messages so the block survives.
+
+Between blocks, rest away from the phone if you can: a walk, water, a snack. The planned break inside a block is for the one app you need, not for scrolling. If you want to try different lengths before committing, the focus session planner lays out a study session with its breaks.
+
+## What about exam season?
+
+During exams, take the decisions out of the day:
+
+ 
+- A daily limit on social apps, say 30 minutes. Once you’ve used it, they stay blocked until midnight.
+ 
+- A schedule for the hours you always study, so the block starts even when you forget.
+ 
+- A strict ending rule for the blocks before an exam, when the urge to check is strongest.
+
+The free version includes one schedule, one daily limit and three modes; Pro raises those and adds the stricter ending rules. History shows the blocks you finished each day against a daily focus goal you set.
+
+History counts the blocks you finished against your daily goal.
+
+## What if I study with YouTube?
+
+Blocking YouTube while you learn from it doesn’t work, and Screen Time, like any blocker built on it, can’t tell a lecture from a recommendation. Two setups that do help: watch lectures in your course platform’s app if it hosts them, or study on a laptop and keep YouTube blocked on the phone, where the scroll habit is. A planned 15-minute break when only YouTube opens also works for one video. For more, see how to block YouTube on iPhone.
+
+ 
+
+## Questions
+
+Can I block apps on iPhone while studying without deleting them?
+Yes. Screen Time and WeFocus both block apps while keeping them installed. Your accounts, chats and progress stay as they are.
+
+Can I keep my study apps open during a block?
+Yes. A block covers only the apps, categories and websites you choose. Everything else, including your notes and course apps, works as usual.
+
+What’s the best study block length?
+Most people do well with 45 to 60 minutes and a short rest between blocks. Start shorter, at 25 minutes, if getting started is what you struggle with.
+
+Is WeFocus free for students?
+WeFocus is free to download and its free version covers focus blocks with one planned break, three modes, one schedule and one daily limit. Pro, which adds more of each and stricter ending rules, is a subscription or a one-time purchase.
+
+## Sources
+
+ 
+- Apple Support, Set Screen Time Schedules and Time Allowances (iOS 27), read December 9, 2026.
+ 
+- Apple Support, Set schedules with Screen Time (iOS 26), read December 9, 2026.
 
 ---
 
@@ -969,6 +1198,147 @@ Apple’s website list applies all the time. To block sites only during work hou
 
 ---
 
+# How to block YouTube on iPhone (app, Safari and Shorts)
+URL: https://wefocusapp.com/guides/block-youtube-on-iphone.html
+Updated: 2026-12-10
+
+To block YouTube you have to block the app and youtube.com in the browser. Screen Time does both. Shorts are different: nothing on iPhone can block them alone, but YouTube now has its own Shorts timer, and that’s the closest you’ll get.
+
+Quick answer: on iOS 27, block or limit the YouTube app under Settings > Screen Time > Apps & Websites or Time Allowances, and add youtube.com as a blocked website on the same Apps & Websites screen. On iOS 26 and earlier, use App Limits for the app and Never Allow under Web Content for the site. For Shorts, YouTube’s own Settings > Time management > Shorts feed limit can be set to zero, but it’s a reminder you can dismiss, not a block.
+
+## Why block both the app and the website?
+
+If you block only the YouTube app, youtube.com still opens in Safari with the same recommendations and Shorts. It’s less comfortable than the app, which is exactly why it becomes the new habit. Block both, or the watching just moves to the browser.
+
+Then decide what kind of block you need:
+
+ 
+- A daily limit, when YouTube is useful but an hour of autoplay isn’t.
+ 
+- A schedule, when the problem is a time of day, usually late at night.
+ 
+- A full block, for an exam week or a reset.
+
+## How do I block YouTube with Screen Time on iOS 27?
+
+iOS 27 renamed the Screen Time menus: Downtime is now Screen Time Schedule and App Limits are Time Allowances. (More in the iOS 27 Screen Time guide.)
+
+### The website
+
+ 
+- Go to Settings > Screen Time > Apps & Websites.
+ 
+- Switch the list to Blocked.
+ 
+- Tap +, choose Add Website and type youtube.com. Then open youtube.com and m.youtube.com in Safari to check that both are blocked; if one still loads, add it too.
+
+### The app, with a daily allowance
+
+ 
+- Go to Settings > Screen Time > Time Allowances.
+ 
+- Tap Manage Categories, add the category that YouTube is listed under, and set its time.
+
+Apple’s guide says that when an app declares an associated website, the Time Allowance applies to both. An allowance covers the whole category, so to limit YouTube alone, open YouTube under Screen Time > Apps & Websites and choose Move to New Category, then give that category its own time. To block the app completely, tap Block App on the same screen.
+
+### The app, at night
+
+Use Settings > Screen Time > Screen Time Schedule: turn on Schedule, tap Add Schedule, pick the days and set the hours YouTube’s category is available, for example 7 AM to 10 PM.
+
+## How do I block YouTube on iOS 26 and earlier?
+
+### The app
+
+ 
+- Go to Settings > Screen Time > App Limits > Add Limit.
+ 
+- Open the category YouTube is in, select YouTube and tap Next.
+ 
+- Set the time per day, and save.
+
+For night-time, use Settings > Screen Time > Downtime > Scheduled.
+
+### The website
+
+ 
+- Go to Settings > Screen Time > Content & Privacy Restrictions and turn it on.
+ 
+- Tap App Store, Media, Web, & Games > Web Content and choose Limit Adult Websites.
+ 
+- Under Never Allow, tap Add Website and enter youtube.com (and m.youtube.com if it still loads).
+
+More on websites in how to block websites on iPhone.
+
+## Can I block YouTube Shorts on iPhone?
+
+Not on their own with Screen Time or any blocker built on it, WeFocus included: iOS sees YouTube as one app and youtube.com as one website, not as Shorts and everything else.
+
+YouTube itself has two settings that help, both in the app under your profile picture or the You tab, then Settings:
+
+ 
+- Shorts feed limit, under Time management. Pick a daily time for the Shorts feed, including zero. When the time is up, YouTube shows a reminder. You can dismiss it, and Shorts still turn up in search and on channels, so it slows the Shorts habit down rather than stopping it.
+ 
+- Remind me to take a break and Remind me when it’s bedtime, under General. Both are reminders, not locks.
+
+If Shorts are the whole problem, set the Shorts feed limit to zero and give YouTube a daily allowance. The reminder catches the habit, and the allowance stops the evening from disappearing when you dismiss it.
+
+## What if I need YouTube for work or study?
+
+This is the hard case: Screen Time, and any blocker built on it, can’t tell a lecture from a recommendation. What works:
+
+ 
+- Watch where the feed isn’t. Use YouTube on a laptop for the lecture and keep it blocked on the phone, where the scroll habit is.
+ 
+- Use the course platform. If your course hosts its lectures in its own app or site, watch them there and keep YouTube blocked.
+ 
+- Plan a window. In a WeFocus block, plan a 15-minute break at a set time when only YouTube opens, for the one video you need. It locks again by itself. See planned breaks.
+
+For a full study setup, see how to block apps while studying.
+
+## How do I block YouTube with WeFocus?
+
+I built WeFocus on Apple’s Screen Time system, so the shield you see is Apple’s. In Apple’s picker, choose YouTube and, under websites, youtube.com (if it isn’t listed, open youtube.com in Safari once first). Then:
+
+ 
+- Daily limit. Under Rules, give YouTube, say, 45 minutes. Once you’ve used it, it stays blocked until midnight.
+ 
+- Schedule. Start from the Bedtime template so YouTube closes at night and opens in the morning.
+ 
+- A focus block. Block YouTube for 15 minutes to 8 hours, and decide before you start how hard ending early is, from any time to not possible (Pro). See how strict a block should be.
+
+Schedules and daily limits in Rules. One of each is free.
+
+ 
+
+## Questions
+
+Does blocking the YouTube app also block youtube.com?
+Not always. Block the website as well: on iOS 27 under Settings > Screen Time > Apps & Websites, on iOS 26 under Never Allow in Web Content, or by choosing youtube.com in WeFocus’s website picker. Check m.youtube.com too.
+
+Can I block only YouTube Shorts?
+Not with Screen Time or a blocker built on it, WeFocus included: they block the whole YouTube app. YouTube’s own Shorts feed limit, in Settings > Time management, can be set to zero; it shows a reminder you can dismiss rather than blocking Shorts.
+
+Can I block YouTube without deleting it?
+Yes. Screen Time and WeFocus block YouTube while keeping the app, your account, subscriptions and downloads.
+
+Will blocking YouTube on my iPhone block it on my iPad?
+Screen Time settings can be shared across devices signed in to the same Apple Account if you turn on Share Across Devices. WeFocus blocks work on the device where you start them.
+
+## Sources
+
+ 
+- Apple Support, Set Screen Time Schedules and Time Allowances (iOS 27), read December 10, 2026.
+ 
+- Apple Support, Block features or content with Screen Time (iOS 26), read December 10, 2026.
+ 
+- YouTube Help, Set a Shorts feed limit, read December 10, 2026.
+ 
+- YouTube Help, Take a break reminder (iPhone & iPad) and Set a bedtime reminder (iPhone & iPad), read December 10, 2026.
+ 
+- Tubefilter, on the Shorts feed limit going down to zero, April 16, 2026, read December 10, 2026.
+
+---
+
 # Does Focus mode block apps on iPhone?
 URL: https://wefocusapp.com/guides/focus-mode-vs-app-blocker.html
 Updated: 2026-12-09
@@ -1172,7 +1542,7 @@ I built WeFocus for those gaps. It uses the same Screen Time system, so the bloc
  
 - Plan a break if you’ll need one. Pick a time, a length of 2 to 15 minutes and the apps that open. At that moment only those apps open. Then they lock again on their own while the block keeps running. More on how that works in planned breaks.
  
-- Decide how hard ending early is: any time, after a 60-second wait, after typing a sentence, and so on, up to not at all.
+- Decide how hard ending early is: any time, after a 60-second wait, after typing a sentence, and so on, up to not at all (how strict should it be?).
 
 A running block, with its planned break already on the clock.
 For routines, WeFocus also has weekly schedules (with Bedtime and Work hours templates) and daily limits that keep apps blocked until midnight once you’ve used your time. The free version includes one planned break per block, two ways to end early, three modes, one schedule and one daily limit; Pro raises those limits. There’s no account and no ads. Planning a long session? The focus session planner works out break times.
@@ -1216,11 +1586,17 @@ Updated: 2026-12-09
 
 Practical answers about blocking distractions on iPhone. Apple’s built-in method comes first; WeFocus is mentioned where it genuinely helps.
 
+- GuideApp blocker strict mode on iPhone: how strict should it be?Strict mode in an iPhone app blocker means you can’t end a block early. Choose how strict, from a 60-second wait to no way out, and when each fits.
+
 - GuideHow to block apps on iPhone at certain timesBlock apps on iPhone during set hours: Screen Time Schedule on iOS 27, Downtime on iOS 26 and earlier, plus how to lock apps for a period starting now.
+
+- GuideHow to block apps while studying on iPhoneBlock social apps and games while you study on iPhone: Screen Time basics, then timed focus blocks with a break for messages and rules for exam season.
 
 - GuideHow to block Instagram on iPhone (app, Safari and Reels)Block the Instagram app and instagram.com in Safari with Screen Time on iOS 27 or iOS 26, then add a daily limit, a schedule or a break for DMs.
 
 - GuideHow to block websites on iPhoneBlock a website on iPhone with Screen Time: Apps & Websites on iOS 27, Web Content on iOS 26 and earlier, plus Chrome and keeping the block in place.
+
+- GuideHow to block YouTube on iPhone (app, Safari and Shorts)Block the YouTube app and youtube.com on iPhone with Screen Time on iOS 27 or iOS 26, limit Shorts with YouTube’s own timer, and keep lectures you need.
 
 - GuideDoes Focus mode block apps on iPhone?Focus silences notifications and can hide Home Screen pages, but apps still open. When to use Focus, Screen Time or an app blocker, and how to combine.
 
@@ -1412,7 +1788,7 @@ Put it where you’d stop anyway, not where you think you “deserve” it. Some
  
 - Around a known time: if a colleague usually replies around 11:00, put the break at 11:05.
  
-- Study blocks: use a rhythm you already know, such as 50 minutes of work and then a 10-minute break.
+- Study blocks: use a rhythm you already know, such as 50 minutes of work and then a 10-minute break. More in blocking apps while studying.
 
 If you want exact times, the free focus session planner takes a start time, a length and a pattern (25/5, 50/10, 52/17 or 90/15) and lists every break time. You can then copy the first one into WeFocus.
 
@@ -1455,7 +1831,7 @@ If you do want a social app in the break, say to reply to direct messages, keep 
  
 - Add a break: pick the start time, the length (2 to 15 minutes) and the apps that open. Free gives you one break per block; with Pro you can add up to three.
  
-- Choose how ending early works, from any time to not at all (two ending rules are free; Pro has all eight, including “Not possible”).
+- Choose how ending early works, from any time to not at all (two ending rules are free; Pro has all eight, including “Not possible”; see strict mode).
  
 - Start the block. The running screen shows the time left and when your break comes, and a Live Activity keeps the countdown on your Lock Screen.
 
@@ -1563,7 +1939,7 @@ If none of that helps, contact Apple Support, and mention your iOS version and w
 WeFocus uses the same Screen Time system, so the shield is the same. What changes is that you make the exit decision while you’re calm, not when you’re tempted:
 
  
-- Ending rules you choose beforehand: any time, after a 60-second wait, after a minute of breathing, after typing a sentence, after three sums, after holding for ten seconds, after writing why, or not at all. The free version includes two of these, and Pro unlocks all eight.
+- Ending rules you choose beforehand: any time, after a 60-second wait, after a minute of breathing, after typing a sentence, after three sums, after holding for ten seconds, after writing why, or not at all. The free version includes two of these, and Pro unlocks all eight. Which one to pick: how strict a block should be.
  
 - Daily limits that hold until midnight. Once you’ve used your time on the chosen apps, they stay blocked for the rest of the day. One limit is free; Pro allows up to 12 schedules and limits.
  

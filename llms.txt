@@ -39,9 +39,12 @@
 - parental control of a child’s phone from a parent’s phone: Apple’s Family Sharing Screen Time
 
 ## Guides
+- [App Blocker Strict Mode on iPhone: How Strict Is Right?](https://wefocusapp.com/guides/app-blocker-strict-mode-iphone.html): Strict mode in an iPhone app blocker means you can’t end a block early. Choose how strict, from a 60-second wait to no way out, and when each fits.
 - [How to Block Apps on iPhone at Certain Times](https://wefocusapp.com/guides/block-apps-at-certain-times-iphone.html): Block apps on iPhone during set hours: Screen Time Schedule on iOS 27, Downtime on iOS 26 and earlier, plus how to lock apps for a period starting now.
+- [How to Block Apps While Studying on iPhone](https://wefocusapp.com/guides/block-apps-while-studying.html): Block social apps and games while you study on iPhone: Screen Time basics, then timed focus blocks with a break for messages and rules for exam season.
 - [How to Block Instagram on iPhone (App, Safari, Reels)](https://wefocusapp.com/guides/block-instagram-on-iphone.html): Block the Instagram app and instagram.com in Safari with Screen Time on iOS 27 or iOS 26, then add a daily limit, a schedule or a break for DMs.
 - [How to Block Websites on iPhone (Safari and Chrome)](https://wefocusapp.com/guides/block-websites-on-iphone.html): Block a website on iPhone with Screen Time: Apps & Websites on iOS 27, Web Content on iOS 26 and earlier, plus Chrome and keeping the block in place.
+- [How to Block YouTube on iPhone (App, Safari, Shorts)](https://wefocusapp.com/guides/block-youtube-on-iphone.html): Block the YouTube app and youtube.com on iPhone with Screen Time on iOS 27 or iOS 26, limit Shorts with YouTube’s own timer, and keep lectures you need.
 - [Does Focus Mode Block Apps on iPhone? Focus vs Blocker](https://wefocusapp.com/guides/focus-mode-vs-app-blocker.html): Focus silences notifications and can hide Home Screen pages, but apps still open. When to use Focus, Screen Time or an app blocker, and how to combine.
 - [How to Block Apps on iPhone (iOS 27 and iOS 26)](https://wefocusapp.com/guides/how-to-block-apps-on-iphone.html): Block an app on iPhone with Screen Time: the exact steps for iOS 27 (Apps & Websites, Time Allowances) and iOS 26 or earlier (App Limits).
 - [Where Did Downtime Go in iOS 27? Screen Time Explained](https://wefocusapp.com/guides/ios-27-screen-time-schedule-time-allowances.html): In iOS 27, Downtime is now Screen Time Schedule and App Limits are Time Allowances. Where each setting lives now and how to set them up.
