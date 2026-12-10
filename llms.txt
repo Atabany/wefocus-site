@@ -64,6 +64,6 @@
 ## About and policies
 - [About WeFocus and Its Developer](https://wefocusapp.com/about.html): WeFocus is made by Mohamed Elatabany, an independent iOS developer. How the app is built, how these guides are written, and how to get in touch.
 - [WeFocus Fact Sheet for Press and Reviewers](https://wefocusapp.com/press.html): Verified facts about WeFocus, the iPhone app blocker with planned breaks: features, free and Pro, privacy, platforms, rating, icon and screenshots.
-- [WeFocus Privacy Policy](https://wefocusapp.com/privacy.html): WeFocus has no account and no ads. Screen Time selections and usage stay on your device; RevenueCat checks Pro purchases with a random ID.
+- [WeFocus Privacy Policy](https://wefocusapp.com/privacy.html): No account, no ads. On iPhone and Android, what you block and your usage stay on your device; RevenueCat checks Pro purchases with a random ID.
 - [WeFocus Support: Help, Questions and Contact](https://wefocusapp.com/support.html): Help with WeFocus: Screen Time permission, blocked apps that still open, breaks, ending early, schedules, restoring Pro and contacting the developer.
-- [WeFocus Terms of Use](https://wefocusapp.com/terms.html): Terms of use for the WeFocus app: the license, Pro subscriptions and one-time purchase, auto-renewal, your data, and limits of liability.
+- [WeFocus Terms of Use](https://wefocusapp.com/terms.html): WeFocus terms for iPhone, iPad and Android: the license, Pro subscriptions and one-time purchase, auto-renewal, your data, and limits of liability.

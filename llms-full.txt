@@ -2131,11 +2131,11 @@ Updated: 2026-12-09
 
 The short version: no account, no ads, no tracking. What you block and how you use your phone stays on your device.
 
-Last updated: December 9, 2026. This policy covers the WeFocus app for iPhone and iPad (“WeFocus: Distraction Blocker” on the App Store) and this website, both by Mohamed Elatabany.
+Last updated: December 10, 2026. This policy covers the WeFocus app for iPhone and iPad (“WeFocus: Distraction Blocker” on the App Store), the WeFocus app for Android (“WeFocus: Distraction Blocker” on Google Play) and this website, all by Mohamed Elatabany.
 
-WeFocus helps you manage distractions and focus for a time you choose. The app uses Apple’s Screen Time on your device and RevenueCat to manage optional WeFocus Pro purchases.
+WeFocus helps you manage distractions and focus for a time you choose. On iPhone and iPad it uses Apple’s Screen Time on your device; on Android it uses the Android permissions described below. Both use RevenueCat to manage optional WeFocus Pro purchases.
 
-## Screen Time and focus data
+## On iPhone and iPad: Screen Time and focus data
 
 With your permission, WeFocus uses Apple’s Screen Time to block the apps, categories and websites you select. WeFocus stores the selection as tokens on your device; these tokens don’t reveal app names or websites to WeFocus.
 
@@ -2143,9 +2143,25 @@ The Usage tab displays app and category usage in a separate extension through Ap
 
 Your focus blocks, breaks, modes, schedules, daily limits, daily goal, history and Library reading progress are stored on your device. WeFocus widgets and Live Activities display focus information from your device. If you allow notifications, the app schedules reminders locally. You can manage permissions in your device settings. Deleting WeFocus removes its locally stored app data.
 
+## On Android
+
+The Android app asks for these permissions, each explained in the app before Android’s own settings page opens:
+
+- Usage access, to know which app is on screen so it can block only the apps you chose, and to count today’s time for your daily limits and the Usage tab.
+
+- Display over other apps, to cover a blocked app with the block screen. WeFocus draws nothing else over your apps.
+
+- Notifications, for the notification that shows what is blocked and until when, and for the notice when a block ends.
+
+- Alarms & reminders, so schedules start and end on time.
+
+To let you choose apps, WeFocus reads the list of apps on your phone that you can open from the home screen, with their names and icons. Your app choices, your usage data, your focus blocks, breaks, modes, schedules, daily limits, daily goal, history and Library reading progress are processed and stored on your phone only. WeFocus does not upload them, and it uses no accessibility service and no VPN.
+
+If Android backup is turned on for your Google Account, Android may include WeFocus’s settings and history in your device backup, so they come back on a new phone. Android manages that backup; WeFocus can’t read it. Uninstalling WeFocus removes its data from your phone.
+
 ## Purchases
 
-Apple processes payments for WeFocus Pro. WeFocus uses RevenueCat to validate purchases, check subscription status and restore access. RevenueCat receives a randomly generated app user ID, App Store purchase information and technical information used to provide its service. WeFocus uses the purchase status to unlock Pro. See RevenueCat’s privacy policy.
+Apple (on iPhone and iPad) or Google Play (on Android) processes payments for WeFocus Pro. WeFocus uses RevenueCat to validate purchases, check subscription status and restore access. RevenueCat receives a randomly generated app user ID, App Store or Google Play purchase information and technical information used to provide its service. WeFocus uses the purchase status to unlock Pro. See RevenueCat’s privacy policy.
 
 WeFocus does not use your information for advertising or cross-app tracking. Using WeFocus does not require creating an account.
 
@@ -2220,32 +2236,32 @@ More: guides · privacy policy · terms of use
 URL: https://wefocusapp.com/terms.html
 Updated: 2026-12-09
 
-The plain-language terms for using WeFocus. They work alongside Apple’s standard license agreement for App Store apps.
+The plain-language terms for using WeFocus on iPhone, iPad and Android.
 
-Effective date: December 9, 2026. These terms apply to the WeFocus app for iPhone and iPad (“WeFocus: Distraction Blocker” on the App Store), made by Mohamed Elatabany (“I”). By using the app you agree to them and to Apple’s Licensed Application End User License Agreement. If the two conflict, Apple’s agreement applies.
+Effective date: December 10, 2026. These terms apply to the WeFocus app for iPhone and iPad (“WeFocus: Distraction Blocker” on the App Store) and the WeFocus app for Android (“WeFocus: Distraction Blocker” on Google Play), made by Mohamed Elatabany (“I”). By using the app you agree to them. On iPhone and iPad you also agree to Apple’s Licensed Application End User License Agreement, and if the two conflict, Apple’s agreement applies. On Android, Google Play’s Terms of Service also cover your purchase.
 
 ## License
 
-You may use the app on Apple devices you own or control, as allowed by the App Store’s usage rules, for personal use. Please don’t copy, modify, resell or reverse engineer it, or use it for anything unlawful.
+You may use the app for personal use on devices you own or control, as allowed by the App Store’s usage rules or Google Play’s terms. Please don’t copy, modify, resell or reverse engineer it, or use it for anything unlawful.
 
 ## WeFocus Pro
 
  
-- WeFocus is free to download with a free tier. WeFocus Pro is optional and is offered as a monthly or yearly auto-renewing subscription, or as a one-time purchase. Prices are shown in the app before you buy.
+- WeFocus is free to download with a free tier. WeFocus Pro is optional and is offered as an auto-renewing subscription or as a one-time purchase. The plans and their prices are shown in the app before you buy.
  
-- Payment is charged to your Apple Account when you confirm the purchase.
+- Payment is charged to your Apple Account or Google Account when you confirm the purchase.
  
 - Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the period ends.
  
-- Manage or cancel subscriptions in your iPhone’s Settings → your name → Subscriptions. Deleting the app doesn’t cancel a subscription.
+- Manage or cancel subscriptions in your iPhone’s Settings → your name → Subscriptions, or on Android in the Google Play Store → your profile → Payments & subscriptions → Subscriptions. Deleting the app doesn’t cancel a subscription.
  
 - If a free trial is offered, any unused part of it ends when you buy a subscription.
  
-- Refunds are handled by Apple under its policies.
+- Refunds are handled by Apple or Google under their policies.
 
 ## Blocking is a tool, not a guarantee
 
-WeFocus relies on Apple’s Screen Time, which iOS controls. iOS updates, device settings or other apps can affect how blocking behaves. Don’t rely on WeFocus to block access to anything you need for safety, health or emergencies; calls and emergency features are never blocked by Screen Time.
+On iPhone and iPad, WeFocus relies on Apple’s Screen Time, which iOS controls. On Android, it relies on the permissions you grant (usage access, display over other apps, notifications and alarms), and Android or your phone’s maker can stop or limit it, for example to save battery. System updates, device settings or other apps can affect how blocking behaves. Don’t rely on WeFocus to block access to anything you need for safety, health or emergencies; WeFocus never blocks calls or emergency features.
 
 ## Your data
 
