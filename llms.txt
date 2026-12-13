@@ -91,6 +91,7 @@ Yes. With WeFocus Pro, choosing “Not possible” as the ending rule prevents e
 - [How to Stop Doomscrolling at Night (iPhone Guide)](https://wefocusapp.com/guides/stop-doomscrolling-at-night.html): How to stop scrolling in bed: a Screen Time Schedule (iOS 27) or Downtime (iOS 26), a bedtime block, the phone out of the bedroom, and the research.
 
 ## Comparisons (English)
+- [AppBlock Alternative for iPhone: Planned Breaks & Privacy](https://wefocusapp.com/compare/appblock-alternative.html): Looking for an AppBlock alternative on iPhone? Compare AppBlock and WeFocus on planned breaks, strict mode, privacy, no account, and one-time Pro pricing.
 - [Best App Blockers for iPhone (2026): An Honest Guide](https://wefocusapp.com/compare/best-app-blockers-iphone.html): The main iPhone app blockers compared by how they block, what’s free and who each suits — Opal, one sec, ScreenZen, Brick, Freedom and WeFocus.
 - [Best Free App Blocker for iPhone (2026 Comparison)](https://wefocusapp.com/compare/best-free-app-blocker-iphone.html): What is actually free in Apple Screen Time, ScreenZen, WeFocus, Opal, one sec, and Refocus — exact free limits without surprises.
 - [Brick Alternative for iPhone: Focus Without Hardware](https://wefocusapp.com/compare/brick-alternative.html): Looking for a Brick alternative on iPhone without buying or carrying an NFC puck? Compare Brick and WeFocus honestly — strictness, schedules and breaks.
