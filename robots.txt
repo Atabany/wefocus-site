@@ -28,6 +28,9 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
+User-agent: GoogleOther
+Allow: /
+
 User-agent: Applebot
 Allow: /
 
@@ -41,6 +44,18 @@ User-agent: DuckAssistBot
 Allow: /
 
 User-agent: MistralAI-User
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: YouBot
 Allow: /
 
 Sitemap: https://wefocusapp.com/sitemap.xml

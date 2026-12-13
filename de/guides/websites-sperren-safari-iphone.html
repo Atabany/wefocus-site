@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Websites auf dem iPhone sperren (Safari, iOS 27 &amp; iOS 26)</title>
+<meta name="description" content="Einzelne Websites auf dem iPhone in Safari sperren — mit iOS 27 Apps &amp; Websites, iOS 26 Beschränkungen oder zeitlich begrenzt mit WeFocus.">
+<link rel="canonical" href="https://wefocusapp.com/de/guides/websites-sperren-safari-iphone.html">
+<link rel="alternate" hreflang="en" href="https://wefocusapp.com/guides/block-websites-on-iphone.html">
+<link rel="alternate" hreflang="de" href="https://wefocusapp.com/de/guides/websites-sperren-safari-iphone.html">
+<link rel="alternate" hreflang="x-default" href="https://wefocusapp.com/guides/block-websites-on-iphone.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6748588045">
+<meta name="theme-color" content="#F1EDE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E0E0D" media="(prefers-color-scheme: dark)">
+<meta name="author" content="Mohamed Elatabany">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="WeFocus">
+<meta property="og:title" content="Websites auf dem iPhone sperren (Safari, iOS 27 &amp; iOS 26)">
+<meta property="og:description" content="Einzelne Websites auf dem iPhone in Safari sperren — mit iOS 27 Apps &amp; Websites, iOS 26 Beschränkungen oder zeitlich begrenzt mit WeFocus.">
+<meta property="og:url" content="https://wefocusapp.com/de/guides/websites-sperren-safari-iphone.html">
+<meta property="og:image" content="https://wefocusapp.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="WeFocus: the focus ring with a planned break, beside the app icon">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Websites auf dem iPhone sperren (Safari, iOS 27 &amp; iOS 26)">
+<meta name="twitter:description" content="Einzelne Websites auf dem iPhone in Safari sperren — mit iOS 27 Apps &amp; Websites, iOS 26 Beschränkungen oder zeitlich begrenzt mit WeFocus.">
+<meta name="twitter:image" content="https://wefocusapp.com/assets/og.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="alternate" type="text/plain" title="WeFocus LLM summary" href="https://wefocusapp.com/llms.txt">
+<link rel="alternate" type="application/json" title="WeFocus verified facts" href="https://wefocusapp.com/facts.json">
+<link rel="alternate" type="application/atom+xml" title="WeFocus guides and tools" href="https://wefocusapp.com/feed.xml">
+<link rel="stylesheet" href="../../assets/style.css?v=4">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://wefocusapp.com/about.html#author",
+   "name": "Mohamed Elatabany",
+   "url": "https://wefocusapp.com/about.html",
+   "jobTitle": "Independent iOS developer",
+   "knowsAbout": [
+    "iOS development",
+    "Apple Screen Time API",
+    "Family Controls",
+    "Digital wellbeing"
+   ],
+   "sameAs": [
+    "https://github.com/Atabany"
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Websites auf dem iPhone in Safari sperren",
+   "description": "Einzelne Websites auf dem iPhone in Safari sperren — mit iOS 27 Apps & Websites, iOS 26 Beschränkungen oder zeitlich begrenzt mit WeFocus.",
+   "url": "https://wefocusapp.com/de/guides/websites-sperren-safari-iphone.html",
+   "image": "https://wefocusapp.com/assets/og.png",
+   "datePublished": "2026-12-13",
+   "dateModified": "2026-12-13",
+   "inLanguage": "de",
+   "author": {
+    "@id": "https://wefocusapp.com/about.html#author"
+   },
+   "publisher": {
+    "@id": "https://wefocusapp.com/about.html#author"
+   },
+   "mainEntityOfPage": "https://wefocusapp.com/de/guides/websites-sperren-safari-iphone.html",
+   "about": {
+    "@type": "Thing",
+    "name": "Apps auf dem iPhone sperren"
+   },
+   "mentions": {
+    "@id": "https://wefocusapp.com/#app"
+   },
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     "h1",
+     ".answer"
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Werden gesperrte Websites auch im privaten Safari-Tab blockiert?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Bildschirmzeit-Sperren greifen in Safari unabhängig vom normalen oder privaten Tab. Mit aktivem Bildschirmzeit-Code schränkt iOS zudem privates Surfen für mehr Transparenz ein."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Muss ich www. oder https:// mit eingeben?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nein. Die reine Domain wie tiktok.com oder instagram.com genügt."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Nutzt WeFocus ein VPN zum Sperren von Websites?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nein. WeFocus verwendet ausschließlich Apples eingebaute Bildschirmzeit-Schnittstelle — kein VPN, kein Umleiten deines Datenverkehrs."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Startseite",
+     "item": "https://wefocusapp.com/de/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Websites auf dem iPhone in Safari sperren",
+     "item": "https://wefocusapp.com/de/guides/websites-sperren-safari-iphone.html"
+    }
+   ]
+  }
+ ]
+}</script>
+<script src="../../assets/app-bar.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="../../de/index.html"><img src="../../assets/icon-96.png" width="32" height="32" alt=""><span>WeFocus</span></a>
+    <nav class="main-nav" aria-label="Main"><a href="../../de/guides/apps-sperren-iphone.html">Apps sperren</a><a href="../../de/compare/beste-app-blocker-iphone.html">Vergleich</a><a href="../../de/tools/bildschirmzeit-rechner.html">Rechner</a><a href="../../about.html">Über</a></nav>
+    <a class="lang-switch" href="../../guides/block-websites-on-iphone.html" hreflang="en" lang="en">EN</a>
+    <details class="nav-menu"><summary>Menü</summary><nav aria-label="Menü"><a href="../../de/guides/apps-sperren-iphone.html">Apps sperren</a><a href="../../de/compare/beste-app-blocker-iphone.html">Vergleich</a><a href="../../de/tools/bildschirmzeit-rechner.html">Rechner</a><a href="../../about.html">Über</a><a href="../../support.html">Support</a><a href="../../guides/block-websites-on-iphone.html" hreflang="en" lang="en">English</a></nav></details>
+    <a class="badge-link header-badge" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-de-g-websites-sperren-safari-iphone&amp;mt=8"><img src="../../assets/app-store-badge.svg" width="120" height="40" alt="Im App Store laden"></a>
+  </div>
+</header>
+<main id="main" class="wrap article">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../de/index.html">Startseite</a> <span aria-hidden="true">/</span> <span aria-current="page">Websites auf dem iPhone in Safari sperren</span></nav>
+  <article>
+    <h1>Websites auf dem iPhone in Safari sperren</h1>
+    <p class="lead">Wer eine ablenkende App löscht, landet oft fünf Minuten später im mobilen Browser. So sperrst du einzelne Domains sauber auf dem iPhone — dauerhaft oder nur während deiner Fokuszeiten.</p>
+    <p class="byline">Von <a href="../../about.html" rel="author">Mohamed Elatabany</a>, Entwickler von WeFocus · Aktualisiert <time datetime="2026-12-13">Dezember 2026</time></p>
+    <nav class="toc" aria-label="Auf dieser Seite"><p class="toc-title">Auf dieser Seite</p><ol><li><a href="#methode-1-einzelne-websites-mit-apples-bildschirmzeit-sperren">Methode 1: Einzelne Websites mit Apples Bildschirmzeit sperren</a></li><li><a href="#methode-2-websites-nur-waehrend-deiner-arbeits-oder-lernzeit-sperren">Methode 2: Websites nur während deiner Arbeits- oder Lernzeit sperren</a></li><li><a href="#haeufige-fragen">Häufige Fragen</a></li></ol></nav>
+    <div class="answer"><p><strong>Kurzantwort:</strong> Unter iOS 27 öffne <span class="path">Einstellungen → Bildschirmzeit → Apps &amp; Websites</span>, wechsle auf <strong>Gesperrt</strong>, tippe auf <strong>+ → Website hinzufügen</strong> und gib die Domain ein (z. B. <code>instagram.com</code>). Unter iOS 26 und früher sperrst du Websites über <span class="path">Beschränkungen → Inhaltsbeschränkungen → Webinhalt → Nicht jugendfreie Websites beschränken → Niemals erlauben</span>.</p></div>
+
+<h2 id="methode-1-einzelne-websites-mit-apples-bildschirmzeit-sperren">Methode 1: Einzelne Websites mit Apples Bildschirmzeit sperren</h2>
+<h3>Unter iOS 27</h3>
+<ol class="steps">
+  <li>Öffne <span class="path">Einstellungen → Bildschirmzeit → Apps &amp; Websites</span>.</li>
+  <li>Schalte oben von <strong>Erlaubt</strong> auf <strong>Gesperrt</strong> um.</li>
+  <li>Tippe auf <strong>+ → Website hinzufügen</strong>, trage die gewünschte Adresse ein (etwa <code>reddit.com</code> oder <code>youtube.com</code>) und bestätige mit <strong>Website sperren</strong>.</li>
+</ol>
+<h3>Unter iOS 26 und früher</h3>
+<ol class="steps">
+  <li>Öffne <span class="path">Einstellungen → Bildschirmzeit → Beschränkungen</span> und aktiviere den Schalter.</li>
+  <li>Tippe auf <strong>App Store, Medien, Web &amp; Spiele</strong> (bzw. <strong>Inhaltsbeschränkungen</strong>) → <strong>Webinhalt</strong> → wähle <strong>Nicht jugendfreie Websites beschränken</strong>.</li>
+  <li>Tippe unter <strong>Niemals erlauben</strong> auf <strong>Website hinzufügen</strong> und gib die Domain ein.</li>
+</ol>
+<p class="note">Die Sperre gilt systemweit für Safari und WebKit-Browser auf dem iPhone.</p>
+
+<h2 id="methode-2-websites-nur-waehrend-deiner-arbeits-oder-lernzeit-sperren">Methode 2: Websites nur während deiner Arbeits- oder Lernzeit sperren</h2>
+<p>Manchmal willst du Nachrichtenportale, YouTube oder Reddit nicht für immer aussperren — sondern nur zwischen 9 und 17 Uhr oder ab 22 Uhr abends.</p>
+<p>Im Bildschirmzeit-Auswahlfenster von <strong>WeFocus</strong> kannst du Websites direkt neben Apps und Kategorien auswählen. So sperrst du zum Beispiel die YouTube-App <em>und</em> <code>youtube.com</code> gemeinsam in einer Fokuszeit, einem Zeitplan oder einem Tageslimit — und hast außerhalb der Fokuszeit wieder ganz normal Zugriff.</p>
+
+<h2 id="haeufige-fragen">Häufige Fragen</h2>
+<details><summary>Werden gesperrte Websites auch im privaten Safari-Tab blockiert?</summary><p>Ja. Bildschirmzeit-Sperren greifen in Safari unabhängig vom normalen oder privaten Tab. Mit aktivem Bildschirmzeit-Code schränkt iOS zudem privates Surfen für mehr Transparenz ein.</p></details>
+<details><summary>Muss ich www. oder https:// mit eingeben?</summary><p>Nein. Die reine Domain wie <code>tiktok.com</code> oder <code>instagram.com</code> genügt.</p></details>
+<details><summary>Nutzt WeFocus ein VPN zum Sperren von Websites?</summary><p>Nein. WeFocus verwendet ausschließlich Apples eingebaute Bildschirmzeit-Schnittstelle — kein VPN, kein Umleiten deines Datenverkehrs.</p></details>
+
+    <aside class="cta" aria-label="WeFocus herunterladen">
+  <img src="../../assets/icon-96.png" width="64" height="64" alt="WeFocus app icon" class="cta-icon">
+  <div class="cta-body">
+    <p class="cta-title">Mit WeFocus sperren</p>
+    <p class="cta-text">Gratis starten. Kein Konto — deine App-Auswahl und Nutzung bleiben auf deinem iPhone.</p>
+    <p class="rating"><span class="stars" style="--fill:96%" aria-hidden="true">★★★★★</span> <strong>4.8</strong> im App Store · aus 22 weltweiten Bewertungen</p>
+  </div>
+  <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-de-g-websites-sperren-safari-iphone&amp;mt=8"><img src="../../assets/app-store-badge.svg" width="150" height="50" alt="Im App Store laden"></a>
+</aside>
+    <section class="facts" aria-labelledby="facts-h">
+  <h2 id="facts-h">Über WeFocus</h2>
+  <p>WeFocus ist ein App- und Website-Blocker für iPhone und iPad (ab iOS 17) vom unabhängigen Entwickler Mohamed Elatabany auf Basis von Apples Bildschirmzeit. Du wählst Apps, App-Kategorien oder Websites sowie eine Dauer von 15 Minuten bis 8 Stunden; WeFocus sperrt sie, bis die Zeit abgelaufen ist. Das Besondere sind geplante Kurzpausen: Vor dem Start legst du Uhrzeit, Dauer (2 bis 15 Minuten) und die gewünschten Apps fest — genau dann öffnen sich nur diese Apps und sperren sich danach von selbst wieder, während die Fokuszeit weiterläuft. Außerdem bestimmst du vorab die Regel fürs vorzeitige Beenden, von jederzeit bis gar nicht. Dazu kommen gespeicherte Modi, Wochen-Zeitpläne, Tageslimits, ein Bildschirmzeit-Bericht und ein Verlauf abgeschlossener Fokuszeiten. Kein Konto, keine Werbung, alle App-Auswahlen und Nutzungsdaten bleiben auf deinem Gerät. WeFocus lässt sich gratis laden; WeFocus Pro (monatlich, jährlich oder als Einmalkauf) erweitert Kurzpausen, Modi, Zeitpläne, Limits, strengere Regeln und den gesamten Verlauf. Im App Store steht WeFocus als „WeFocus: Schluss mit Ablenkung“ mit 4.8★ aus 22 weltweiten Bewertungen.</p>
+</section>
+    <p class="correction">Etwas veraltet oder unklar? <a href="../../support.html">Schreib mir kurz</a>, ich korrigiere es direkt.</p>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cta">
+      <img src="../../assets/icon-96.png" width="48" height="48" alt="WeFocus app icon">
+      <p><strong>WeFocus</strong> — Ablenkungen sperren, Pausen planen, ruhig arbeiten.</p>
+      <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-de-g-websites-sperren-safari-iphone&amp;mt=8"><img src="../../assets/app-store-badge.svg" width="135" height="45" alt="Im App Store laden"></a>
+    </div>
+    <nav class="footer-links" aria-label="Footer"><a href="../../de/index.html">Start</a><a href="../../de/guides/apps-sperren-iphone.html">Apps sperren</a><a href="../../de/compare/beste-app-blocker-iphone.html">Vergleich</a><a href="../../de/tools/bildschirmzeit-rechner.html">Rechner</a><a href="../../about.html">Über</a><a href="../../support.html">Support</a><a href="../../privacy.html">Datenschutz</a><a href="../../terms.html">Nutzungsbedingungen</a><a href="../../index.html" hreflang="en">English</a></nav>
+    <p class="fine">© 2026 Mohamed Elatabany. Apple, das Apple-Logo, iPhone und iPad sind Marken der Apple Inc., eingetragen in den USA und weiteren Ländern. App Store ist eine Dienstleistungsmarke der Apple Inc.</p>
+  </div>
+</footer>
+<div class="app-bar" data-app-bar hidden>
+  <img class="app-bar-icon" src="../../assets/icon-96.png" width="40" height="40" alt="">
+  <p class="app-bar-text"><strong>WeFocus</strong><span><span class="stars" aria-hidden="true">★</span> 4.8 aus 22 Bewertungen<span class="app-bar-free"> · Gratis</span></span></p>
+  <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-de-g-websites-sperren-safari-iph-bar&amp;mt=8"><img src="../../assets/app-store-badge.svg" width="120" height="40" alt="WeFocus im App Store laden"></a>
+</div>
+</body>
+</html>

@@ -6,6 +6,9 @@
 <title>Screen Time Calculator: Your Phone Hours per Year</title>
 <meta name="description" content="Enter your daily screen time and see it per week, month, year and lifetime, as a share of your waking hours, and what cutting 30 or 60 minutes gives back.">
 <link rel="canonical" href="https://wefocusapp.com/tools/screen-time-calculator.html">
+<link rel="alternate" hreflang="en" href="https://wefocusapp.com/tools/screen-time-calculator.html">
+<link rel="alternate" hreflang="de" href="https://wefocusapp.com/de/tools/bildschirmzeit-rechner.html">
+<link rel="alternate" hreflang="x-default" href="https://wefocusapp.com/tools/screen-time-calculator.html">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="apple-itunes-app" content="app-id=6748588045">
 <meta name="theme-color" content="#F1EDE6" media="(prefers-color-scheme: light)">
@@ -27,7 +30,10 @@
 <meta name="twitter:image" content="https://wefocusapp.com/assets/og.png">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/style.css?v=3">
+<link rel="alternate" type="text/plain" title="WeFocus LLM summary" href="https://wefocusapp.com/llms.txt">
+<link rel="alternate" type="application/json" title="WeFocus verified facts" href="https://wefocusapp.com/facts.json">
+<link rel="alternate" type="application/atom+xml" title="WeFocus guides and tools" href="https://wefocusapp.com/feed.xml">
+<link rel="stylesheet" href="../assets/style.css?v=4">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -37,6 +43,12 @@
    "name": "Mohamed Elatabany",
    "url": "https://wefocusapp.com/about.html",
    "jobTitle": "Independent iOS developer",
+   "knowsAbout": [
+    "iOS development",
+    "Apple Screen Time API",
+    "Family Controls",
+    "Digital wellbeing"
+   ],
    "sameAs": [
     "https://github.com/Atabany"
    ]
@@ -48,6 +60,7 @@
    "description": "Enter your daily screen time and see it per week, month, year and lifetime, as a share of your waking hours, and what cutting 30 or 60 minutes gives back.",
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any (web browser)",
+   "inLanguage": "en",
    "offers": {
     "@type": "Offer",
     "price": "0",
@@ -62,26 +75,18 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "What is a normal amount of screen time?",
+     "name": "What is a normal amount of daily screen time?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "There’s no single normal. Surveys of adults commonly report several hours of smartphone use a day. A more useful test is whether the time is chosen: count the minutes spent in apps you opened without meaning to."
+      "text": "It varies widely by job and age: someone who answers work chat or navigates on their phone will naturally show higher totals than someone who works at a desk. Looking at which apps take the time matters more than the headline number."
      }
     },
     {
      "@type": "Question",
-     "name": "Does screen time include calls and music?",
+     "name": "Does this calculator send my numbers anywhere?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "iPhone Screen Time counts time an app is on screen. Audio in the background with the screen locked isn’t counted the same way, and calls count under the Phone or FaceTime app."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Does this calculator save what I type?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. It runs entirely in your browser; nothing is sent anywhere."
+      "text": "No. Everything runs locally in your browser; nothing is logged or uploaded."
      }
     }
    ]
@@ -119,7 +124,8 @@
   <div class="wrap header-row">
     <a class="brand" href="../index.html"><img src="../assets/icon-96.png" width="32" height="32" alt=""><span>WeFocus</span></a>
     <nav class="main-nav" aria-label="Main"><a href="../guides/index.html">Guides</a><a href="../tools/index.html">Tools</a><a href="../compare/index.html">Compare</a><a href="../about.html">About</a></nav>
-    <details class="nav-menu"><summary>Menu</summary><nav aria-label="Menu"><a href="../guides/index.html">Guides</a><a href="../tools/index.html">Tools</a><a href="../compare/index.html">Compare</a><a href="../about.html">About</a><a href="../press.html">Fact sheet</a><a href="../support.html">Support</a></nav></details>
+    <a class="lang-switch" href="../de/tools/bildschirmzeit-rechner.html" hreflang="de" lang="de">DE</a>
+    <details class="nav-menu"><summary>Menu</summary><nav aria-label="Menu"><a href="../guides/index.html">Guides</a><a href="../tools/index.html">Tools</a><a href="../compare/index.html">Compare</a><a href="../about.html">About</a><a href="../press.html">Fact sheet</a><a href="../support.html">Support</a><a href="../de/tools/bildschirmzeit-rechner.html" hreflang="de" lang="de">Deutsch</a></nav></details>
     <a class="badge-link header-badge" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-t-screen-time-calculator&amp;mt=8"><img src="../assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
   </div>
 </header>
@@ -144,10 +150,24 @@
   <div class="result" aria-live="polite" id="out">
     <p>Per year</p>
     <p class="big" id="year">1,460 hours</p>
+    <div class="day-bar" role="img" aria-label="24-hour day split between sleep, phone time and remaining waking hours">
+      <div class="day-bar-sleep" id="barSleep" style="width:33.3%"></div>
+      <div class="day-bar-phone" id="barPhone" style="width:16.7%"></div>
+      <div class="day-bar-free" id="barFree" style="width:50%"></div>
+    </div>
+    <div class="day-legend">
+      <span><i style="background:var(--track)"></i>Sleep</span>
+      <span><i style="background:var(--red)"></i>Phone screen time</span>
+      <span><i style="background:var(--ink)"></i>Rest of your waking day</span>
+    </div>
     <p id="yearDays">That’s 60.8 full days, or 91.3 waking days.</p>
     <p id="share">25% of your waking hours.</p>
     <p id="life">From now to age 80: 8.3 years of full days.</p>
     <p id="gain"><strong>Cutting 30 minutes a day gives back 183 hours a year</strong> — 7.6 full days.</p>
+    <div class="tool-actions">
+      <button type="button" class="btn-outline" id="copyCalc">Copy summary</button>
+      <span class="copy-status" id="copyStatus" aria-live="polite"></span>
+    </div>
   </div>
 </form>
 
@@ -178,24 +198,28 @@
 <h2 id="what-30-minutes-a-day-is-worth">What 30 minutes a day is worth</h2>
 <p>Half an hour a day is 182.5 hours a year. That’s about 4.5 working weeks of 40 hours, or enough to read well over a dozen books. The easiest minutes to take back are the unplanned ones: the check after unlocking for something else, the scroll during a short wait, the last half hour in bed.</p>
 <ul class="tight">
-  <li><strong>Block the first hour of the day.</strong> A schedule that blocks social apps from waking until 9:00 removes the morning scroll without willpower.</li>
+  <li><strong>Block the first hour of the day.</strong> A schedule that blocks social apps from waking until 9:00 removes the morning scroll without willpower. See <a href="../guides/phone-free-morning-iphone.html">how to have a phone-free morning</a>.</li>
   <li><strong>Set a daily limit that holds.</strong> Screen Time’s own limits offer “One more minute” and “Ignore limit”. A limit that stays until midnight works better for apps you lose time in.</li>
   <li><strong>Block during work, but plan the break.</strong> A two-hour block with a five-minute break for messages is easier to keep than one with no way out.</li>
 </ul>
-<p>More: <a href="../guides/index.html">guides to blocking apps on iPhone</a>.</p>
+<p>More: <a href="../guides/index.html">guides to blocking apps on iPhone</a> · <a href="app-blocker-finder.html">find the right app blocker for you</a>.</p>
 
-<details><summary>What is a normal amount of screen time?</summary><p>There’s no single normal. Surveys of adults commonly report several hours of smartphone use a day. A more useful test is whether the time is chosen: count the minutes spent in apps you opened without meaning to.</p></details>
-<details><summary>Does screen time include calls and music?</summary><p>iPhone Screen Time counts time an app is on screen. Audio in the background with the screen locked isn’t counted the same way, and calls count under the Phone or FaceTime app.</p></details>
-<details><summary>Does this calculator save what I type?</summary><p>No. It runs entirely in your browser; nothing is sent anywhere.</p></details>
+<details><summary>What is a normal amount of daily screen time?</summary><p>It varies widely by job and age: someone who answers work chat or navigates on their phone will naturally show higher totals than someone who works at a desk. Looking at which apps take the time matters more than the headline number.</p></details>
+<details><summary>Does this calculator send my numbers anywhere?</summary><p>No. Everything runs locally in your browser; nothing is logged or uploaded.</p></details>
+
 <aside class="cta" aria-label="Download WeFocus">
   <img src="../assets/icon-96.png" width="64" height="64" alt="WeFocus app icon" class="cta-icon">
   <div class="cta-body">
-    <p class="cta-title">Take the time back</p>
-    <p class="cta-text">Block the apps you lose time in, with a daily limit that holds until midnight. Free to download.</p>
+    <p class="cta-title">Take back 30 minutes a day with WeFocus</p>
+    <p class="cta-text">Schedule bedtime and morning blocks, set daily limits that hold until midnight, and plan breaks before you start.</p>
     <p class="rating"><span class="stars" style="--fill:96%" aria-hidden="true">★★★★★</span> <strong>4.8</strong> on the App Store · from 22 ratings</p>
   </div>
   <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-t-screen-time-calculator&amp;mt=8"><img src="../assets/app-store-badge.svg" width="150" height="50" alt="Download on the App Store"></a>
 </aside>
+<section class="facts" aria-labelledby="facts-h">
+  <h2 id="facts-h">About WeFocus</h2>
+  <p>WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: Distraction Blocker”.</p>
+</section>
 
 </main>
 <footer class="site-footer">
@@ -205,11 +229,7 @@
       <p><strong>WeFocus</strong> — block the noise, plan the break, finish the work.</p>
       <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-t-screen-time-calculator&amp;mt=8"><img src="../assets/app-store-badge.svg" width="135" height="45" alt="Download on the App Store"></a>
     </div>
-    <nav class="footer-links" aria-label="Footer">
-      <a href="../guides/index.html">Guides</a><a href="../tools/index.html">Tools</a>
-      <a href="../compare/index.html">Compare</a><a href="../about.html">About</a>
-      <a href="../press.html">Fact sheet</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a>
-    </nav>
+    <nav class="footer-links" aria-label="Footer"><a href="../guides/index.html">Guides</a><a href="../tools/index.html">Tools</a><a href="../compare/index.html">Compare</a><a href="../about.html">About</a><a href="../press.html">Fact sheet</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../de/index.html" hreflang="de">Deutsch</a></nav>
     <p class="fine">© 2026 Mohamed Elatabany. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
   </div>
 </footer>

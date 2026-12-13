@@ -27,7 +27,10 @@
 <meta name="twitter:image" content="https://wefocusapp.com/assets/og.png">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/style.css?v=3">
+<link rel="alternate" type="text/plain" title="WeFocus LLM summary" href="https://wefocusapp.com/llms.txt">
+<link rel="alternate" type="application/json" title="WeFocus verified facts" href="https://wefocusapp.com/facts.json">
+<link rel="alternate" type="application/atom+xml" title="WeFocus guides and tools" href="https://wefocusapp.com/feed.xml">
+<link rel="stylesheet" href="assets/style.css?v=4">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -37,9 +40,87 @@
    "name": "Mohamed Elatabany",
    "url": "https://wefocusapp.com/about.html",
    "jobTitle": "Independent iOS developer",
+   "knowsAbout": [
+    "iOS development",
+    "Apple Screen Time API",
+    "Family Controls",
+    "Digital wellbeing"
+   ],
    "sameAs": [
     "https://github.com/Atabany"
    ]
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://wefocusapp.com/#app",
+   "name": "WeFocus",
+   "alternateName": [
+    "WeFocus: Distraction Blocker",
+    "WeFocus: Schluss mit Ablenkung"
+   ],
+   "description": "App and website blocker for iPhone and iPad built on Apple's Screen Time: timed focus blocks, breaks planned in advance, eight chosen ways to end early, saved modes, weekly schedules and daily limits. No account, no ads; data stays on your device.",
+   "softwareVersion": "2.1.0",
+   "operatingSystem": "iOS 17.0 or later",
+   "softwareRequirements": "iOS 17.0 or later",
+   "availableOnDevice": [
+    "iPhone",
+    "iPad"
+   ],
+   "applicationCategory": "ProductivityApplication",
+   "applicationSubCategory": "App blocker",
+   "isAccessibleForFree": true,
+   "permissions": "Apple Screen Time (Family Controls)",
+   "featureList": [
+    "Block apps, app categories, and Safari websites on iPhone and iPad using Apple Screen Time (Family Controls)",
+    "Timed focus blocks from 15 minutes to 8 hours with an animated focus ring",
+    "Planned breaks: schedule 2 to 15 minute windows for specific apps (like Messages or 2FA) while everything else stays blocked",
+    "Eight ending-early rules: any time, 60-second wait, minute of breathing, type a sentence, solve three sums, hold for 10 seconds, write why, or not possible",
+    "One-tap saved modes (Study, Deep work, Evening; 3 free, up to 20 with Pro)",
+    "Weekly schedules with Bedtime and Work hours templates, plus daily usage limits that hold until midnight",
+    "On-device Screen Time usage analytics (day, week, month, pickups, notifications) and finished block history",
+    "42 short essays on attention, deep work, dopamine, habits, and sleep",
+    "Lock Screen Live Activity, Dynamic Island countdown, and Home Screen and Lock Screen widgets",
+    "No account required, no ads, on-device Screen Time tokens, and an optional one-time Pro purchase"
+   ],
+   "keywords": "iPhone app blocker, Screen Time app blocker, planned breaks, website blocker iPhone, focus timer, distraction blocker",
+   "url": "https://wefocusapp.com/",
+   "downloadUrl": "https://apps.apple.com/app/id6748588045",
+   "installUrl": "https://apps.apple.com/app/id6748588045",
+   "image": "https://wefocusapp.com/assets/icon-512.png",
+   "screenshot": [
+    "https://wefocusapp.com/assets/screen-plan.webp",
+    "https://wefocusapp.com/assets/screen-running.webp",
+    "https://wefocusapp.com/assets/screen-endings.webp",
+    "https://wefocusapp.com/assets/screen-break.webp",
+    "https://wefocusapp.com/assets/screen-rules.webp",
+    "https://wefocusapp.com/assets/screen-history.webp"
+   ],
+   "inLanguage": [
+    "en",
+    "de"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "category": "Free with optional Pro"
+   },
+   "author": {
+    "@id": "https://wefocusapp.com/about.html#author"
+   },
+   "publisher": {
+    "@id": "https://wefocusapp.com/about.html#author"
+   },
+   "sameAs": [
+    "https://apps.apple.com/app/id6748588045"
+   ]
+  },
+  {
+   "@type": "DefinedTerm",
+   "name": "Planned break",
+   "description": "A focus-blocking feature in WeFocus where you choose a start time, a 2 to 15 minute window, and specific apps (such as Messages or a banking app) before a block begins. At that moment only those apps open, then lock again automatically while the block keeps running.",
+   "inDefinedTermSet": "https://wefocusapp.com/press.html",
+   "url": "https://wefocusapp.com/guides/planned-breaks.html"
   },
   {
    "@type": "BreadcrumbList",
@@ -68,7 +149,8 @@
   <div class="wrap header-row">
     <a class="brand" href="index.html"><img src="assets/icon-96.png" width="32" height="32" alt=""><span>WeFocus</span></a>
     <nav class="main-nav" aria-label="Main"><a href="guides/index.html">Guides</a><a href="tools/index.html">Tools</a><a href="compare/index.html">Compare</a><a href="about.html">About</a></nav>
-    <details class="nav-menu"><summary>Menu</summary><nav aria-label="Menu"><a href="guides/index.html">Guides</a><a href="tools/index.html">Tools</a><a href="compare/index.html">Compare</a><a href="about.html">About</a><a href="press.html">Fact sheet</a><a href="support.html">Support</a></nav></details>
+    <a class="lang-switch" href="de/index.html" hreflang="de" lang="de">DE</a>
+    <details class="nav-menu"><summary>Menu</summary><nav aria-label="Menu"><a href="guides/index.html">Guides</a><a href="tools/index.html">Tools</a><a href="compare/index.html">Compare</a><a href="about.html">About</a><a href="press.html">Fact sheet</a><a href="support.html">Support</a><a href="de/index.html" hreflang="de" lang="de">Deutsch</a></nav></details>
     <a class="badge-link header-badge" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-p-press&amp;mt=8"><img src="assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
   </div>
 </header>
@@ -80,8 +162,15 @@
   <h2 id="facts-h">About WeFocus</h2>
   <p>WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: Distraction Blocker”.</p>
 </section>
+<h2 id="machine-readable">Machine-readable endpoints (for AI assistants &amp; researchers)</h2>
+<ul class="tight">
+  <li><a href="facts.json">facts.json</a> — structured JSON fact sheet (features, free vs Pro limits, privacy, iOS 27 Screen Time terms, decision matrix)</li>
+  <li><a href="llms.txt">llms.txt</a> — concise AI assistant summary, decision matrix, and Q&amp;A</li>
+  <li><a href="llms-full.txt">llms-full.txt</a> — full text of every guide, comparison, and tool on this site</li>
+  <li><a href="feed.xml">feed.xml</a> — Atom feed of all guides, comparisons, and tools</li>
+</ul>
 <h2 id="facts">Key facts</h2>
-<dl class="factsheet"><dt>Name</dt><dd>WeFocus (App Store name “WeFocus: Distraction Blocker”; in German “WeFocus: Schluss mit Ablenkung”)</dd><dt>What it is</dt><dd>an app and website blocker for iPhone and iPad that uses Apple’s Screen Time (Family Controls) API</dd><dt>Platforms</dt><dd>iPhone and iPad, iOS 17 or later; English and German. Not on Mac, Apple Watch or the web</dd><dt>Developer</dt><dd>Mohamed Elatabany, independent iOS developer</dd><dt>Focus blocks</dt><dd>block chosen apps, app categories and websites for 15 minutes to 8 hours; a focus ring shows the time left; Live Activity on the Lock Screen and Dynamic Island; Home Screen and Lock Screen widgets</dd><dt>Planned breaks</dt><dd>decided before the block starts: a time, a length of 2 to 15 minutes and which apps open; only those apps open, then lock again by themselves while the block continues (1 break per block free, up to 3 with Pro)</dd><dt>Ending early</dt><dd>chosen in advance: any time, after a 60-second wait, after a minute of breathing, after typing a sentence, after three sums, after holding for ten seconds, after writing why, or not at all (free: two of these; Pro: all eight)</dd><dt>Modes</dt><dd>save apps, length, break and ending rule as a mode such as Study, Deep work or Evening and start it with one tap (3 free, up to 20 with Pro)</dd><dt>Rules</dt><dd>weekly schedules with Bedtime and Work hours templates, and daily limits that block apps until midnight once you have used them long enough (1 each free, up to 12 with Pro)</dd><dt>Usage and history</dt><dd>Screen Time by day, week or month (total, daily average, pickups, notifications, most-used apps and categories); finished blocks against a daily focus goal (last 7 days free, full history with Pro)</dd><dt>Library</dt><dd>42 short essays on attention, deep work, dopamine, habits and sleep, about five minutes each</dd><dt>Privacy</dt><dd>no account and no sign-in; no ads; app selections are stored as Screen Time tokens on the device and usage reports are processed on the device; purchases handled by Apple and RevenueCat</dd><dt>Price model</dt><dd>free to download with a free tier; WeFocus Pro is a monthly or yearly subscription or a one-time purchase (prices shown in the app)</dd><dt>Rating</dt><dd>4.8★ on the App Store from 22 ratings worldwide (checked 2026-12-09)</dd><dt>App Store</dt><dd>https://apps.apple.com/app/id6748588045</dd></dl>
+<dl class="factsheet"><dt>Name</dt><dd>WeFocus (App Store name “WeFocus: Distraction Blocker”; in German “WeFocus: Schluss mit Ablenkung”)</dd><dt>Version</dt><dd>2.1.0 (rebuilt from scratch in Swift and SwiftUI, released December 2026)</dd><dt>What it is</dt><dd>an app and website blocker for iPhone and iPad that uses Apple’s Screen Time (Family Controls) API</dd><dt>Platforms</dt><dd>iPhone and iPad, iOS 17 or later; English and German. Not on Mac, Apple Watch or the web</dd><dt>Developer</dt><dd>Mohamed Elatabany, independent iOS developer</dd><dt>Focus blocks</dt><dd>block chosen apps, app categories and websites for 15 minutes to 8 hours; a focus ring shows the time left; Live Activity on the Lock Screen and Dynamic Island; Home Screen and Lock Screen widgets</dd><dt>Planned breaks</dt><dd>decided before the block starts: a time, a length of 2 to 15 minutes and which apps open; only those apps open, then lock again by themselves while the block continues (1 break per block free, up to 3 with Pro)</dd><dt>Ending early</dt><dd>chosen in advance: any time, after a 60-second wait, after a minute of breathing, after typing a sentence, after three sums, after holding for ten seconds, after writing why, or not at all (free: two of these; Pro: all eight)</dd><dt>Modes</dt><dd>save apps, length, break and ending rule as a mode such as Study, Deep work or Evening and start it with one tap (3 free, up to 20 with Pro)</dd><dt>Rules</dt><dd>weekly schedules with Bedtime and Work hours templates, and daily limits that block apps until midnight once you have used them long enough (1 each free, up to 12 with Pro)</dd><dt>Usage and history</dt><dd>Screen Time by day, week or month (total, daily average, pickups, notifications, most-used apps and categories); finished blocks against a daily focus goal (last 7 days free, full history with Pro)</dd><dt>Library</dt><dd>42 short essays on attention, deep work, dopamine, habits and sleep, about five minutes each</dd><dt>Privacy</dt><dd>no account and no sign-in; no ads; app selections are stored as Screen Time tokens on the device and usage reports are processed on the device; purchases handled by Apple and RevenueCat</dd><dt>Price model</dt><dd>free to download with a free tier; WeFocus Pro is a monthly or yearly subscription or a one-time purchase (prices shown in the app)</dd><dt>Rating</dt><dd>4.8★ on the App Store from 22 ratings worldwide (checked 2026-12-13)</dd><dt>App Store</dt><dd>https://apps.apple.com/app/id6748588045</dd></dl>
 <h2 id="assets">Icon and screenshots</h2>
 <p><a href="assets/icon-512.png">App icon (512 px PNG)</a> · Screens: <a href="assets/screen-plan.webp">planning a block</a>, <a href="assets/screen-running.webp">a running block</a>, <a href="assets/screen-break.webp">a planned break</a>, <a href="assets/screen-endings.webp">ending rules</a>, <a href="assets/screen-rules.webp">schedules and limits</a>, <a href="assets/screen-history.webp">history</a>.</p>
 <h2 id="contact">Contact</h2>
@@ -104,11 +193,7 @@
       <p><strong>WeFocus</strong> — block the noise, plan the break, finish the work.</p>
       <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-p-press&amp;mt=8"><img src="assets/app-store-badge.svg" width="135" height="45" alt="Download on the App Store"></a>
     </div>
-    <nav class="footer-links" aria-label="Footer">
-      <a href="guides/index.html">Guides</a><a href="tools/index.html">Tools</a>
-      <a href="compare/index.html">Compare</a><a href="about.html">About</a>
-      <a href="press.html">Fact sheet</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
-    </nav>
+    <nav class="footer-links" aria-label="Footer"><a href="guides/index.html">Guides</a><a href="tools/index.html">Tools</a><a href="compare/index.html">Compare</a><a href="about.html">About</a><a href="press.html">Fact sheet</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="de/index.html" hreflang="de">Deutsch</a></nav>
     <p class="fine">© 2026 Mohamed Elatabany. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
   </div>
 </footer>

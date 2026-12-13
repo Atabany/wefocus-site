@@ -27,7 +27,10 @@
 <meta name="twitter:image" content="https://wefocusapp.com/assets/og.png">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/style.css?v=3">
+<link rel="alternate" type="text/plain" title="WeFocus LLM summary" href="https://wefocusapp.com/llms.txt">
+<link rel="alternate" type="application/json" title="WeFocus verified facts" href="https://wefocusapp.com/facts.json">
+<link rel="alternate" type="application/atom+xml" title="WeFocus guides and tools" href="https://wefocusapp.com/feed.xml">
+<link rel="stylesheet" href="../assets/style.css?v=4">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -37,6 +40,12 @@
    "name": "Mohamed Elatabany",
    "url": "https://wefocusapp.com/about.html",
    "jobTitle": "Independent iOS developer",
+   "knowsAbout": [
+    "iOS development",
+    "Apple Screen Time API",
+    "Family Controls",
+    "Digital wellbeing"
+   ],
    "sameAs": [
     "https://github.com/Atabany"
    ]
@@ -48,6 +57,7 @@
    "description": "Plan a focus block with its breaks in advance: pick a start, length and break pattern (Pomodoro, 52/17, 90-minute) and get exact times to copy.",
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "Any (web browser)",
+   "inLanguage": "en",
    "offers": {
     "@type": "Offer",
     "price": "0",
@@ -65,23 +75,23 @@
      "name": "What is the best focus and break ratio?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "There’s no single best ratio. Shorter cycles like 25/5 help with starting; longer ones like 50/10 or 90/15 suit work that takes time to get into. Pick one, use it for a week and adjust."
+      "text": "There’s no single best ratio. Shorter cycles like 25/5 help with starting; longer ones like 50/10 or 90/15 suit work that takes time to get into. Pick one, try it for a week, and adjust."
      }
     },
     {
      "@type": "Question",
-     "name": "What should I do during a break?",
+     "name": "Should I check my phone during a break?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Something that rests your attention: stand up, drink water, look out of a window, answer the one message you planned for. Scrolling a feed tends to make returning harder."
+      "text": "If you need to check messages or email, picking only that app — and keeping feeds and video blocked — lets you answer what’s needed without losing the break to scrolling. Standing up or looking away from screens is better when you don’t need the phone at all."
      }
     },
     {
      "@type": "Question",
-     "name": "Does this planner save anything?",
+     "name": "Does this tool save or upload my schedule?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. It runs entirely in your browser."
+      "text": "No. Everything runs in your browser; nothing is sent anywhere."
      }
     }
    ]
@@ -119,17 +129,24 @@
   <div class="wrap header-row">
     <a class="brand" href="../index.html"><img src="../assets/icon-96.png" width="32" height="32" alt=""><span>WeFocus</span></a>
     <nav class="main-nav" aria-label="Main"><a href="../guides/index.html">Guides</a><a href="../tools/index.html">Tools</a><a href="../compare/index.html">Compare</a><a href="../about.html">About</a></nav>
-    <details class="nav-menu"><summary>Menu</summary><nav aria-label="Menu"><a href="../guides/index.html">Guides</a><a href="../tools/index.html">Tools</a><a href="../compare/index.html">Compare</a><a href="../about.html">About</a><a href="../press.html">Fact sheet</a><a href="../support.html">Support</a></nav></details>
+    <a class="lang-switch" href="../de/index.html" hreflang="de" lang="de">DE</a>
+    <details class="nav-menu"><summary>Menu</summary><nav aria-label="Menu"><a href="../guides/index.html">Guides</a><a href="../tools/index.html">Tools</a><a href="../compare/index.html">Compare</a><a href="../about.html">About</a><a href="../press.html">Fact sheet</a><a href="../support.html">Support</a><a href="../de/index.html" hreflang="de" lang="de">Deutsch</a></nav></details>
     <a class="badge-link header-badge" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-t-focus-session-planner&amp;mt=8"><img src="../assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
   </div>
 </header>
 <main id="main" class="wrap page tool">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span> <a href="../tools/index.html">Tools</a> <span aria-hidden="true">/</span> <span aria-current="page">Focus session planner</span></nav>
   <h1>Focus session planner</h1>
-  <p class="lead">Decide your breaks before you start, while you’re calm. Pick a start time, how long you want to work and a break pattern, and get the exact schedule.</p>
+  <p class="lead">Decide your breaks before you start, while you’re calm. Pick a start time, how long you want to work and a break pattern, and get the exact schedule and Focus Ring preview.</p>
   <div class="answer"><p><strong>Quick answer:</strong> for a 2-hour session starting at 9:00 with the classic Pomodoro pattern (25 minutes of work, 5 minutes of break), your breaks fall at 9:25, 9:55 and 10:25, and the last round runs to 11:00: 105 minutes of focused work. A break that would land on the finish line is dropped.</p></div>
 
 <form class="tool-box" id="plan" onsubmit="return false">
+  <div class="pill-row" style="margin-bottom:14px">
+    <button type="button" class="pill" data-preset-len="90" data-preset-pat="50/10">Deep work (90 min)</button>
+    <button type="button" class="pill" data-preset-len="45" data-preset-pat="25/5">Quick study (45 min)</button>
+    <button type="button" class="pill" data-preset-len="120" data-preset-pat="25/5">2 hr Pomodoro</button>
+    <button type="button" class="pill" data-preset-len="180" data-preset-pat="52/17">3 hr 52/17</button>
+  </div>
   <div class="tool-row">
     <div><label for="start">Start time</label><input id="start" type="time" value="09:00"></div>
     <div><label for="len">Session length</label><select id="len">
@@ -145,11 +162,23 @@
       <option value="0/0">No breaks</option></select></div>
   </div>
   <div class="result" aria-live="polite">
-    <div class="timeline" id="bar" role="img" aria-label="Timeline of the session with breaks"></div>
-    <div class="timeline-legend"><span id="t0">9:00</span><span id="t1">11:00</span></div>
-    <p class="big" id="summary">105 min of focus</p>
+    <div class="planner-split">
+      <div>
+        <div class="timeline" id="bar" role="img" aria-label="Timeline of the session with breaks"></div>
+        <div class="timeline-legend"><span id="t0">9:00 AM</span><span id="t1">11:00 AM</span></div>
+        <p class="big" id="summary">105 min of focus</p>
+      </div>
+      <div class="ring-wrap" style="width:168px;height:168px;margin-inline:auto">
+        <svg class="ring-svg" id="ringPreview" viewBox="0 0 168 168" role="img" aria-label="Focus ring preview showing planned breaks in red"></svg>
+        <div class="ring-center"><span class="ring-time" id="ringLabel" style="font-size:1.35rem">120m</span><span class="ring-sub">Focus ring</span></div>
+      </div>
+    </div>
     <ol class="steps" id="list"></ol>
     <p class="note" id="fit"></p>
+    <div class="tool-actions">
+      <button type="button" class="btn-outline" id="copyPlan">Copy schedule</button>
+      <span class="copy-status" id="copyStatus" aria-live="polite"></span>
+    </div>
   </div>
 </form>
 
@@ -176,20 +205,25 @@
   <li>Add a break at the time from your plan and pick the apps that open (free: one break per block, Pro: up to three). WeFocus breaks last 2 to 15 minutes, so for a plan with longer breaks or more than three, start a new block after each long break.</li>
   <li>Choose how ending early works — a 60-second wait is a good start — and tap <strong>Start focus</strong>.</li>
 </ol>
-<p>Prefer Apple’s built-in tools? A Focus mode silences notifications, and Screen Time Schedule (Downtime on iOS 26 and earlier) blocks apps on a schedule, but neither opens one app for a planned break. See <a href="../guides/index.html">the guides</a> for both.</p>
+<p>Prefer Apple’s built-in tools? A Focus mode silences notifications, and Screen Time Schedule (Downtime on iOS 26 and earlier) blocks apps on a schedule, but neither opens one app for a planned break. See <a href="../guides/index.html">the guides</a> for both, or try the <a href="app-blocker-finder.html">app blocker finder</a>.</p>
 
-<details><summary>What is the best focus and break ratio?</summary><p>There’s no single best ratio. Shorter cycles like 25/5 help with starting; longer ones like 50/10 or 90/15 suit work that takes time to get into. Pick one, use it for a week and adjust.</p></details>
-<details><summary>What should I do during a break?</summary><p>Something that rests your attention: stand up, drink water, look out of a window, answer the one message you planned for. Scrolling a feed tends to make returning harder.</p></details>
-<details><summary>Does this planner save anything?</summary><p>No. It runs entirely in your browser.</p></details>
+<details><summary>What is the best focus and break ratio?</summary><p>There’s no single best ratio. Shorter cycles like 25/5 help with starting; longer ones like 50/10 or 90/15 suit work that takes time to get into. Pick one, try it for a week, and adjust.</p></details>
+<details><summary>Should I check my phone during a break?</summary><p>If you need to check messages or email, picking only that app — and keeping feeds and video blocked — lets you answer what’s needed without losing the break to scrolling. Standing up or looking away from screens is better when you don’t need the phone at all.</p></details>
+<details><summary>Does this tool save or upload my schedule?</summary><p>No. Everything runs in your browser; nothing is sent anywhere.</p></details>
+
 <aside class="cta" aria-label="Download WeFocus">
   <img src="../assets/icon-96.png" width="64" height="64" alt="WeFocus app icon" class="cta-icon">
   <div class="cta-body">
-    <p class="cta-title">Plan the break, then block the rest</p>
-    <p class="cta-text">WeFocus opens only the apps you planned, for the minutes you planned, then locks them again.</p>
+    <p class="cta-title">Run this plan with WeFocus</p>
+    <p class="cta-text">Block distracting apps for the session and open only the apps you need during each planned break.</p>
     <p class="rating"><span class="stars" style="--fill:96%" aria-hidden="true">★★★★★</span> <strong>4.8</strong> on the App Store · from 22 ratings</p>
   </div>
   <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-t-focus-session-planner&amp;mt=8"><img src="../assets/app-store-badge.svg" width="150" height="50" alt="Download on the App Store"></a>
 </aside>
+<section class="facts" aria-labelledby="facts-h">
+  <h2 id="facts-h">About WeFocus</h2>
+  <p>WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: Distraction Blocker”.</p>
+</section>
 
 </main>
 <footer class="site-footer">
@@ -199,11 +233,7 @@
       <p><strong>WeFocus</strong> — block the noise, plan the break, finish the work.</p>
       <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-t-focus-session-planner&amp;mt=8"><img src="../assets/app-store-badge.svg" width="135" height="45" alt="Download on the App Store"></a>
     </div>
-    <nav class="footer-links" aria-label="Footer">
-      <a href="../guides/index.html">Guides</a><a href="../tools/index.html">Tools</a>
-      <a href="../compare/index.html">Compare</a><a href="../about.html">About</a>
-      <a href="../press.html">Fact sheet</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a>
-    </nav>
+    <nav class="footer-links" aria-label="Footer"><a href="../guides/index.html">Guides</a><a href="../tools/index.html">Tools</a><a href="../compare/index.html">Compare</a><a href="../about.html">About</a><a href="../press.html">Fact sheet</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../de/index.html" hreflang="de">Deutsch</a></nav>
     <p class="fine">© 2026 Mohamed Elatabany. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
   </div>
 </footer>

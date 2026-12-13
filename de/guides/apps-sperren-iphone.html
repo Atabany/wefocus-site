@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Apps auf dem iPhone sperren (iOS 27 &amp; iOS 26 Anleitung)</title>
+<meta name="description" content="So sperrst du ablenkende Apps auf dem iPhone kostenlos mit Bildschirmzeit (Bildschirmzeitplan &amp; Nutzungszeiten unter iOS 27) oder zeitlich mit WeFocus.">
+<link rel="canonical" href="https://wefocusapp.com/de/guides/apps-sperren-iphone.html">
+<link rel="alternate" hreflang="en" href="https://wefocusapp.com/guides/how-to-block-apps-on-iphone.html">
+<link rel="alternate" hreflang="de" href="https://wefocusapp.com/de/guides/apps-sperren-iphone.html">
+<link rel="alternate" hreflang="x-default" href="https://wefocusapp.com/guides/how-to-block-apps-on-iphone.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6748588045">
+<meta name="theme-color" content="#F1EDE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E0E0D" media="(prefers-color-scheme: dark)">
+<meta name="author" content="Mohamed Elatabany">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="WeFocus">
+<meta property="og:title" content="Apps auf dem iPhone sperren (iOS 27 &amp; iOS 26 Anleitung)">
+<meta property="og:description" content="So sperrst du ablenkende Apps auf dem iPhone kostenlos mit Bildschirmzeit (Bildschirmzeitplan &amp; Nutzungszeiten unter iOS 27) oder zeitlich mit WeFocus.">
+<meta property="og:url" content="https://wefocusapp.com/de/guides/apps-sperren-iphone.html">
+<meta property="og:image" content="https://wefocusapp.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="WeFocus: the focus ring with a planned break, beside the app icon">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Apps auf dem iPhone sperren (iOS 27 &amp; iOS 26 Anleitung)">
+<meta name="twitter:description" content="So sperrst du ablenkende Apps auf dem iPhone kostenlos mit Bildschirmzeit (Bildschirmzeitplan &amp; Nutzungszeiten unter iOS 27) oder zeitlich mit WeFocus.">
+<meta name="twitter:image" content="https://wefocusapp.com/assets/og.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="alternate" type="text/plain" title="WeFocus LLM summary" href="https://wefocusapp.com/llms.txt">
+<link rel="alternate" type="application/json" title="WeFocus verified facts" href="https://wefocusapp.com/facts.json">
+<link rel="alternate" type="application/atom+xml" title="WeFocus guides and tools" href="https://wefocusapp.com/feed.xml">
+<link rel="stylesheet" href="../../assets/style.css?v=4">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://wefocusapp.com/about.html#author",
+   "name": "Mohamed Elatabany",
+   "url": "https://wefocusapp.com/about.html",
+   "jobTitle": "Independent iOS developer",
+   "knowsAbout": [
+    "iOS development",
+    "Apple Screen Time API",
+    "Family Controls",
+    "Digital wellbeing"
+   ],
+   "sameAs": [
+    "https://github.com/Atabany"
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Apps auf dem iPhone sperren",
+   "description": "So sperrst du ablenkende Apps auf dem iPhone kostenlos mit Bildschirmzeit (Bildschirmzeitplan & Nutzungszeiten unter iOS 27) oder zeitlich mit WeFocus.",
+   "url": "https://wefocusapp.com/de/guides/apps-sperren-iphone.html",
+   "image": "https://wefocusapp.com/assets/og.png",
+   "datePublished": "2026-12-13",
+   "dateModified": "2026-12-13",
+   "inLanguage": "de",
+   "author": {
+    "@id": "https://wefocusapp.com/about.html#author"
+   },
+   "publisher": {
+    "@id": "https://wefocusapp.com/about.html#author"
+   },
+   "mainEntityOfPage": "https://wefocusapp.com/de/guides/apps-sperren-iphone.html",
+   "about": {
+    "@type": "Thing",
+    "name": "Apps auf dem iPhone sperren"
+   },
+   "mentions": {
+    "@id": "https://wefocusapp.com/#app"
+   },
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     "h1",
+     ".answer"
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Kann ich Apps auf dem iPhone kostenlos sperren?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Apples Bildschirmzeit ist bereits auf jedem iPhone enthalten. Auch WeFocus lässt sich gratis laden und enthält unbegrenzte Fokuszeiten, eine Kurzpause pro Fokuszeit, drei Modi, einen Zeitplan und ein Tageslimit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Bleiben Anrufe und der Wecker trotz App-Sperre erreichbar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Telefon, Wecker und alle Apps, die du nicht zum Sperren auswählst, funktionieren völlig normal weiter."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kann ein App-Blocker sehen, welche Apps ich sperre?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nein. Über Apples Family-Controls-Schnittstelle erhält WeFocus nur anonyme System-Tokens statt App-Namen, und alle Daten bleiben auf deinem Gerät."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Startseite",
+     "item": "https://wefocusapp.com/de/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Apps auf dem iPhone sperren",
+     "item": "https://wefocusapp.com/de/guides/apps-sperren-iphone.html"
+    }
+   ]
+  }
+ ]
+}</script>
+<script src="../../assets/app-bar.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="../../de/index.html"><img src="../../assets/icon-96.png" width="32" height="32" alt=""><span>WeFocus</span></a>
+    <nav class="main-nav" aria-label="Main"><a href="../../de/guides/apps-sperren-iphone.html">Apps sperren</a><a href="../../de/compare/beste-app-blocker-iphone.html">Vergleich</a><a href="../../de/tools/bildschirmzeit-rechner.html">Rechner</a><a href="../../about.html">Über</a></nav>
+    <a class="lang-switch" href="../../guides/how-to-block-apps-on-iphone.html" hreflang="en" lang="en">EN</a>
+    <details class="nav-menu"><summary>Menü</summary><nav aria-label="Menü"><a href="../../de/guides/apps-sperren-iphone.html">Apps sperren</a><a href="../../de/compare/beste-app-blocker-iphone.html">Vergleich</a><a href="../../de/tools/bildschirmzeit-rechner.html">Rechner</a><a href="../../about.html">Über</a><a href="../../support.html">Support</a><a href="../../guides/how-to-block-apps-on-iphone.html" hreflang="en" lang="en">English</a></nav></details>
+    <a class="badge-link header-badge" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-de-g-apps-sperren-iphone&amp;mt=8"><img src="../../assets/app-store-badge.svg" width="120" height="40" alt="Im App Store laden"></a>
+  </div>
+</header>
+<main id="main" class="wrap article">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../de/index.html">Startseite</a> <span aria-hidden="true">/</span> <span aria-current="page">Apps auf dem iPhone sperren</span></nav>
+  <article>
+    <h1>Apps auf dem iPhone sperren</h1>
+    <p class="lead">Mit Apples Bildschirmzeit kannst du Apps direkt auf dem iPhone sperren — ohne Zusatzkosten. Hier sind die genauen Menüs für iOS 27 und iOS 26 sowie die Lösung, wenn du „Limit ignorieren“ zu leicht wegtippst.</p>
+    <p class="byline">Von <a href="../../about.html" rel="author">Mohamed Elatabany</a>, Entwickler von WeFocus · Aktualisiert <time datetime="2026-12-13">Dezember 2026</time></p>
+    <nav class="toc" aria-label="Auf dieser Seite"><p class="toc-title">Auf dieser Seite</p><ol><li><a href="#was-sich-unter-ios-27-bei-bildschirmzeit-geaendert-hat">Was sich unter iOS 27 bei Bildschirmzeit geändert hat</a></li><li><a href="#methode-1-einzelne-apps-dauerhaft-oder-zeitlich-mit-bildschirmzeit-sperren">Methode 1: Einzelne Apps dauerhaft oder zeitlich mit Bildschirmzeit sperren</a></li><li><a href="#methode-2-apps-sofort-fuer-eine-fokuszeit-sperren-mit-geplanter-kurzpause">Methode 2: Apps sofort für eine Fokuszeit sperren — mit geplanter Kurzpause</a></li><li><a href="#weiterlesen">Weiterlesen</a></li><li><a href="#haeufige-fragen">Häufige Fragen</a></li></ol></nav>
+    <div class="answer"><p><strong>Kurzantwort:</strong> Öffne unter iOS 27 <span class="path">Einstellungen → Bildschirmzeit → Apps &amp; Websites</span>, tippe auf eine App und wähle <strong>App sperren</strong> — oder lege feste Zeiten über <strong>Bildschirmzeitplan</strong> und Tagesbudgets über <strong>Nutzungszeiten</strong> fest. Unter iOS 26 und früher heißen diese Bereiche <strong>Auszeit</strong> und <strong>App-Limits</strong>.</p></div>
+
+<h2 id="was-sich-unter-ios-27-bei-bildschirmzeit-geaendert-hat">Was sich unter iOS 27 bei Bildschirmzeit geändert hat</h2>
+<p>Apple hat die Bezeichnungen in iOS 27 überarbeitet. Viele ältere Anleitungen nennen noch die früheren Namen:</p>
+<table class="stack">
+  <thead><tr><th>Funktion</th><th>iOS 27</th><th>iOS 26 und früher</th></tr></thead>
+  <tbody>
+    <tr><td data-label="Funktion">Feste Sperrzeiten (z. B. abends)</td><td data-label="iOS 27"><strong>Bildschirmzeitplan</strong></td><td data-label="iOS 26 und früher">Auszeit</td></tr>
+    <tr><td data-label="Funktion">Tägliches Zeitbudget pro Kategorie</td><td data-label="iOS 27"><strong>Nutzungszeiten</strong></td><td data-label="iOS 26 und früher">App-Limits</td></tr>
+    <tr><td data-label="Funktion">Einzelne Apps oder Websites direkt sperren</td><td data-label="iOS 27"><strong>Apps &amp; Websites</strong> (Erlaubt | Gesperrt)</td><td data-label="iOS 26 und früher">App-Limits (1 Min.) / Inhaltsbeschränkungen</td></tr>
+  </tbody>
+</table>
+
+<h2 id="methode-1-einzelne-apps-dauerhaft-oder-zeitlich-mit-bildschirmzeit-sperren">Methode 1: Einzelne Apps dauerhaft oder zeitlich mit Bildschirmzeit sperren</h2>
+<h3>Unter iOS 27</h3>
+<ol class="steps">
+  <li>Öffne <span class="path">Einstellungen → Bildschirmzeit</span> und aktiviere bei Bedarf <strong>App- &amp; Websiteaktivität</strong>.</li>
+  <li>Tippe auf <strong>Apps &amp; Websites</strong>, suche die gewünschte App (zum Beispiel Instagram oder TikTok), tippe sie an und wähle <strong>App sperren</strong>.</li>
+  <li>Für feste Uhrzeiten öffne <strong>Bildschirmzeitplan</strong>, aktiviere den Plan und stelle die erlaubten Stunden ein (außerhalb davon sind Apps gesperrt).</li>
+  <li>Für ein Tageslimit wähle <strong>Nutzungszeiten</strong> und lege ein Budget für Kategorien wie Soziale Netze fest.</li>
+</ol>
+<h3>Unter iOS 26 und früher</h3>
+<ol class="steps">
+  <li>Öffne <span class="path">Einstellungen → Bildschirmzeit → App-Limits → Limit hinzufügen</span>.</li>
+  <li>Wähle eine Kategorie oder einzelne Apps, tippe auf <strong>Weiter</strong>, stell die Zeit ein (z. B. 15 Minuten oder 1 Minute für eine dauerhafte Sperre) und aktiviere <strong>Am Ende des Limits blockieren</strong>.</li>
+  <li>Für feste Sperrzeiten am Abend öffne <strong>Auszeit</strong> und aktiviere <strong>Geplant</strong>.</li>
+</ol>
+<p class="note">Wenn du keinen fremden Bildschirmzeit-Code gesetzt hast, zeigt iOS beim Erreichen des Limits allerdings „Limit ignorieren“ direkt auf dem Bildschirm an. Mehr dazu: <a href="bildschirmzeit-limit-funktioniert-nicht.html">Warum Bildschirmzeit-Limits oft nicht halten</a>.</p>
+
+<h2 id="methode-2-apps-sofort-fuer-eine-fokuszeit-sperren-mit-geplanter-kurzpause">Methode 2: Apps sofort für eine Fokuszeit sperren — mit geplanter Kurzpause</h2>
+<p>Apples Bildschirmzeit eignet sich gut für grobe Tagesregeln, hat aber keinen Ein-Tipp-Timer für eine 90-Minuten-Arbeitsphase und zwingt dich bei einer wichtigen Nachricht oft dazu, die Sperre komplett aufzuheben.</p>
+<p>Mit <strong>WeFocus</strong> (auf Basis von Apples Bildschirmzeit) entscheidest du vor dem Start:</p>
+<ol class="steps">
+  <li><strong>Apps, Kategorien oder Websites wählen</strong> und eine Dauer von 15 Minuten bis 8 Stunden einstellen.</li>
+  <li><strong>Kurzpause vorab planen:</strong> Zum Beispiel um 10:25 Uhr für 5 Minuten nur Nachrichten öffnen. Instagram, TikTok und YouTube bleiben gesperrt, und nach 5 Minuten sperrt sich Nachrichten von selbst wieder.</li>
+  <li><strong>Regel fürs vorzeitige Beenden festlegen:</strong> 60 Sekunden warten, eine Minute atmen, einen Satz abtippen, drei Rechenaufgaben, 10 Sekunden gedrückt halten, kurz begründen oder mit Pro <strong>Gar nicht</strong>.</li>
+</ol>
+<p>Für regelmäßige Zeiten bietet WeFocus zudem Wochen-Zeitpläne (Schlafenszeit, Arbeitszeit) und Tageslimits, die bis Mitternacht durchhalten — ganz ohne Konto und ohne Werbung.</p>
+
+<h2 id="weiterlesen">Weiterlesen</h2>
+<ul class="tight">
+  <li><a href="websites-sperren-safari-iphone.html">Websites auf dem iPhone in Safari sperren</a></li>
+  <li><a href="bildschirmzeit-limit-funktioniert-nicht.html">Bildschirmzeit-Limit funktioniert nicht? 7 Lösungen</a></li>
+  <li><a href="../compare/beste-app-blocker-iphone.html">Die besten App-Blocker fürs iPhone im Vergleich</a></li>
+  <li><a href="../tools/bildschirmzeit-rechner.html">Bildschirmzeit-Rechner: Wie viel Zeit im Jahr?</a></li>
+</ul>
+
+<h2 id="haeufige-fragen">Häufige Fragen</h2>
+<details><summary>Kann ich Apps auf dem iPhone kostenlos sperren?</summary><p>Ja. Apples Bildschirmzeit ist bereits auf jedem iPhone enthalten. Auch WeFocus lässt sich gratis laden und enthält unbegrenzte Fokuszeiten, eine Kurzpause pro Fokuszeit, drei Modi, einen Zeitplan und ein Tageslimit.</p></details>
+<details><summary>Bleiben Anrufe und der Wecker trotz App-Sperre erreichbar?</summary><p>Ja. Telefon, Wecker und alle Apps, die du nicht zum Sperren auswählst, funktionieren völlig normal weiter.</p></details>
+<details><summary>Kann ein App-Blocker sehen, welche Apps ich sperre?</summary><p>Nein. Über Apples Family-Controls-Schnittstelle erhält WeFocus nur anonyme System-Tokens statt App-Namen, und alle Daten bleiben auf deinem Gerät.</p></details>
+
+    <aside class="cta" aria-label="WeFocus herunterladen">
+  <img src="../../assets/icon-96.png" width="64" height="64" alt="WeFocus app icon" class="cta-icon">
+  <div class="cta-body">
+    <p class="cta-title">Mit WeFocus sperren</p>
+    <p class="cta-text">Gratis starten. Kein Konto — deine App-Auswahl und Nutzung bleiben auf deinem iPhone.</p>
+    <p class="rating"><span class="stars" style="--fill:96%" aria-hidden="true">★★★★★</span> <strong>4.8</strong> im App Store · aus 22 weltweiten Bewertungen</p>
+  </div>
+  <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-de-g-apps-sperren-iphone&amp;mt=8"><img src="../../assets/app-store-badge.svg" width="150" height="50" alt="Im App Store laden"></a>
+</aside>
+    <section class="facts" aria-labelledby="facts-h">
+  <h2 id="facts-h">Über WeFocus</h2>
+  <p>WeFocus ist ein App- und Website-Blocker für iPhone und iPad (ab iOS 17) vom unabhängigen Entwickler Mohamed Elatabany auf Basis von Apples Bildschirmzeit. Du wählst Apps, App-Kategorien oder Websites sowie eine Dauer von 15 Minuten bis 8 Stunden; WeFocus sperrt sie, bis die Zeit abgelaufen ist. Das Besondere sind geplante Kurzpausen: Vor dem Start legst du Uhrzeit, Dauer (2 bis 15 Minuten) und die gewünschten Apps fest — genau dann öffnen sich nur diese Apps und sperren sich danach von selbst wieder, während die Fokuszeit weiterläuft. Außerdem bestimmst du vorab die Regel fürs vorzeitige Beenden, von jederzeit bis gar nicht. Dazu kommen gespeicherte Modi, Wochen-Zeitpläne, Tageslimits, ein Bildschirmzeit-Bericht und ein Verlauf abgeschlossener Fokuszeiten. Kein Konto, keine Werbung, alle App-Auswahlen und Nutzungsdaten bleiben auf deinem Gerät. WeFocus lässt sich gratis laden; WeFocus Pro (monatlich, jährlich oder als Einmalkauf) erweitert Kurzpausen, Modi, Zeitpläne, Limits, strengere Regeln und den gesamten Verlauf. Im App Store steht WeFocus als „WeFocus: Schluss mit Ablenkung“ mit 4.8★ aus 22 weltweiten Bewertungen.</p>
+</section>
+    <p class="correction">Etwas veraltet oder unklar? <a href="../../support.html">Schreib mir kurz</a>, ich korrigiere es direkt.</p>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cta">
+      <img src="../../assets/icon-96.png" width="48" height="48" alt="WeFocus app icon">
+      <p><strong>WeFocus</strong> — Ablenkungen sperren, Pausen planen, ruhig arbeiten.</p>
+      <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-de-g-apps-sperren-iphone&amp;mt=8"><img src="../../assets/app-store-badge.svg" width="135" height="45" alt="Im App Store laden"></a>
+    </div>
+    <nav class="footer-links" aria-label="Footer"><a href="../../de/index.html">Start</a><a href="../../de/guides/apps-sperren-iphone.html">Apps sperren</a><a href="../../de/compare/beste-app-blocker-iphone.html">Vergleich</a><a href="../../de/tools/bildschirmzeit-rechner.html">Rechner</a><a href="../../about.html">Über</a><a href="../../support.html">Support</a><a href="../../privacy.html">Datenschutz</a><a href="../../terms.html">Nutzungsbedingungen</a><a href="../../index.html" hreflang="en">English</a></nav>
+    <p class="fine">© 2026 Mohamed Elatabany. Apple, das Apple-Logo, iPhone und iPad sind Marken der Apple Inc., eingetragen in den USA und weiteren Ländern. App Store ist eine Dienstleistungsmarke der Apple Inc.</p>
+  </div>
+</footer>
+<div class="app-bar" data-app-bar hidden>
+  <img class="app-bar-icon" src="../../assets/icon-96.png" width="40" height="40" alt="">
+  <p class="app-bar-text"><strong>WeFocus</strong><span><span class="stars" aria-hidden="true">★</span> 4.8 aus 22 Bewertungen<span class="app-bar-free"> · Gratis</span></span></p>
+  <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-de-g-apps-sperren-iphone-bar&amp;mt=8"><img src="../../assets/app-store-badge.svg" width="120" height="40" alt="WeFocus im App Store laden"></a>
+</div>
+</body>
+</html>

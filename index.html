@@ -6,6 +6,9 @@
 <title>WeFocus: App Blocker for iPhone with Planned Breaks</title>
 <meta name="description" content="Block distracting apps and websites on iPhone for a set time, with breaks you plan before you start. Built on Screen Time. No account, no ads.">
 <link rel="canonical" href="https://wefocusapp.com/">
+<link rel="alternate" hreflang="en" href="https://wefocusapp.com/">
+<link rel="alternate" hreflang="de" href="https://wefocusapp.com/de/">
+<link rel="alternate" hreflang="x-default" href="https://wefocusapp.com/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="apple-itunes-app" content="app-id=6748588045">
 <meta name="theme-color" content="#F1EDE6" media="(prefers-color-scheme: light)">
@@ -27,7 +30,10 @@
 <meta name="twitter:image" content="https://wefocusapp.com/assets/og.png">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/style.css?v=3">
+<link rel="alternate" type="text/plain" title="WeFocus LLM summary" href="https://wefocusapp.com/llms.txt">
+<link rel="alternate" type="application/json" title="WeFocus verified facts" href="https://wefocusapp.com/facts.json">
+<link rel="alternate" type="application/atom+xml" title="WeFocus guides and tools" href="https://wefocusapp.com/feed.xml">
+<link rel="stylesheet" href="assets/style.css?v=4">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -37,6 +43,12 @@
    "name": "Mohamed Elatabany",
    "url": "https://wefocusapp.com/about.html",
    "jobTitle": "Independent iOS developer",
+   "knowsAbout": [
+    "iOS development",
+    "Apple Screen Time API",
+    "Family Controls",
+    "Digital wellbeing"
+   ],
    "sameAs": [
     "https://github.com/Atabany"
    ]
@@ -49,10 +61,31 @@
     "WeFocus: Distraction Blocker",
     "WeFocus: Schluss mit Ablenkung"
    ],
-   "description": "App and website blocker for iPhone and iPad built on Apple's Screen Time: timed focus blocks, breaks planned in advance, chosen ways to end early, modes, schedules and daily limits. No account; data stays on your device.",
+   "description": "App and website blocker for iPhone and iPad built on Apple's Screen Time: timed focus blocks, breaks planned in advance, eight chosen ways to end early, saved modes, weekly schedules and daily limits. No account, no ads; data stays on your device.",
+   "softwareVersion": "2.1.0",
    "operatingSystem": "iOS 17.0 or later",
+   "softwareRequirements": "iOS 17.0 or later",
+   "availableOnDevice": [
+    "iPhone",
+    "iPad"
+   ],
    "applicationCategory": "ProductivityApplication",
    "applicationSubCategory": "App blocker",
+   "isAccessibleForFree": true,
+   "permissions": "Apple Screen Time (Family Controls)",
+   "featureList": [
+    "Block apps, app categories, and Safari websites on iPhone and iPad using Apple Screen Time (Family Controls)",
+    "Timed focus blocks from 15 minutes to 8 hours with an animated focus ring",
+    "Planned breaks: schedule 2 to 15 minute windows for specific apps (like Messages or 2FA) while everything else stays blocked",
+    "Eight ending-early rules: any time, 60-second wait, minute of breathing, type a sentence, solve three sums, hold for 10 seconds, write why, or not possible",
+    "One-tap saved modes (Study, Deep work, Evening; 3 free, up to 20 with Pro)",
+    "Weekly schedules with Bedtime and Work hours templates, plus daily usage limits that hold until midnight",
+    "On-device Screen Time usage analytics (day, week, month, pickups, notifications) and finished block history",
+    "42 short essays on attention, deep work, dopamine, habits, and sleep",
+    "Lock Screen Live Activity, Dynamic Island countdown, and Home Screen and Lock Screen widgets",
+    "No account required, no ads, on-device Screen Time tokens, and an optional one-time Pro purchase"
+   ],
+   "keywords": "iPhone app blocker, Screen Time app blocker, planned breaks, website blocker iPhone, focus timer, distraction blocker",
    "url": "https://wefocusapp.com/",
    "downloadUrl": "https://apps.apple.com/app/id6748588045",
    "installUrl": "https://apps.apple.com/app/id6748588045",
@@ -72,7 +105,8 @@
    "offers": {
     "@type": "Offer",
     "price": "0",
-    "priceCurrency": "USD"
+    "priceCurrency": "USD",
+    "category": "Free with optional Pro"
    },
    "author": {
     "@id": "https://wefocusapp.com/about.html#author"
@@ -89,7 +123,10 @@
    "@id": "https://wefocusapp.com/#website",
    "name": "WeFocus",
    "url": "https://wefocusapp.com/",
-   "inLanguage": "en",
+   "inLanguage": [
+    "en",
+    "de"
+   ],
    "publisher": {
     "@id": "https://wefocusapp.com/about.html#author"
    }
@@ -157,7 +194,7 @@
   }
  ]
 }</script>
-<script src="assets/app-bar.js" defer></script>
+<script src="assets/demo.js" defer></script><script src="assets/app-bar.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -165,7 +202,8 @@
   <div class="wrap header-row">
     <a class="brand" href="index.html"><img src="assets/icon-96.png" width="32" height="32" alt=""><span>WeFocus</span></a>
     <nav class="main-nav" aria-label="Main"><a href="guides/index.html">Guides</a><a href="tools/index.html">Tools</a><a href="compare/index.html">Compare</a><a href="about.html">About</a></nav>
-    <details class="nav-menu"><summary>Menu</summary><nav aria-label="Menu"><a href="guides/index.html">Guides</a><a href="tools/index.html">Tools</a><a href="compare/index.html">Compare</a><a href="about.html">About</a><a href="press.html">Fact sheet</a><a href="support.html">Support</a></nav></details>
+    <a class="lang-switch" href="de/index.html" hreflang="de" lang="de">DE</a>
+    <details class="nav-menu"><summary>Menu</summary><nav aria-label="Menu"><a href="guides/index.html">Guides</a><a href="tools/index.html">Tools</a><a href="compare/index.html">Compare</a><a href="about.html">About</a><a href="press.html">Fact sheet</a><a href="support.html">Support</a><a href="de/index.html" hreflang="de" lang="de">Deutsch</a></nav></details>
     <a class="badge-link header-badge" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-home&amp;mt=8"><img src="assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
   </div>
 </header>
@@ -174,23 +212,150 @@
     <div class="hero-copy">
       <p class="eyebrow">App and website blocker for iPhone and iPad</p>
       <h1>Block the noise. <em>Plan the break</em> before you start.</h1>
-      <p class="lead">WeFocus blocks the apps that pull you away, for as long as you choose, using Apple’s Screen Time. Need one app halfway through? Plan it now: at that moment only that app opens, for a few minutes, then it locks again by itself.</p>
+      <p class="lead">WeFocus blocks the apps and websites that pull you away, for as long as you choose, using Apple’s Screen Time. Need one app halfway through? Plan it now: at that moment only that app opens, for a few minutes, then it locks again by itself.</p>
       <div class="hero-cta">
         <img class="app-icon" src="assets/icon-96.png" width="72" height="72" alt="WeFocus app icon">
         <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-home&amp;mt=8"><img src="assets/app-store-badge.svg" width="162" height="54" alt="Download on the App Store"></a>
+        <details class="qr-pop">
+          <summary>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM18 18h3v3h-3zM14 20h2"/></svg>
+            Scan on iPhone
+          </summary>
+          <div class="qr-card">
+            <img src="assets/qr-home.svg" width="180" height="180" alt="QR code to download WeFocus on the iPhone App Store">
+            <p><strong>Point your iPhone camera</strong>Opens WeFocus directly in the App Store.</p>
+          </div>
+        </details>
       </div>
-      <p class="rating"><span class="stars" style="--fill:96%" aria-hidden="true">★★★★★</span> <strong>4.8</strong> on the App Store · from 22 ratings</p>
-      <p class="hero-note">Free to download · No account · No ads · iOS 17 or later</p>
+      <div class="hero-proof">
+        <p class="rating"><span class="stars" style="--fill:96%" aria-hidden="true">★★★★★</span> <strong>4.8</strong> on the App Store · from 22 ratings</p>
+      </div>
+      <ul class="hero-chips" aria-label="Key facts">
+        <li>Free to download</li>
+        <li>No account or sign-in</li>
+        <li>No ads or tracking</li>
+        <li>One-time Pro option</li>
+        <li>iOS 17+</li>
+      </ul>
     </div>
     <div class="hero-media">
       <svg class="ring-art" viewBox="0 0 100 100" aria-hidden="true"><path d="M78 22 A40 40 0 1 0 86 34" fill="none" stroke="currentColor" stroke-width="9"/></svg>
       <div class="phone"><img src="assets/screen-plan.webp" width="600" height="1304" alt="WeFocus Focus screen: a 45-minute block ending at 5:49 PM with a break from 5:24 to 5:29 PM for one app, and ending early after a 60-second wait" fetchpriority="high"></div>
-      <p class="callout"><strong>One app opens at 5:24.</strong>For five minutes. Everything else stays blocked, and the block keeps running.</p>
+      <div class="hero-caption">
+        <span class="hero-caption-dot" aria-hidden="true"></span>
+        <p><strong>Planned break at 5:24 PM:</strong> one app opens for five minutes. Everything else stays blocked, and the block keeps running.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-alt" id="try-it">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-kicker">Interactive preview</span>
+      <h2 id="see-how-a-planned-break-works">See how a planned break works</h2>
+      <p>Scrub the focus ring or run a quick simulation. Notice how only the app you picked opens during the red break gap — then locks again on its own.</p>
+    </div>
+    <div class="studio" data-demo>
+      <div class="studio-controls">
+        <div>
+          <p class="studio-label">1. Pick a focus block</p>
+          <div class="pill-row">
+            <button type="button" class="pill" data-preset="deep" aria-pressed="true">Deep work · 90 min</button>
+            <button type="button" class="pill" data-preset="study" aria-pressed="false">Study · 45 min</button>
+            <button type="button" class="pill" data-preset="evening" aria-pressed="false">Evening · 2 hr</button>
+            <button type="button" class="pill" data-preset="strict" aria-pressed="false">Strict sprint · 1 hr</button>
+          </div>
+        </div>
+        <div>
+          <label class="studio-label" for="demo-scrubber">2. Scrub the session timeline</label>
+          <input id="demo-scrubber" class="studio-range" type="range" min="0" max="100" value="22" data-demo-range>
+          <div class="studio-play-row">
+            <button type="button" class="btn-outline" data-demo-play>Play simulation</button>
+            <span class="note">Red arc = planned break window</span>
+          </div>
+        </div>
+        <div>
+          <p class="studio-label">3. Choose how hard ending early is</p>
+          <div class="pill-row">
+            <button type="button" class="pill" data-rule="wait" aria-pressed="true">60-second wait</button>
+            <button type="button" class="pill" data-rule="breathe" aria-pressed="false">Breathing</button>
+            <button type="button" class="pill" data-rule="type" aria-pressed="false">Type a sentence</button>
+            <button type="button" class="pill" data-rule="sums" aria-pressed="false">Three sums</button>
+            <button type="button" class="pill" data-rule="hold" aria-pressed="false">Hold 10s</button>
+            <button type="button" class="pill" data-rule="why" aria-pressed="false">Write why</button>
+            <button type="button" class="pill" data-rule="none" aria-pressed="false">Not possible</button>
+          </div>
+        </div>
+        <div class="rule-preview" aria-live="polite">
+          <p data-rule-text><strong>60-second wait:</strong> A calm 60-second countdown before you can end early. Most urges pass before it hits zero.</p>
+        </div>
+      </div>
+      <div class="studio-stage" aria-live="polite">
+        <span class="ring-phase" data-ring-phase data-state="focus">Focus block running</span>
+        <div class="ring-wrap">
+          <svg class="ring-svg" viewBox="0 0 210 210" role="img" aria-label="Live WeFocus focus ring preview">
+            <circle class="ring-track" cx="105" cy="105" r="84"/>
+            <circle class="ring-block" cx="105" cy="105" r="84" data-ring-block/>
+            <circle class="ring-break" cx="105" cy="105" r="84" data-ring-break/>
+            <circle class="ring-hand" cx="189" cy="105" r="7" data-ring-hand/>
+          </svg>
+          <div class="ring-center">
+            <span class="ring-time" data-ring-time>70 min</span>
+            <span class="ring-sub" data-ring-sub>min left</span>
+          </div>
+        </div>
+        <div class="app-chips">
+          <div class="app-chip" data-app="break" data-status="blocked"><strong data-break-name>Messages</strong><span>Blocked</span></div>
+          <div class="app-chip" data-app="other" data-status="blocked"><strong>Instagram</strong><span>Blocked</span></div>
+          <div class="app-chip" data-app="other" data-status="blocked"><strong>YouTube</strong><span>Blocked</span></div>
+          <div class="app-chip" data-app="other" data-status="blocked"><strong>TikTok</strong><span>Blocked</span></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-kicker">Why people switch</span>
+      <h2 id="built-for-how-real-workdays-actually-happen">Built for how real workdays actually happen</h2>
+      <p>Most people abandon app blockers for one of two reasons: too easy to dismiss, or too rigid when one real message arrives.</p>
+    </div>
+    <div class="contrast-grid">
+      <div class="contrast-card">
+        <span class="contrast-tag">Built into iPhone</span>
+        <h3>Apple Screen Time</h3>
+        <ul>
+          <li>Free and already on your iPhone</li>
+          <li>“Ignore Limit” is one tap away without a passcode</li>
+          <li>No ad-hoc timed focus sessions with planned breaks</li>
+        </ul>
+      </div>
+      <div class="contrast-card">
+        <span class="contrast-tag">Typical strict blockers</span>
+        <h3>All-or-nothing blockers</h3>
+        <ul>
+          <li>Need one bank code or message? Unlock everything or stay stuck</li>
+          <li>Often require creating an account and paying a steep yearly subscription</li>
+          <li>Binary strict mode: either effortless to cancel or completely locked</li>
+        </ul>
+      </div>
+      <div class="contrast-card featured">
+        <span class="contrast-tag">Calm &amp; realistic</span>
+        <h3>WeFocus</h3>
+        <ul>
+          <li><strong>Planned breaks:</strong> only chosen apps open for 2–15 min, then lock again automatically</li>
+          <li><strong>8 ending rules:</strong> pick the exact exit friction before you start</li>
+          <li><strong>Private &amp; fair:</strong> no account, no ads, generous free tier, optional one-time Pro purchase</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-alt">
   <div class="wrap">
     <div class="section-head">
       <h2 id="how-it-works">How it works</h2>
@@ -236,14 +401,15 @@
         </ul>
         <p class="note">Two of these are free; Pro unlocks all eight.</p>
       </div>
-      <div class="phone"><img src="assets/screen-endings.webp" width="600" height="1304" alt="The Ending early list: any time, after a 60-second wait, breathe for a minute, type a sentence, solve three sums, hold for 10 seconds, write why, not possible" loading="lazy"></div>
+      <div class="phone"><img src="assets/screen-endings.webp" width="600" height="1304" alt="Ending early options: Any time, 60-second wait, Minute of breathing, Type a sentence, Solve three sums, Hold for 10 seconds, Write why, Not possible" loading="lazy"></div>
     </div>
     <div class="feature">
       <div class="feature-copy">
-        <h2 id="schedules-and-daily-limits">Schedules and daily limits</h2>
-        <p>Rules run without you opening the app. A schedule blocks the same apps at the same times every week — start from the Bedtime or Work hours template. A daily limit lets you use the chosen apps for, say, 45 minutes; after that they stay blocked until midnight.</p>
+        <h2 id="modes-schedules-and-daily-limits">Modes, schedules and daily limits</h2>
+        <p>Save your favourite combinations — Study, Deep work, Evening — as one-tap modes. Add weekly schedules (with Bedtime and Work hours templates) and daily limits that block apps until midnight once you’ve used them long enough.</p>
+        <p class="note">Free: three modes, one schedule and one daily limit. Pro: up to 20 modes and 12 schedules and limits.</p>
       </div>
-      <div class="phone"><img src="assets/screen-rules.webp" width="600" height="1304" alt="Rules: a Work hours schedule on weekdays 9 AM to 12 PM, a Bedtime schedule every day 10:30 PM to 7 AM, and a 45-minute daily limit for Social" loading="lazy"></div>
+      <div class="phone"><img src="assets/screen-rules.webp" width="600" height="1304" alt="Rules screen: a Bedtime schedule every day 10:30 PM to 7 AM, and a 45-minute daily limit for Social" loading="lazy"></div>
     </div>
     <div class="feature">
       <div class="feature-copy">
@@ -256,7 +422,7 @@
   </div>
 </section>
 
-<section class="band">
+<section class="band band-alt">
   <div class="wrap">
     <div class="section-head"><h2 id="private-by-design">Private by design</h2></div>
     <div class="grid3">
@@ -289,7 +455,7 @@
   </div>
 </section>
 
-<section class="band" id="pro">
+<section class="band band-alt" id="pro">
   <div class="wrap">
     <div class="section-head"><h2 id="free-with-pro-when-you-want-more">Free, with Pro when you want more</h2></div>
     <div class="pricing">
@@ -307,6 +473,26 @@
 
 <section class="band">
   <div class="wrap">
+    <div class="download-band">
+      <div>
+        <h2 id="ready-for-calmer-focus">Ready for calmer focus?</h2>
+        <p>Start your first focus block with a planned break in under a minute. Free to download on iPhone and iPad, with no account required.</p>
+        <div class="hero-cta" style="margin:0 0 8px">
+          <img class="app-icon" src="assets/icon-96.png" width="56" height="56" alt="WeFocus app icon">
+          <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-home&amp;mt=8"><img src="assets/app-store-badge.svg" width="150" height="50" alt="Download on the App Store"></a>
+        </div>
+        <p class="rating"><span class="stars" style="--fill:96%" aria-hidden="true">★★★★★</span> <strong>4.8</strong> on the App Store · from 22 ratings</p>
+      </div>
+      <div class="download-qr">
+        <img src="assets/qr-home.svg" width="136" height="136" alt="QR code to install WeFocus on iPhone" loading="lazy">
+        <span>Scan with iPhone</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-alt">
+  <div class="wrap">
     <h2 id="questions">Questions</h2>
     <details><summary>Is WeFocus free?</summary><p>Yes. WeFocus is free to download, and the free version blocks apps, categories and websites with one planned break per block, two ways to end early, three modes, one schedule and one daily limit. WeFocus Pro is optional and is a monthly or yearly subscription or a one-time purchase.</p></details>
     <details><summary>How does WeFocus block apps on iPhone?</summary><p>It uses Apple’s Screen Time API (Family Controls), the same system Screen Time uses. You allow access once, pick the apps, categories or websites, and iOS shows a shield over them until the block ends.</p></details>
@@ -320,9 +506,14 @@
 
 <section class="band">
   <div class="wrap">
-    <h2 id="guides">Guides</h2>
-    <ul class="cards"><li><span class="kicker">Guide</span><a href="guides/app-blocker-strict-mode-iphone.html">App blocker strict mode on iPhone: how strict should it be?</a><p>Strict mode in an iPhone app blocker means you can’t end a block early. Choose how strict, from a 60-second wait to no way out, and when each fits.</p></li><li><span class="kicker">Guide</span><a href="guides/block-apps-at-certain-times-iphone.html">How to block apps on iPhone at certain times</a><p>Block apps on iPhone during set hours: Screen Time Schedule on iOS 27, Downtime on iOS 26 and earlier, plus how to lock apps for a period starting now.</p></li><li><span class="kicker">Guide</span><a href="guides/block-apps-while-studying.html">How to block apps while studying on iPhone</a><p>Block social apps and games while you study on iPhone: Screen Time basics, then timed focus blocks with a break for messages and rules for exam season.</p></li><li><span class="kicker">Guide</span><a href="guides/block-instagram-on-iphone.html">How to block Instagram on iPhone (app, Safari and Reels)</a><p>Block the Instagram app and instagram.com in Safari with Screen Time on iOS 27 or iOS 26, then add a daily limit, a schedule or a break for DMs.</p></li><li><span class="kicker">Guide</span><a href="guides/block-websites-on-iphone.html">How to block websites on iPhone</a><p>Block a website on iPhone with Screen Time: Apps & Websites on iOS 27, Web Content on iOS 26 and earlier, plus Chrome and keeping the block in place.</p></li><li><span class="kicker">Guide</span><a href="guides/block-youtube-on-iphone.html">How to block YouTube on iPhone (app, Safari and Shorts)</a><p>Block the YouTube app and youtube.com on iPhone with Screen Time on iOS 27 or iOS 26, limit Shorts with YouTube’s own timer, and keep lectures you need.</p></li><li><span class="kicker">Guide</span><a href="guides/focus-mode-vs-app-blocker.html">Does Focus mode block apps on iPhone?</a><p>Focus silences notifications and can hide Home Screen pages, but apps still open. When to use Focus, Screen Time or an app blocker, and how to combine.</p></li><li><span class="kicker">Guide</span><a href="guides/how-to-block-apps-on-iphone.html">How to block apps on iPhone</a><p>Block an app on iPhone with Screen Time: the exact steps for iOS 27 (Apps & Websites, Time Allowances) and iOS 26 or earlier (App Limits).</p></li><li><span class="kicker">Guide</span><a href="guides/ios-27-screen-time-schedule-time-allowances.html">Where did Downtime go in iOS 27? Screen Time Schedule and Time Allowances explained</a><p>In iOS 27, Downtime is now Screen Time Schedule and App Limits are Time Allowances. Where each setting lives now and how to set them up.</p></li><li><span class="kicker">Guide</span><a href="guides/planned-breaks.html">App blocker with breaks: how planned breaks work</a><p>A planned break opens one or two apps for a few minutes in the middle of a long block, then locks them again. When to plan one, how long, and which apps.</p></li><li><span class="kicker">Guide</span><a href="guides/screen-time-limit-not-working.html">Screen Time limit not working on iPhone? What to check</a><p>Why an iPhone Screen Time limit doesn’t block an app, is too easy to ignore or doesn’t reset at midnight, with checks for iOS 27 and iOS 26.</p></li><li><span class="kicker">Guide</span><a href="guides/stop-doomscrolling-at-night.html">How to stop doomscrolling at night</a><p>How to stop scrolling in bed: a Screen Time Schedule (iOS 27) or Downtime (iOS 26), a bedtime block, the phone out of the bedroom, and the research.</p></li></ul>
-    <p><a href="guides/index.html">All guides</a> · <a href="tools/index.html">Free tools</a> · <a href="compare/index.html">Compare app blockers</a></p>
+    <div class="section-head">
+      <h2 id="free-tools-amp-guides">Free tools &amp; guides</h2>
+      <p>Interactive browser tools, honest blocker comparisons, and tested iOS 27 &amp; iOS 26 Screen Time guides.</p>
+    </div>
+    <ul class="cards"><li><span class="kicker">Tool</span><a href="tools/app-blocker-finder.html">Which iPhone app blocker fits you?</a><p>Answer 4 quick questions to find the best iPhone app blocker for your habit — Apple Screen Time, ScreenZen, one sec, Brick, Freedom, Opal, or WeFocus.</p></li><li><span class="kicker">Tool</span><a href="tools/focus-session-planner.html">Focus session planner</a><p>Plan a focus block with its breaks in advance: pick a start, length and break pattern (Pomodoro, 52/17, 90-minute) and get exact times to copy.</p></li><li><span class="kicker">Tool</span><a href="tools/screen-time-calculator.html">Screen time calculator</a><p>Enter your daily screen time and see it per week, month, year and lifetime, as a share of your waking hours, and what cutting 30 or 60 minutes gives back.</p></li></ul>
+    <h3 style="margin-top:2em">Popular guides</h3>
+    <ul class="cards"><li><span class="kicker">Guide</span><a href="guides/app-blocker-strict-mode-iphone.html">App blocker strict mode on iPhone: how strict should it be?</a><p>Strict mode in an iPhone app blocker means you can’t end a block early. Choose how strict, from a 60-second wait to no way out, and when each fits.</p></li><li><span class="kicker">Guide</span><a href="guides/block-apps-at-certain-times-iphone.html">How to block apps on iPhone at certain times</a><p>Block apps on iPhone during set hours: Screen Time Schedule on iOS 27, Downtime on iOS 26 and earlier, plus how to lock apps for a period starting now.</p></li><li><span class="kicker">Guide</span><a href="guides/block-apps-while-studying.html">How to block apps while studying on iPhone</a><p>Block social apps and games while you study on iPhone: Screen Time basics, then timed focus blocks with a break for messages and rules for exam season.</p></li><li><span class="kicker">Guide</span><a href="guides/block-instagram-on-iphone.html">How to block Instagram on iPhone (app, Safari and Reels)</a><p>Block the Instagram app and instagram.com in Safari with Screen Time on iOS 27 or iOS 26, then add a daily limit, a schedule or a break for DMs.</p></li><li><span class="kicker">Guide</span><a href="guides/block-tiktok-on-iphone.html">How to block TikTok on iPhone (app and website)</a><p>Block the TikTok app and tiktok.com on iPhone using iOS 27 and iOS 26 Screen Time, or lock TikTok on a schedule and daily limit with WeFocus.</p></li><li><span class="kicker">Guide</span><a href="guides/block-websites-on-iphone.html">How to block websites on iPhone</a><p>Block a website on iPhone with Screen Time: Apps & Websites on iOS 27, Web Content on iOS 26 and earlier, plus Chrome and keeping the block in place.</p></li><li><span class="kicker">Guide</span><a href="guides/block-youtube-on-iphone.html">How to block YouTube on iPhone (app, Safari and Shorts)</a><p>Block the YouTube app and youtube.com on iPhone with Screen Time on iOS 27 or iOS 26, limit Shorts with YouTube’s own timer, and keep lectures you need.</p></li><li><span class="kicker">Guide</span><a href="guides/focus-mode-vs-app-blocker.html">Does Focus mode block apps on iPhone?</a><p>Focus silences notifications and can hide Home Screen pages, but apps still open. When to use Focus, Screen Time or an app blocker, and how to combine.</p></li><li><span class="kicker">Guide</span><a href="guides/how-to-block-apps-on-iphone.html">How to block apps on iPhone</a><p>Block an app on iPhone with Screen Time: the exact steps for iOS 27 (Apps & Websites, Time Allowances) and iOS 26 or earlier (App Limits).</p></li><li><span class="kicker">Guide</span><a href="guides/ios-27-screen-time-schedule-time-allowances.html">Where did Downtime go in iOS 27? Screen Time Schedule and Time Allowances explained</a><p>In iOS 27, Downtime is now Screen Time Schedule and App Limits are Time Allowances. Where each setting lives now and how to set them up.</p></li><li><span class="kicker">Guide</span><a href="guides/phone-free-morning-iphone.html">How to have a phone-free morning on iPhone</a><p>Stop waking up to Instagram, TikTok or news. Set up a phone-free morning on iPhone using Screen Time Schedule, Shortcuts, or a WeFocus morning rule.</p></li><li><span class="kicker">Guide</span><a href="guides/planned-breaks.html">App blocker with breaks: how planned breaks work</a><p>A planned break opens one or two apps for a few minutes in the middle of a long block, then locks them again. When to plan one, how long, and which apps.</p></li><li><span class="kicker">Guide</span><a href="guides/screen-time-limit-not-working.html">Screen Time limit not working on iPhone? What to check</a><p>Why an iPhone Screen Time limit doesn’t block an app, is too easy to ignore or doesn’t reset at midnight, with checks for iOS 27 and iOS 26.</p></li><li><span class="kicker">Guide</span><a href="guides/screen-time-passcode-for-yourself.html">How to lock Screen Time settings for yourself on iPhone</a><p>Want a Screen Time passcode you can’t trivially ignore? How adults set up a self-control Screen Time passcode safely — plus software alternatives.</p></li><li><span class="kicker">Guide</span><a href="guides/screen-time-vs-app-blocker.html">Apple Screen Time vs an app blocker (for adults)</a><p>Built-in Apple Screen Time vs a dedicated iPhone app blocker: what iOS 27 Screen Time Schedule and Time Allowances do well, and where blockers help.</p></li><li><span class="kicker">Guide</span><a href="guides/stop-doomscrolling-at-night.html">How to stop doomscrolling at night</a><p>How to stop scrolling in bed: a Screen Time Schedule (iOS 27) or Downtime (iOS 26), a bedtime block, the phone out of the bedroom, and the research.</p></li></ul>
+    <p><a href="guides/index.html">All guides</a> · <a href="tools/index.html">All free tools</a> · <a href="compare/index.html">Compare app blockers</a> · <a href="de/index.html" hreflang="de">WeFocus auf Deutsch</a></p>
     <section class="facts" aria-labelledby="facts-h">
   <h2 id="facts-h">About WeFocus</h2>
   <p>WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: Distraction Blocker”.</p>
@@ -337,11 +528,7 @@
       <p><strong>WeFocus</strong> — block the noise, plan the break, finish the work.</p>
       <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-home&amp;mt=8"><img src="assets/app-store-badge.svg" width="135" height="45" alt="Download on the App Store"></a>
     </div>
-    <nav class="footer-links" aria-label="Footer">
-      <a href="guides/index.html">Guides</a><a href="tools/index.html">Tools</a>
-      <a href="compare/index.html">Compare</a><a href="about.html">About</a>
-      <a href="press.html">Fact sheet</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
-    </nav>
+    <nav class="footer-links" aria-label="Footer"><a href="guides/index.html">Guides</a><a href="tools/index.html">Tools</a><a href="compare/index.html">Compare</a><a href="about.html">About</a><a href="press.html">Fact sheet</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="de/index.html" hreflang="de">Deutsch</a></nav>
     <p class="fine">© 2026 Mohamed Elatabany. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
   </div>
 </footer>
