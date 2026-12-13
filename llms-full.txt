@@ -460,6 +460,25 @@ Not today. WeFocus is for iPhone and iPad (iOS 17 or later), in English and Germ
 
  
 
+### From the Focus Library
+
+ 
+- AttentionThe True Cost of a Quick CheckA ten-second phone glance costs an average of 23 minutes to refocus. What Gloria Mark’s research and attention residue mean for your day.
+
+- DopamineThe Modern Dopamine TrapWhy variable-reward feeds hijack dopamine, how the pleasure-pain seesaw works, and why adding friction beats willpower every time.
+
+- SleepThe First Hour Decides the DayChecking feeds in bed puts your brain into reactive mode before breakfast. Why protecting the first hour changes attention for the rest of the day.
+
+- HabitsFriction Is the LeverEvery second of friction between impulse and distraction weakens the habit loop. How to design phone boundaries that hold without relying on discipline.
+
+- SleepThe Hour Before SleepIt isn’t only blue light — emotional stimulation and alert feeds in bed delay deep sleep and drain tomorrow’s focus. What actually helps.
+
+- AttentionNotifications Are a TaxEven an unanswered buzz splits working memory. The research on notification interruptions and how to silence noise without missing real emergencies.
+
+ All Library essays (new essay every week; all 42 free in the app)
+
+ 
+
 ### Popular guides
 
  
@@ -495,7 +514,7 @@ Not today. WeFocus is for iPhone and iPad (iOS 17 or later), in English and Germ
 
 - GuideHow to stop doomscrolling at nightHow to stop scrolling in bed: a Screen Time Schedule (iOS 27) or Downtime (iOS 26), a bedtime block, the phone out of the bedroom, and the research.
 
- All guides · All free tools · Compare app blockers · WeFocus auf Deutsch
+ All guides · Focus Library · All free tools · Compare app blockers · WeFocus auf Deutsch
 
  
  
@@ -755,6 +774,9 @@ Ja. Neben dem kostenlosen Umfang gibt es WeFocus Pro auch als dauerhaften Einmal
 
  
 - ToolBildschirmzeit-RechnerRechne aus, wie viele volle Tage pro Jahr am Handy verschwinden.
+
+ 
+- BibliothekDie Fokus-Bibliothek (Essays)Kurze 5-Minuten-Essays über Dopamin, Aufmerksamkeit, Gewohnheiten und Schlaf.
 
  
 
@@ -1733,6 +1755,404 @@ Nein. Die reine Domain wie tiktok.com oder instagram.com genügt.
 
 Nutzt WeFocus ein VPN zum Sperren von Websites?
 Nein. WeFocus verwendet ausschließlich Apples eingebaute Bildschirmzeit-Schnittstelle — kein VPN, kein Umleiten deines Datenverkehrs.
+
+---
+
+# Benachrichtigungen sind eine Steuer
+URL: https://wefocusapp.com/de/library/benachrichtigungen-aufmerksamkeit-steuer.html
+Updated: 2026-12-13
+
+Jedes Badge auf dem Homescreen, jeder Ping, den du nicht ignorieren kannst, jedes „Du hast eine neue...“ kassiert eine kleine Gebühr in Aufmerksamkeit, Energie und leiser Anspannung. Die meisten haben dieses Recht nicht verdient.
+
+Auf einen Blick (Aufmerksamkeit, ca. 5 Min.): Jede Unterbrechung kostet ungefähr 23 Minuten Aufmerksamkeitserholung (Mark, UC Irvine). Multipliziere das mit deiner täglichen Benachrichtigungszahl.
+
+Entsperr jetzt dein Handy und schau auf den Home-Bildschirm. Zähl die roten Badges. Bei den meisten liegt die Zahl irgendwo zwischen 8 und 40: ungelesene E-Mails, wartende Nachrichten, App Stores mit Updates, Foto-Apps mit Backup-Wunsch, soziale Apps mit Blickverlangen. Jedes Badge ist eine kleine, höfliche Bitte um ein Stück deiner Aufmerksamkeit. Keines davon ist ein Notfall. Zusammen erheben sie eine Steuer.
+
+Der Preis ist real und messbar. Er ist außerdem fast vollständig optional. Fast niemand wird dir das erklären, weil die Apps, die Benachrichtigungen senden, um dieselbe Aufmerksamkeit konkurrieren, und die Betriebssysteme, die sie anzeigen, ihr Geld im Nachlauf dieses Wettbewerbs verdienen. Das Audit muss von dir kommen.
+
+## Was eine Benachrichtigung wirklich kostet
+
+Gloria Mark, die seit zwei Jahrzehnten an der UC Irvine Aufmerksamkeit in Büroumgebungen untersucht, hat den Preis von Unterbrechungen mit versicherungsmathematischer Präzision gemessen. Der zentrale Befund: Nach einer typischen Unterbrechung braucht ein Wissensarbeiter ungefähr 23 Minuten, um vollständig zur vorherigen Aufgabe zurückzukehren. Die Unterbrechung selbst ist kurz. Die Erholung ist es nicht.
+
+Ein Handy mit 80 Benachrichtigungen pro Tag liefert auf reiner Aufmerksamkeitsebene das Äquivalent einer Unterbrechung alle zwölf Minuten während des gesamten wachen Tages. Selbst wenn du die meisten ignorierst, feuert der Blick - die halbe Sekunde, in der du liest, was gekommen ist, entscheidest, ob du handeln musst, und das Handy wieder weglegst - dieselbe Kontextwechselsteuer im Gehirn. Das Badge muss nicht bearbeitet werden, um Schaden anzurichten. Es muss nur gesehen werden.
+
+Multipliziere 23 Minuten mit einer Tageszahl, und die Rechnung wird unangenehm. Ehrlich geprüft verlieren viele mehrere produktive Stunden pro Tag allein an Benachrichtigungsrückständen.
+
+## Die Anspannung, von der du nicht wusstest, dass du sie bezahlst
+
+Der Aufmerksamkeitspreis ist ein Konto. Der emotionale Preis ist ein anderes, oft größeres. Ein Badge ist neurologisch eine offene Schleife: eine ungelöste Aufgabe, die ihre Anwesenheit signalisiert. Das Gehirn ignoriert offene Schleifen nicht. Es hält sie im Arbeitsgedächtnis, leicht angespannt, bis sie geschlossen sind.
+
+Vierzig offene Schleifen auf einem Home-Bildschirm sind vierzig kleine ungelöste Spannungen, die im Hintergrund deines Nervensystems laufen, den ganzen Tag, jeden Tag. Menschen, die ein Benachrichtigungs-Audit machen und das meiste abschalten, beschreiben in den Tagen danach fast immer dasselbe Gefühl: eine Ruhe, von der sie nicht bemerkt hatten, dass sie fehlte. Die chronische leichte Alarmbereitschaft hebt sich. Die Stimmung wird besser. Der Schlaf wird besser. Das ist kein Placebo. Das Gehirn hat tatsächlich Arbeit geleistet, die es nicht leisten musste, und diese Arbeit hat Energie gekostet, die jetzt für etwas anderes frei ist.
+
+## Das Audit: jede Benachrichtigung jeder App, heute
+
+Die Intervention dauert einmal eine Stunde. Öffne auf iOS Einstellungen → Mitteilungen (oder das entsprechende Menü auf Android). Geh jede App durch. Triff für jede bewusst drei Entscheidungen: Darf sie ein Banner zeigen? Darf sie ein Badge zeigen? Darf sie einen Ton machen?
+
+Der Standard sollte aus sein - für alles. Eine kleine Zahl Apps verdient sich den Weg zurück auf an: Nachrichten bestimmter Menschen, Kalenderhinweise für die nächsten dreißig Minuten, ein Fahrdienst, wenn du gerade ein Auto bestellt hast, vielleicht der Notfallkanal deiner Arbeit. Die meisten schaffen es nicht.
+
+Soziale Apps verdienen es nicht. Nachrichten-Apps verdienen es nicht. Shopping-Apps ganz sicher nicht. E-Mail verdient es fast nie; der Posteingang ist in Ordnung, prüf ihn zweimal am Tag. Die überwältigende Mehrheit der Benachrichtigungen, an die du dich gewöhnt hast, erfüllt in deinem Leben keine Funktion, die nicht genauso gut erfüllt wäre, wenn du die App öffnest, wenn du selbst daran denkst.
+
+## Die Zwei-Fragen-Regel
+
+Eine einfachere Heuristik für das Audit, falls du nicht App für App nachdenken willst:
+
+Brauche ich das in Echtzeit? Wenn die Antwort nein lautet - wenn es warten kann, bis du die App selbst öffnest -, schalte die Benachrichtigung aus. Die meiste Kommunikation und fast alles Marketing fällt durch diesen Test.
+
+Wenn ja: von wem? Die meisten Systeme erlauben Einstellungen pro Kontakt oder pro Thread. Die richtige Antwort ist selten: jede Nachricht von jeder Person in dieser App. Sie lautet eher: Nachrichten von meinem Partner und meiner Mutter in Echtzeit. Alle anderen, wenn ich nachsehe.
+
+Ein Handy, das durch diesen Filter läuft, wird stundenlang wirklich ruhig und unterbricht nur noch für die kleine Gruppe von Dingen, die du ausdrücklich für unterbrechungswürdig erklärt hast. Am ersten Tag in diesem Zustand berichten viele von einer kleinen Überraschung: Das Handy ist jetzt viel weniger interessant. Das ist kein Fehler. Das ist der Sinn. Ein Handy, das sich deinen Blick durch wirklich nützliche Unterbrechung verdient statt durch hergestellte Dringlichkeit, ist das Handy, das du ursprünglich wolltest.
+
+## Wichtigste Erkenntnisse
+
+- Jede Unterbrechung kostet ungefähr 23 Minuten Aufmerksamkeitserholung (Mark, UC Irvine). Multipliziere das mit deiner täglichen Benachrichtigungszahl.
+- Badges sind offene Schleifen, die dein Nervensystem verfolgt, selbst wenn du sie ignorierst. Der Energiepreis ist real.
+- Der Standard sollte aus sein. Jede App muss sich Benachrichtigungen mit dem Zwei-Fragen-Filter zurückverdienen.
+- Zwei Fragen: Brauche ich das in Echtzeit? Wenn ja: von wem genau? Die meisten Apps fallen bei beiden durch.
+
+## Direkt umsetzen auf dem iPhone
+
+- Apps auf dem iPhone sperren
+- Die besten App-Blocker fürs iPhone
+
+## Weiterführende Literatur
+
+Gloria Mark, Attention Span (2023). Cal Newport, Digital Minimalism (2019).
+
+Dieser Text stammt aus der kostenlosen WeFocus-Bibliothek (42 kurze Essays über Aufmerksamkeit, Gewohnheiten und Schlaf, direkt offline in der App). Alle erschienenen Essays ansehen.
+
+Wo finde ich alle 42 Essays der WeFocus-Bibliothek?
+Alle 42 Essays sind dauerhaft kostenlos im Tab Bibliothek der WeFocus-App für iPhone und iPad enthalten — ohne Konto und offline lesbar. Auf dieser Website erscheint jede Woche ein weiteres Essay frei im Browser.
+
+---
+
+# Die erste Stunde entscheidet den Tag
+URL: https://wefocusapp.com/de/library/erste-stunde-des-tages.html
+Updated: 2026-12-13
+
+Was du in den ersten sechzig Minuten nach dem Aufwachen tust, setzt Aufmerksamkeit, Stimmung und kognitive Obergrenze für die nächsten zwölf Stunden. Viele sabotieren sich, bevor sie richtig wach sind.
+
+Auf einen Blick (Schlaf, ca. 6 Min.): Die erste Stunde setzt die kognitive und emotionale Obergrenze des Tages. Was du zuerst lädst, gewinnt.
+
+Der Wecker klingelt. Noch bevor deine Augen richtig offen sind, hat deine Hand das Handy gefunden. Dreißig Sekunden später scrollst du: Nachrichten, E-Mails, eine Benachrichtigung aus dem Gruppenchat, eine Instagram-Story von jemandem, mit dem du studiert hast. Du bist noch nicht aufgestanden. Aber du bist schon seit drei Minuten im Reaktionsmodus.
+
+Das ist inzwischen der Standardmorgen vieler Menschen, und er ist leise verheerend. Nicht wegen eines einzelnen Inputs, sondern wegen dessen, was die erste Stunde ist: das formbarste und richtungsgebendste Fenster des ganzen Tages. Das Gehirn ist frisch hochgefahren, die Neurochemie wird kalibriert, und die Umgebungssignale dieser Minuten prägen den Ton der nächsten zwölf Stunden. Die meisten von uns lassen Fremde und Algorithmen diesen Ton setzen.
+
+## Die Cortisol-Aufwachreaktion
+
+In den ersten 30 bis 45 Minuten nach dem Aufwachen vollzieht der Körper eine präzise hormonelle Übergabe: die Cortisol-Aufwachreaktion. Cortisol steigt ungefähr 50 % über den ohnehin erhöhten Morgenwert. Das ist kein Stress. Das ist die bevorzugte Art des Körpers, wach zu werden. Cortisol mobilisiert Glukose, schärft die Aufmerksamkeit und bringt das autonome Nervensystem in Richtung Handlung.
+
+Dieser Anstieg ist grobkantig: Er unterscheidet nicht zwischen „aus dem Bett steigen und in die Küche gehen“ und „eine passiv-aggressive E-Mail lesen und ein Engegefühl in der Brust spüren“. Wenn der erste Cortisol-Peak des Tages von einer echten oder wahrgenommenen Bedrohung eingefärbt wird, läuft die Stressreaktion des restlichen Tages von einer höheren Grundlinie aus. Menschen, die direkt nach dem Aufwachen stark aufwühlende Nachrichten scrollen, zeigen zwei Stunden später messbar erhöhtes Cortisol im Vergleich zu Menschen, die das nicht tun. Das System wäre ohnehin angesprungen. Womit du es fütterst, bestimmt die Färbung.
+
+## Licht ist das Mastersignal
+
+Von allen Hebeln, die jemand nutzen kann, um am Vormittag wach und zu einer vernünftigen Zeit müde zu sein, ist keiner so stark wie helles Tageslicht im Freien innerhalb der ersten Stunde nach dem Aufwachen. Die Melanopsin-Rezeptoren in der Netzhaut - andere als jene, mit denen du Farben siehst - lesen Wellenlänge und Intensität des eintreffenden Lichts und verankern damit das gesamte zirkadiane System: Cortisol, den Melatoninbeginn ungefähr 16 Stunden später, Körpertemperatur, Hunger und Stimmung.
+
+Die nötige Dosis ist hoch. Innenlicht liegt selbst in hellen Büros oft bei ungefähr 500 Lux. Bewölktes Tageslicht draußen erreicht etwa 10.000. Direkte Sonne 100.000. Fünf bis zehn Minuten draußen, mit offenen Augen - nicht in die Sonne starren, nur zur helleren Hälfte des Himmels ausrichten -, entsprechen grob einer Stunde Innenbeleuchtung. Für jemanden, der um 11 Uhr benommen und um 23 Uhr hellwach ist, ist das die wirksamste nicht-medikamentöse Maßnahme.
+
+## Was das Handy mit der Morgenkognition macht
+
+Der handyzentrierte Morgen hat neben der Cortisolfrage einen zweiten, subtileren Preis. In der ersten Stunde entscheidet das Gehirn, wofür es an diesem Tag da ist. Identität, Absicht, die Frage „Was tut die Version von mir, die ich sein will, heute?“ - all das wird implizit durch das beantwortet, was in diesem Fenster vor den Augen liegt.
+
+Ein Morgen, der mit den Prioritäten von dreißig anderen Menschen beginnt - E-Mails, Benachrichtigungen, Nachrichten -, ist ein Morgen, in dem die eigenen Prioritäten nie ganz Form annehmen. Der erste kognitive Schritt des Tages ist reaktiv, und der restliche Tag übernimmt diese Haltung. Menschen, die morgens zuverlässig anspruchsvolle, originelle Arbeit leisten, beschreiben fast alle dasselbe Protokoll: Das Handy bleibt unberührt, bis die harte Sache begonnen hat. Nicht beendet - begonnen. Danach ist der Posteingang in Ordnung.
+
+## Das Protokoll, das nichts kostet
+
+Drei Schritte, keiner davon teuer:
+
+Kein Handy in den ersten sechzig Minuten nach dem Aufwachen. Lade es in einem anderen Raum. Benutze einen echten Wecker. Ja, der Drang zu schauen ist stark. Genau das ist der Punkt: Der Drang selbst ist das, was du abtrainierst.
+
+Zehn Minuten Tageslicht im Freien innerhalb der ersten Stunde. Kaffee auf dem Balkon oder vor der Haustür, ein Gang um den Block, notfalls ein Platz am offenen Fenster. Bewölkte Tage zählen.
+
+Die schwerste Aufgabe zuerst, vor den leichten. Die meisten Menschen legen schwierige Arbeit in die Mitte des Tages, nachdem sie sich mit E-Mails „warm gemacht“ haben. Dieses Warmmachen ist das Problem. Die harte Aufgabe ist das, wofür das morgendliche Gehirn da ist. Zieh sie nach vorne, schieb leichte Aufgaben nach hinten. Nach einer Woche wird der Tag sich anders anfühlen.
+
+## Wichtigste Erkenntnisse
+
+- Die erste Stunde setzt die kognitive und emotionale Obergrenze des Tages. Was du zuerst lädst, gewinnt.
+- Helles Tageslicht im Freien innerhalb von 30 Minuten nach dem Aufwachen ist der stärkste nicht-medikamentöse Hebel für Wachheit.
+- Ein Morgen mit dem Handy lädt Reaktivität und fremde Prioritäten, bevor deine eigenen überhaupt Form annehmen.
+- Drei Schritte: 60 Minuten kein Handy, 10 Minuten Tageslicht, die schwerste Aufgabe vor allen leichten.
+
+## Direkt umsetzen auf dem iPhone
+
+- Apps auf dem iPhone sperren
+- Bildschirmzeit-Rechner
+
+## Weiterführende Literatur
+
+Andrew Huberman, Huberman Lab Podcast. Till Roenneberg, Internal Time (2012).
+
+Dieser Text stammt aus der kostenlosen WeFocus-Bibliothek (42 kurze Essays über Aufmerksamkeit, Gewohnheiten und Schlaf, direkt offline in der App). Alle erschienenen Essays ansehen.
+
+Wo finde ich alle 42 Essays der WeFocus-Bibliothek?
+Alle 42 Essays sind dauerhaft kostenlos im Tab Bibliothek der WeFocus-App für iPhone und iPad enthalten — ohne Konto und offline lesbar. Auf dieser Website erscheint jede Woche ein weiteres Essay frei im Browser.
+
+---
+
+# Die Fokus-Bibliothek
+URL: https://wefocusapp.com/de/library/
+Updated: 2026-12-13
+
+Kurze, fundierte 5-Minuten-Essays über Aufmerksamkeit, Dopamin, Deep Work, Gewohnheiten und Schlaf — damit du verstehst, warum das Handy so stark zieht und was wirklich hilft.
+
+Gratis lesen: Jedes Essay hier stammt direkt aus der 42-teiligen Bibliothek der WeFocus-App für iPhone und iPad. Jeden Montag erscheint ein weiterer Text frei im Web — alle 42 Essays sind bereits kostenlos und offline in der App enthalten.
+
+## Veröffentlichte Essays
+
+- AufmerksamkeitBenachrichtigungen sind eine SteuerSelbst ein unbeantwortetes Vibrieren teilt dein Arbeitsgedächtnis. Was Forschung zeigt und wie du Ruhe reinbringst, ohne Wichtiges zu verpassen.
+
+- SchlafDie erste Stunde entscheidet den TagWer direkt nach dem Wecker scrollt, startet reaktiv in den Tag. Warum eine handyfreie erste Stunde deine Konzentration nachhaltig verändert.
+
+- DopaminDie moderne Dopamin-FalleWarum unvorhersehbare Feeds Dopamin kapern, wie die Lust-Schmerz-Wippe wirkt und weshalb Reibung stärker ist als Willenskraft.
+
+- AufmerksamkeitDer wahre Preis eines kurzen BlicksEin zehnsekündiger Blick aufs Handy kostet im Schnitt 23 Minuten Fokus. Was Forschung zu Aufmerksamkeitsresten für deinen Alltag bedeutet.
+
+- GewohnheitenReibung ist der HebelJede Sekunde Reibung zwischen Impuls und Ablenkung schwächt den Reflex. So baust du Handy-Grenzen, die ohne ständige Disziplin halten.
+
+- SchlafDie Stunde vor dem SchlafNicht nur blaues Licht stört die Nacht — emotionale Feeds im Bett verzögern den Tiefschlaf und kosten am nächsten Tag Konzentration.
+
+## Alle 42 Essays offline lesen
+
+In der WeFocus-App findest du im Tab Bibliothek alle 42 kurzen Texte zu Aufmerksamkeit, Deep Work, Dopamin, Gewohnheiten, Schlaf, Geist, Zeit und Präsenz — kostenlos, ohne Konto und ohne Werbung. Konkrete iPhone-Anleitungen findest du in unserem Ratgeber zum Apps sperren oder im Bildschirmzeit-Rechner.
+
+ 
+
+ 
+
+## Über WeFocus
+
+ WeFocus ist ein App- und Website-Blocker für iPhone und iPad (ab iOS 17) vom unabhängigen Entwickler Mohamed Elatabany auf Basis von Apples Bildschirmzeit. Du wählst Apps, App-Kategorien oder Websites sowie eine Dauer von 15 Minuten bis 8 Stunden; WeFocus sperrt sie, bis die Zeit abgelaufen ist. Das Besondere sind geplante Kurzpausen: Vor dem Start legst du Uhrzeit, Dauer (2 bis 15 Minuten) und die gewünschten Apps fest — genau dann öffnen sich nur diese Apps und sperren sich danach von selbst wieder, während die Fokuszeit weiterläuft. Außerdem bestimmst du vorab die Regel fürs vorzeitige Beenden, von jederzeit bis gar nicht. Dazu kommen gespeicherte Modi, Wochen-Zeitpläne, Tageslimits, ein Bildschirmzeit-Bericht und ein Verlauf abgeschlossener Fokuszeiten. Kein Konto, keine Werbung, alle App-Auswahlen und Nutzungsdaten bleiben auf deinem Gerät. WeFocus lässt sich gratis laden; WeFocus Pro (monatlich, jährlich oder als Einmalkauf) erweitert Kurzpausen, Modi, Zeitpläne, Limits, strengere Regeln und den gesamten Verlauf. Im App Store steht WeFocus als „WeFocus: Schluss mit Ablenkung“ mit 4.8★ aus 22 weltweiten Bewertungen.
+
+---
+
+# Die moderne Dopamin-Falle
+URL: https://wefocusapp.com/de/library/moderne-dopamin-falle.html
+Updated: 2026-12-13
+
+Dein Handy ist nicht nur eine Ablenkung. Es ist ein Spielautomat, gegen den dein Gehirn verlieren soll - und die Chemie dahinter zu verstehen ist der erste Schritt hinaus.
+
+Auf einen Blick (Dopamin, ca. 6 Min.): Dopamin feuert bei der Erwartung unsicherer Belohnung, nicht bei der Belohnung selbst.
+
+Nimm jetzt dein Handy in die Hand. Achte darauf, was dein Daumen tun will.
+
+Bei den meisten ist es dasselbe: eine kleine, fast automatische Bewegung - Instagram öffnen, E-Mail aktualisieren, Benachrichtigungen ansehen. Der Daumen kennt den Weg, bevor der Kopf entschieden hat. Das ist weder Faulheit noch Schwäche. Es ist eine trainierte Reaktion, und die Menschen, die sie trainieren, geben jedes Jahr Milliarden aus, damit sie scharf bleibt.
+
+## Dopamin ist nicht das Glücksmolekül
+
+Die populärwissenschaftliche Erzählung von Dopamin als „Glücksbotenstoff“ ist auf eine wichtige Weise falsch. Dopamin wird nicht vor allem ausgeschüttet, wenn du etwas Gutes bekommst. Es wird ausgeschüttet, wenn dein Gehirn etwas Gutes erwartet und unsicher ist, ob es kommt.\n\nRobert Sapolskys Labor zeigte das mit bitterer Eleganz: Affen, die gelernt hatten, für Saft einen Hebel zu drücken, zeigten den größten Dopamin-Anstieg nicht, wenn der Saft kam, sondern in den Sekunden davor, während sie drückten. Sobald die Belohnung zuverlässig war, flachte der Ausschlag ab. Kam Unsicherheit dazu - manchmal Saft, manchmal nichts -, verdoppelte sich der Ausschlag.\n\nLies das noch einmal. Unsichere Belohnung erzeugt eine größere Reaktion als sichere Belohnung. Diese eine Tatsache ist das Konstruktionsprinzip hinter jedem Infinite-Scroll-Feed, jeder Push-Mitteilung, jeder „Das könnte dir auch gefallen“-Empfehlung. Variable Verstärkung ist kein Fehler. Sie ist das Produkt.
+
+## Die Lust-Schmerz-Balance
+
+Anna Lembke, die an Stanford die Suchtklinik leitet, beschreibt das Belohnungssystem des Gehirns als Wippe. Lust auf der einen Seite, Schmerz auf der anderen. Die Wippe kippt in Richtung Lust, wenn du isst, dich bewegst, lernst, etwas erreichst. Entscheidend: Das Gehirn hasst Ungleichgewicht. Jeder Lustspike wird von einer Gegenbewegung in Richtung Schmerz begleitet - einem kleinen Come-down, der dich zurück zur Quelle treibt.\n\nBei einer langsamen Belohnung wie einem langen Spaziergang ist die Gegenbewegung sanft. Bei schnellen, hochintensiven Belohnungen - dem algorithmischen Dopamin-Tropf eines TikTok-Feeds, einem Instagram-Doomscroll, einer Netflix-Warteschlange - ist sie steil. Du nimmst den Lustspike kaum noch wahr (Toleranz), aber du spürst den Schmerz sehr deutlich, wenn du das Handy weglegst (Entzug).\n\nLembke beschreibt in ihrer Klinik Menschen, die anhedonisch sind - die an gewöhnlichen Dingen keine Freude mehr empfinden. Nicht weil ihr Leben schlecht ist, sondern weil ihre Basislinie durch digitale Stimulation so hochgeschoben wurde, dass sonst nichts mehr registriert. Die Lösung ist nicht mehr Lust. Es ist Dopamin-Fasten.
+
+## Was funktioniert
+
+Zwei Praktiken halten sich in Forschung und klinischer Literatur besonders gut.\n\nErstens: ein 30-Tage-Reset. Keine sozialen Medien, keine Infinite-Scroll-Apps, keine algorithmischen Inhalte. Langweilig? Ja - genau darum geht es. Die erste Woche ist wirklich unangenehm; du wirst unruhig und reizbar sein. Um Woche drei kehrt die Basislinie zurück. Bücher werden wieder lesbar. Ein Spaziergang reicht wieder. Die Schwelle für „interessant“ sinkt dorthin, wo die Realität lebt.\n\nZweitens: Reibung. Du brauchst keine Willenskraft, wenn der Weg zum Spielautomaten unterbrochen ist. Lösche die Apps vom Handy; nutze sie im Browser, wenn es sein muss. Stelle den Bildschirm auf Graustufen. Lege das Gerät beim Arbeiten in einen anderen Raum. Jeder zusätzliche Schritt zwischen Auslöser und Belohnung schwächt die Schleife.\n\nWas in dieser Liste fehlt: Disziplin, Motivation, „einfach mehr Selbstkontrolle“. Diese Erzählungen legen das Scheitern auf dich - genau das, was eine Industrie glauben machen will, deren Marge von deiner Schwäche abhängt. Die ehrlichere Sicht ist strukturell: Du trittst gegen Produkte an, die von einigen der klügsten Verhaltenswissenschaftler der Welt gebaut wurden, um die Willenskraft normaler Erwachsener zu schlagen. Der Gewinnzug ist, nicht nach ihren Regeln zu spielen.
+
+## Wichtigste Erkenntnisse
+
+- Dopamin feuert bei der Erwartung unsicherer Belohnung, nicht bei der Belohnung selbst.
+- Jeder Lustspike hat eine Gegenbewegung Richtung Schmerz - schnelle Lust erzeugt steile Gegenbewegungen.
+- Heavy User genießen ihr Handy nicht mehr; sie verlieren die Fähigkeit, gewöhnliche Dinge zu genießen.
+- Ein 30-Tage-Reset baut die Basislinie wieder auf. Reibung schlägt Willenskraft, jedes Mal.
+
+## Direkt umsetzen auf dem iPhone
+
+- Apps auf dem iPhone sperren
+- Bildschirmzeit-Rechner
+
+## Weiterführende Literatur
+
+Anna Lembke, Dopamine Nation (2021). Robert Sapolsky, Behave (2017).
+
+Dieser Text stammt aus der kostenlosen WeFocus-Bibliothek (42 kurze Essays über Aufmerksamkeit, Gewohnheiten und Schlaf, direkt offline in der App). Alle erschienenen Essays ansehen.
+
+Wo finde ich alle 42 Essays der WeFocus-Bibliothek?
+Alle 42 Essays sind dauerhaft kostenlos im Tab Bibliothek der WeFocus-App für iPhone und iPad enthalten — ohne Konto und offline lesbar. Auf dieser Website erscheint jede Woche ein weiteres Essay frei im Browser.
+
+---
+
+# Der wahre Preis eines kurzen Blicks
+URL: https://wefocusapp.com/de/library/preis-eines-kurzen-blicks.html
+Updated: 2026-12-13
+
+Es fühlt sich an wie zehn Sekunden. Gloria Marks Daten aus zwanzig Jahren sagen etwas anderes - und zeigen, wofür du bei diesem Blick wirklich bezahlst.
+
+Auf einen Blick (Aufmerksamkeit, ca. 5 Min.): Durchschnittliche Refokus-Zeit nach einer Unterbrechung: 23 Minuten und 15 Sekunden.
+
+Gloria Mark hat zwei Jahrzehnte lang mit Stoppuhr neben Wissensarbeitern gesessen. Softwareentwickler, Finanzanalysten, Consultants - gleicher Aufbau, gleiches Instrument. Jedes Mal, wenn eine Person ihre Aufmerksamkeit von einer Aufgabe auf eine andere verschob, klickte sie. Dann maß sie, wie lange es dauerte, bis die Person wieder dort war, wo sie begonnen hatte.\n\nDie Zahl, die sie berichtet, verfeinert und erneut berichtet hat, ist einer der still verheerendsten Befunde der modernen Aufmerksamkeitsforschung: durchschnittlich 23 Minuten und 15 Sekunden pro Unterbrechung. Nicht bis man „wieder dran“ ist - sondern bis der Kontext vollständig neu geladen ist, der vor der Unterbrechung aufgebaut war.
+
+## Was 23 Minuten bedeuten
+
+Runde auf 23 Minuten. Dann rechne einen typischen Morgen durch.\n\n9:00 - Dokument öffnen, anfangen zu schreiben.\n9:08 - Slack-Ping, Blick drauf, Antwort.\n9:11 - zurück zum Dokument. (Tatsächlich zurück um 9:34, wenn der Kontext vollständig wieder geladen ist.)\n9:42 - Handy vibriert. Blick drauf.\n9:43 - zurück zum Dokument. (Tatsächlich zurück um 10:06.)\n\nDrei „kurze“ Checks haben den ganzen Morgen gefressen. Du wirst ehrlich sagen, dass du „den ganzen Morgen gearbeitet“ hast. Das Ergebnis wird nicht zur Zeitkarte passen. Das ist kein moralisches Versagen. Es ist Mathematik.
+
+## Warum der Preis unsichtbar bleibt
+
+Die 23 Minuten überraschen so sehr, weil das Gehirn den Preis versteckt. Du fühlst dich in dem Moment wieder bei der Arbeit, in dem du das Handy weglegst. Was du nicht spürst, ist der Unterschied zwischen „wieder auf dem Stuhl“ und „wieder im Flow“. Das Erste dauert Sekunden. Das Zweite eine Viertelstunde.\n\nDarunter liegt noch eine Schicht: Jede Unterbrechung hinterlässt Rest. Sophie Leroys Experimente ließen Menschen von Aufgabe A zu Aufgabe B wechseln und maßen dann ihre Leistung in B. Selbst wenn sie angaben, sie seien „vollständig gewechselt“, war ihre Leistung in B messbar schlechter - weil ein Teil ihrer Aufmerksamkeit noch unvollendete Fäden aus A weiterlaufen ließ. Der Geist wechselt nicht sauber. Er blutet.
+
+## Was du konkret tun kannst
+
+Die Lösung klingt langweilig, weil sie langweilig ist. Checks bündeln. Zwei oder drei Sammelfenster pro Tag für Slack, E-Mail, Social. Außerhalb dieser Fenster ist das Gerät nicht in deiner Hand - es liegt in einer Schublade, in einem anderen Raum, notfalls in einer Faraday-Tasche.\n\nDer Einwand lautet: „Ich muss erreichbar sein.“ Fast niemand muss das wirklich. Der Anteil der „dringenden“ Nachrichten, die nicht eine Stunde warten könnten, liegt weit unter fünf Prozent, und die wichtigen Menschen verstehen ein 30-Minuten-Antwortfenster. Der Rest ist Theater - sichtbar reaktiv sein - und der Preis dieses Theaters ist die Arbeit, die du nicht gemacht hast.
+
+## Wichtigste Erkenntnisse
+
+- Durchschnittliche Refokus-Zeit nach einer Unterbrechung: 23 Minuten und 15 Sekunden.
+- Drei „kurze Checks“ an einem Morgen können die gesamte tiefe Arbeit dieses Morgens auslöschen.
+- Der Preis ist unsichtbar: Du fühlst dich wieder bei der Arbeit, sobald das Handy weg ist. Dein Gehirn ist es nicht.
+- Bündle Checks in zwei oder drei Fenster. Sonst ist das Gerät nicht im Raum.
+
+## Direkt umsetzen auf dem iPhone
+
+- Apps auf dem iPhone sperren
+- Die besten App-Blocker fürs iPhone
+
+## Weiterführende Literatur
+
+Gloria Mark, Attention Span (2023). Sophie Leroy, Why Is It So Hard to Do My Work? (2009).
+
+Dieser Text stammt aus der kostenlosen WeFocus-Bibliothek (42 kurze Essays über Aufmerksamkeit, Gewohnheiten und Schlaf, direkt offline in der App). Alle erschienenen Essays ansehen.
+
+Wo finde ich alle 42 Essays der WeFocus-Bibliothek?
+Alle 42 Essays sind dauerhaft kostenlos im Tab Bibliothek der WeFocus-App für iPhone und iPad enthalten — ohne Konto und offline lesbar. Auf dieser Website erscheint jede Woche ein weiteres Essay frei im Browser.
+
+---
+
+# Reibung ist der Hebel
+URL: https://wefocusapp.com/de/library/reibung-ist-der-hebel.html
+Updated: 2026-12-13
+
+Willenskraft ist unzuverlässig, Motivation schwankt, Disziplin erschöpft. Was an jedem Tag, in jeder Stimmung und bei jeder Person funktioniert: die falsche Wahl etwas schwerer machen als die richtige.
+
+Auf einen Blick (Gewohnheiten, ca. 6 Min.): Willenskraft hängt von Stimmung ab und ist unzuverlässig. Umgebung arbeitet rund um die Uhr, unabhängig von deiner Stimmung.
+
+Ein kleines Experiment, kostenlos, eine Minute Aufwand: Leg dein Handy in eine Schublade in einem anderen Raum. Stell einen Timer auf dreißig Minuten. Versuch zu arbeiten.
+
+Die meisten berichten dasselbe: Sie sind spürbar bessere Arbeiter als gestern. Sie haben über Nacht nicht mehr Disziplin entwickelt. Sie sind nicht motivierter geworden. Sie haben nur die falsche Wahl - zum Handy greifen - davon abhängig gemacht, aufzustehen, in einen anderen Raum zu gehen und eine Schublade zu öffnen. Zwanzig Sekunden Reibung. Das Verhalten hörte fast vollständig auf.
+
+Das ist kein Trick. Es ist der verlässlichste Hebel in der Verhaltensänderung. Die meisten Versuche, sich „mehr anzustrengen“, scheitern, weil sie ihn ignorieren.
+
+## Warum Willenskraft dich immer wieder enttäuscht
+
+Das traditionelle Modell von Selbstkontrolle läuft über ein Konzept, das Psychologen Ego Depletion nannten: die Idee, dass Willenskraft eine begrenzte Ressource ist, die durch Nutzung erschöpft wird und wieder aufgefüllt werden muss. Die ursprüngliche Forschung von Roy Baumeister in den 1990ern machte einen starken Fall dafür, und die Idee ging als „Decision Fatigue“ in die Popkultur ein.
+
+Die Replikationskrise war zum konkreten Mechanismus weniger freundlich als zur Alltagserfahrung. Ob Willenskraft wie eine Batterie erschöpft wird oder eher wie eine Stimmung schwankt, ist weiterhin umstritten. Nicht umstritten ist: Willenskraft ist als Werkzeug der Verhaltensänderung so unzuverlässig wie Stimmungen unzuverlässig sind. An manchen Tagen hast du viel davon, an manchen gar keine, und du weißt erst nach dem Aufwachen, welcher Tag es ist.
+
+Eine Strategie, die nur funktioniert, wenn du zufällig in der richtigen Stimmung bist, ist keine Strategie. Sie ist Hoffnung. Reibung ist eine Strategie, weil sie unabhängig von Motivation funktioniert: Die falsche Wahl ist schwieriger. Punkt.
+
+## BJ Foggs Verhaltensmodell
+
+Der Stanford-Verhaltensforscher BJ Fogg arbeitet seit dreißig Jahren an einer einzigen Gleichung: B = MAT. Verhalten entsteht, wenn Motivation, Machbarkeit und ein Auslöser im selben Moment zusammenkommen. Nimm eines davon heraus, und das Verhalten feuert nicht.
+
+Die meisten Selbstoptimierungsratschläge konzentrieren sich auf das M: mehr Motivation, stärker wollen, dein Warum finden. Foggs Beitrag ist die Beobachtung, dass A fast immer der einfachere Hebel ist. Motivation lässt sich nicht zuverlässig hochdrehen. Die Machbarkeit schon: Du kannst Hindernisse für gutes Verhalten entfernen oder für schlechtes Verhalten hinzufügen.
+
+Das Handy-im-anderen-Raum funktioniert, weil es nicht versucht, dich zu einem anderen Menschen zu machen. Es versucht nicht einmal, dein Verlangen nach dem Handy zu verringern. Dieses Verlangen bleibt gleich. Was sich ändert, ist die Schwierigkeit. Das Verhalten kostet mehr Aufwand und kommt bei derselben Motivation seltener zustande.
+
+## Die 20-Sekunden-Regel
+
+Der Harvard-Psychologe Shawn Achor formulierte eine schärfere Variante derselben Idee: die 20-Sekunden-Regel. Die meisten automatischen Verhaltensweisen - der unbewusste Griff zum Handy, die Tüte Chips im Reflex, Netflix auf Autopilot - starten innerhalb von ungefähr 20 Sekunden nach dem Auslöser. Wenn du zwischen Auslöser und Verhalten 20 Sekunden Reibung einbaust, bricht die Schleife. Das bewusste Denken bekommt Zeit. Der Autopilot verliert.
+
+Zwanzig Sekunden sind wenig, und genau das macht die Regel stark. Du baust keine Festung. Du montierst einen Türgriff. Das Handy in der Schublade im anderen Raum sind vielleicht 25 Sekunden Reibung; der geschlossene Laptop auf einem hohen Regal vielleicht 30. Nichts davon ist heroisch. Jede Maßnahme ist einzeln kaum mehr als eine kleine Unbequemlichkeit. Trotzdem formt sie Verhalten.
+
+Für gute Gewohnheiten gilt dieselbe Regel umgekehrt: Zieh 20 Sekunden vom Weg ab. Trainingskleidung am Abend bereitlegen. Journal auf den Nachttisch, Stift darauf. Meditationskissen mitten auf den Boden, nicht in den Schrank. Mach das Richtige zum Leichten.
+
+## Die Umgebung gestalten, statt dich zu überwachen
+
+Der Perspektivwechsel ist die ganze Technik. Die Frage lautet nicht: „Wie werde ich jemand, der nicht zum Handy greift?“ Die Frage lautet: „Wie müsste meine Umgebung aussehen, damit zum Handy greifen Aufwand verlangt?“
+
+Die erste Frage ist heroisch, erfordert ständige Wachsamkeit und scheitert bei den meisten. Die zweite ist logistisch, braucht einen Samstagnachmittag und erzeugt robuste Verhaltensänderung ohne weiteren Willenskrafteinsatz.
+
+Menschen, die ihre beste Arbeit leisten, beschreiben fast immer eine Variante davon. Das Büro des Schriftstellers hat kein Internet. Die Laufschuhe stehen an der Tür. Die Messer des Kochs sind scharf und sichtbar. Diese Menschen sind nicht disziplinierter als du. Sie haben nur aufgehört, Disziplin als Hebel zu benutzen, und angefangen, den Raum zu benutzen.
+
+## Wichtigste Erkenntnisse
+
+- Willenskraft hängt von Stimmung ab und ist unzuverlässig. Umgebung arbeitet rund um die Uhr, unabhängig von deiner Stimmung.
+- Verhalten = Motivation × Machbarkeit × Auslöser (Fogg). Mach das schlechte Verhalten schwerer, und es kommt seltener zustande.
+- Zwanzig Sekunden Reibung reichen, um viele automatische Griff-zum-Handy-Schleifen zu brechen (Achors 20-Sekunden-Regel).
+- Prüfe den Raum, bevor du dich selbst prüfst. Die richtige Umgebung macht Disziplin weitgehend überflüssig.
+
+## Direkt umsetzen auf dem iPhone
+
+- Bildschirmzeit-Limit funktioniert nicht?
+- Die besten App-Blocker fürs iPhone
+
+## Weiterführende Literatur
+
+BJ Fogg, Tiny Habits (2019). Shawn Achor, The Happiness Advantage (2010).
+
+Dieser Text stammt aus der kostenlosen WeFocus-Bibliothek (42 kurze Essays über Aufmerksamkeit, Gewohnheiten und Schlaf, direkt offline in der App). Alle erschienenen Essays ansehen.
+
+Wo finde ich alle 42 Essays der WeFocus-Bibliothek?
+Alle 42 Essays sind dauerhaft kostenlos im Tab Bibliothek der WeFocus-App für iPhone und iPad enthalten — ohne Konto und offline lesbar. Auf dieser Website erscheint jede Woche ein weiteres Essay frei im Browser.
+
+---
+
+# Die Stunde vor dem Schlaf
+URL: https://wefocusapp.com/de/library/stunde-vor-dem-schlaf.html
+Updated: 2026-12-13
+
+Die erste Stunde des Tages zählt. Die letzte zählt noch mehr. Viele verbringen sie mit genau den drei Dingen, die den nächsten Tag fast garantiert schlechter machen.
+
+Auf einen Blick (Schlaf, ca. 6 Min.): Die letzte Stunde steuert den Abstieg in den Schlaf. Helles Licht, warme Räume, Arbeit und erregender Inhalt blockieren ihn.
+
+23:47 Uhr. Du wolltest um 23 Uhr im Bett sein. Technisch gesehen bist du im Bett - Körper horizontal, Licht aus -, aber das Handy ist fünfzehn Zentimeter vor deinem Gesicht, und du steckst in der vierten offenen Schleife: ein Nachrichtenartikel, den du nicht öffnen wolltest; eine E-Mail, die du nicht senden wolltest; ein Instagram-Tab, der sich irgendwie selbst geöffnet hat; ein YouTube-Video über etwas völlig Irrelevantes, das per Autoplay weiterläuft. Deine Augen sind müde. Dein Kopf ist hellwach. In zwanzig Minuten wirst du das Handy weglegen und verwirrt daliegen, weil du nicht schlafen kannst.
+
+Die letzte Stunde vor dem Schlaf ist eine der wirkungsvollsten Stunden des Tages. Und sie ist die Stunde, die fast alle verschwenden. Die gute Nachricht: Die Lösung ist konkret, kostenlos und wirkt innerhalb einer Woche.
+
+## Wofür die letzte Stunde biologisch da ist
+
+Der Übergang des Körpers in den Schlaf ist ein koordinierter Abstieg. Die Kerntemperatur fällt um etwa ein Grad Fahrenheit. Cortisol sinkt Richtung nächtlichem Tief. Melatonin, ausgeschüttet von der Zirbeldrüse, beginnt zu steigen - meist ungefähr zwei Stunden vor der gewohnten Schlafenszeit. Die Erregungssysteme des Gehirns werden leiser. Das Default Mode Network geht online und beginnt mit der langsamen Integrationsarbeit, die den Tag konsolidiert.
+
+All das hängt an Signalen aus der Umgebung. Das Gehirn liest den Raum: Lichtniveau, Temperatur, soziale Erregung, kognitive Last. Dann entscheidet es, ob es den Abstieg erlaubt. Fast jeder Input, den die moderne Umgebung um 22 Uhr liefert, ist ein Signal, nicht abzusteigen.
+
+## Was Bildschirme tun
+
+Die populäre Geschichte lautet: Bildschirme schaden dem Schlaf wegen blauem Licht. Diese Geschichte ist teilweise richtig und größtenteils überhöht. Der melatoninunterdrückende Effekt von Handybildschirmen ist real, aber bei typischem Abstand und typischer Helligkeit moderat - vielleicht verschiebt er den Melatoninbeginn um 15 bis 30 Minuten. Relevant, aber nicht katastrophal.
+
+Das größere Problem nächtlicher Bildschirme ist nicht die Wellenlänge. Es ist der Inhalt. E-Mail, Nachrichten, soziale Medien, Arbeits-Slack, alles Algorithmische - all das ist kognitiv erregend. Es stößt Gedanken an. Es aktiviert das Bedrohungssystem. Es zieht Planung und Grübeln hoch. Das Gehirn, das gerade absteigen wollte, wird wieder nach oben gezogen, und die nächsten dreißig Minuten Melatonin-Arbeit sind verloren.
+
+Ein langweiliges Papierbuch bei warmem Lampenlicht hat dieses Problem nicht. Ein Film auf dem Fernseher auf der anderen Seite des Raums, passiv gesehen, meistens auch nicht. Ein Handy fünfzehn Zentimeter vor deinem Gesicht, das um 23 Uhr personalisierte Erregung liefert, schon.
+
+## Das Runterfahr-Protokoll
+
+Das Protokoll, auf das sich gute Schläfer - Athleten, Musiker, Menschen, deren Beruf von Erholung abhängt - eingependelt haben, ist nicht exotisch. Es ist nur geschützt.
+
+Eine Stunde vor dem Schlaf das Licht dimmen. Das Signal an die Zirbeldrüse ist Lichtintensität, nicht nur Wellenlänge. Lampen statt Deckenlicht. Warm statt kühl.
+
+Temperatur senken. Der Körper muss ungefähr ein Grad verlieren, um einzuschlafen. Ein Raum bei 18 bis 20 °C hilft. Ein warmer Raum arbeitet dagegen.
+
+Keine Arbeit nach einer harten Grenze. Die genaue Uhrzeit ist individuell, aber die Grenze ist der Punkt: keine Arbeitsmails, kein Arbeits-Slack, keine Arbeitsdokumente mehr ab einem definierten Zeitpunkt. Das Gehirn muss wissen, dass der Arbeitstag vorbei ist, um den Abstieg zu beginnen.
+
+Handy aus dem Schlafzimmer. Das Schwierigste und Wichtigste. Ein normaler Wecker kostet zehn Euro. Der Gewinn - für deinen Schlaf, deinen Morgen und deine Beziehung zum Gerät - ist kaum zu überschätzen.
+
+Absichtlich langweilig. Fiktion auf Papier lesen. Warm duschen. Geschirr spülen. Dehnen. Leise reden. Ziel der letzten Stunde ist nicht Unterhaltung. Ziel ist Übergang.
+
+## Das Nicht-Verhandelbare
+
+Wenn du nur eine Sache aus dieser Liste machst, dann diese: Nimm das Handy aus dem Schlafzimmer. Lade es in der Küche, im Bad, in einem anderen Raum - irgendwo, wo du aus dem Bett aufstehen musst, um es zu erreichen.
+
+Diese eine Bewegung tut ungefähr drei Dinge gleichzeitig. Sie entfernt die Versuchung zum „nur noch einmal kurz nachsehen“ vor dem Schlaf, die den Abstieg zerstört. Sie entfernt die Versuchung, um 3 Uhr morgens zu scrollen, was den Rest der Nacht zerstört. Und sie gibt dir die erste Stunde des nächsten Morgens zurück, die den restlichen Tag prägt.
+
+Ein Kauf, zehn Euro, zehn Minuten Einrichtung, und fast jede Dimension deines Schlafs - Einschlafen, Tiefe, Kontinuität, Erholung am Morgen - verbessert sich innerhalb einer Woche messbar. Dass es fast niemand tut, liegt nicht daran, dass der Schritt schwer ist. Es liegt daran, dass die Beziehung zum Handy enger ist, als die meisten zugeben wollen. Die erste Nacht ohne Handy im Zimmer ist wirklich unangenehm. Die zweite nicht mehr. In der zweiten Woche fragst du dich, warum du es so lange akzeptiert hast.
+
+## Wichtigste Erkenntnisse
+
+- Die letzte Stunde steuert den Abstieg in den Schlaf. Helles Licht, warme Räume, Arbeit und erregender Inhalt blockieren ihn.
+- Bildschirme schaden dem Schlaf vor allem durch Inhalt, nicht durch blaues Licht. Das Problem ist personalisierte Erregung um 23 Uhr.
+- Das Protokoll: Licht dimmen, Raum kühlen, harte Arbeitsgrenze, langweilige Papier-Aktivität, Handy aus dem Schlafzimmer.
+- Wenn du nur eine Sache tust: Handy nachts in einen anderen Raum. Ein Zehn-Euro-Wecker repariert die Nacht und den nächsten Morgen.
+
+## Direkt umsetzen auf dem iPhone
+
+- Apps auf dem iPhone sperren (Bildschirmzeitplan)
+- Bildschirmzeit-Limit funktioniert nicht?
+
+## Weiterführende Literatur
+
+Matthew Walker, Why We Sleep (2017). Andrew Huberman, Huberman Lab Podcast.
+
+Dieser Text stammt aus der kostenlosen WeFocus-Bibliothek (42 kurze Essays über Aufmerksamkeit, Gewohnheiten und Schlaf, direkt offline in der App). Alle erschienenen Essays ansehen.
+
+Wo finde ich alle 42 Essays der WeFocus-Bibliothek?
+Alle 42 Essays sind dauerhaft kostenlos im Tab Bibliothek der WeFocus-App für iPhone und iPad enthalten — ohne Konto und offline lesbar. Auf dieser Website erscheint jede Woche ein weiteres Essay frei im Browser.
 
 ---
 
@@ -3637,6 +4057,434 @@ If you’ve had trouble sleeping for months, or tiredness makes daily life hard,
 - Apple Support, Set Screen Time Schedules and Time Allowances (iOS 27) and Set schedules with Screen Time (iOS 26), read December 9, 2026.
  
 - Apple Support, Set up a Focus on iPhone, read December 9, 2026.
+
+---
+
+# The True Cost of a Quick Check
+URL: https://wefocusapp.com/library/cost-of-a-quick-check.html
+Updated: 2026-12-13
+
+It feels like ten seconds. Gloria Mark's twenty years of data say otherwise — and what you're actually paying for that glance.
+
+Key idea (Attention, ~5 min read): Average refocus time after an interruption: 23 minutes 15 seconds.
+
+Gloria Mark has spent two decades sitting next to knowledge workers with a stopwatch. Software engineers, financial analysts, consultants — same setup, same instrument. Every time the subject switched their attention from one task to another, she clicked. Then she measured how long until they were back where they started.
+
+The number she has reported, refined, and reported again is the most quietly devastating finding in the modern attention literature: an average of 23 minutes and 15 seconds per interruption. Not to "get back to it" — to fully reload the context they had built before the interruption hit.
+
+## What 23 minutes means
+
+Round it to 23 minutes. Now do the math on a typical morning.
+
+9:00 — open the document, start writing.9:08 — Slack ping, glance, respond.9:11 — back to the document. (Actually back at 9:34, when context fully reloads.)9:42 — phone vibrates. Glance.9:43 — back to the document. (Actually back at 10:06.)
+
+Three "quick" checks have eaten the entire morning. You will report, honestly, that you were "working all morning." The output will not match the time card. This is not a moral failure; it is arithmetic.
+
+## Why the cost is invisible
+
+The reason 23 minutes shocks people is that the brain hides the cost. You feel like you're back at work the instant you put the phone down. What you can't feel is the difference between "back in the chair" and "back in the flow." The first happens in seconds. The second takes a quarter hour.
+
+There's a deeper layer: every interruption leaves residue. Sophie Leroy's experiments asked people to switch from Task A to Task B and then measured their performance on B. Even when they reported they had "fully transitioned," their performance on B was measurably worse — because part of their attention was still running unfinished threads from A. The mind doesn't context-switch cleanly. It bleeds.
+
+## What to actually do
+
+The fix sounds boring because it is boring. Cluster checks. Two or three batched windows a day for Slack, email, social. Outside those windows, the device is not in your hand — it's in a drawer, in another room, in a Faraday pouch if you have to.
+
+People object: "I need to be reachable." Almost no one does. The fraction of "urgent" messages that actually couldn't wait an hour is well under five percent, and the people who matter understand a thirty-minute response window. The rest is theater — being seen to be responsive — and the cost of that theater is the work you didn't get to make.
+
+## Key takeaways
+
+- Average refocus time after an interruption: 23 minutes 15 seconds.
+- Three 'quick checks' in a morning can erase the entire morning's deep output.
+- The cost is invisible: you feel back-to-work the moment you put the phone down. Your brain isn't.
+- Batch checks into two or three windows. Otherwise the device is not in the room.
+
+## Put this into practice on your iPhone
+
+- How planned breaks let you check one app without losing focus
+- Focus session planner
+- How to block apps on iPhone
+
+## Further reading
+
+Gloria Mark, Attention Span (2023). Sophie Leroy, Why Is It So Hard to Do My Work? (2009).
+
+From the free WeFocus Library (42 five-minute essays on attention, deep work, dopamine, habits and sleep, built into the app for offline reading). Browse all published essays.
+
+Where can I read all 42 essays in the WeFocus Library?
+All 42 five-minute essays are included free inside the Library tab of WeFocus on iPhone and iPad — offline, with no account required. We also publish a new essay on this website every week.
+
+---
+
+# The Modern Dopamine Trap
+URL: https://wefocusapp.com/library/dopamine-trap-phone.html
+Updated: 2026-12-13
+
+Your phone isn't just a distraction. It's a slot machine your brain is wired to lose at — and understanding the chemistry is the first step to walking away.
+
+Key idea (Dopamine, ~6 min read): Dopamine fires on anticipation of uncertain reward, not on the reward itself.
+
+Pick up your phone right now. Notice what your thumb wants to do.
+
+For most people it's the same: a small, almost involuntary swipe — open Instagram, refresh email, glance at notifications. The thumb knows the route before the mind decides. That isn't laziness or weakness. It's a trained response, and the people who trained it spend a billion dollars a year keeping it sharp.
+
+## Dopamine is not the pleasure molecule
+
+The pop-science framing of dopamine — "the feel-good chemical" — is wrong in a way that matters. Dopamine isn't what your brain releases when you get something good. It's what your brain releases when it anticipates something good and is uncertain whether it will arrive.
+
+Robert Sapolsky's lab demonstrated this with grim elegance: monkeys trained to press a lever for juice show their biggest dopamine spike not when the juice arrives, but in the seconds before, while they're pressing. Once the reward is reliable, the spike fades. Introduce uncertainty — sometimes juice, sometimes nothing — and the spike doubles.
+
+Read that again. Uncertain reward produces a bigger response than certain reward. That single fact is the engineering principle behind every infinite-scroll feed, every push notification, every "you might also like" recommendation. Variable reinforcement isn't a bug. It's the entire product.
+
+## The pleasure-pain balance
+
+Anna Lembke, who runs the Stanford addiction clinic, frames the brain's reward system as a seesaw. Pleasure on one side, pain on the other. The balance tips toward pleasure when you eat, exercise, learn, achieve. Crucially, the brain hates imbalance — every spike of pleasure is followed by a compensating tip toward pain, a small comedown that drives you back to the source.
+
+For a slow reward like a long walk, the tip is gentle. For a fast, high-intensity reward — the algorithmic dopamine drip of a TikTok feed, an Instagram doomscroll, a bingeable Netflix queue — the tip is steep. You don't notice the pleasure spike anymore (tolerance), but you definitely notice the pain when you put the phone down (withdrawal).
+
+The phenomenon Lembke documents in her clinic is people who are anhedonic — unable to feel pleasure in ordinary activities — not because their lives are bad but because their baseline has been pushed so high by digital stimulation that nothing else registers. The cure isn't more pleasure. It's a dopamine fast.
+
+## What works
+
+Two practices have held up across the research and the clinical literature.
+
+First: a 30-day reset. No social media, no infinite-scroll apps, no algorithmic content. Boring? Yes — that's the point. The first week is genuinely uncomfortable; you'll be restless and irritable. By week three, baseline returns. Books feel readable again. A walk feels like enough. The bar for "interesting" comes back down to where reality lives.
+
+Second: friction. You don't need willpower if the route to the slot machine is broken. Delete the apps from your phone (use them in a browser if you must). Turn the screen grayscale. Move the device to another room when you work. Every step you add between trigger and reward weakens the loop.
+
+Notice what's missing from this list: discipline, motivation, "just having more self-control." Those framings put the failure on you, which is exactly what an industry whose entire margin depends on your weakness would like you to believe. The honest framing is structural: you're up against products engineered by some of the smartest behavioral scientists alive, designed to defeat the willpower of a typical adult. The winning move is to stop fighting on their terms.
+
+## Key takeaways
+
+- Dopamine fires on anticipation of uncertain reward, not on the reward itself.
+- Every pleasure spike is followed by a compensating pain tip — fast pleasures produce steep tips.
+- Heavy users aren't enjoying their phone more; they've lost the ability to enjoy ordinary things.
+- A 30-day reset rebuilds baseline. Friction beats willpower, every time.
+
+## Put this into practice on your iPhone
+
+- How to block TikTok on iPhone
+- How to block Instagram on iPhone
+- Screen time calculator
+
+## Further reading
+
+Anna Lembke, Dopamine Nation (2021). Robert Sapolsky, Behave (2017).
+
+From the free WeFocus Library (42 five-minute essays on attention, deep work, dopamine, habits and sleep, built into the app for offline reading). Browse all published essays.
+
+Where can I read all 42 essays in the WeFocus Library?
+All 42 five-minute essays are included free inside the Library tab of WeFocus on iPhone and iPad — offline, with no account required. We also publish a new essay on this website every week.
+
+---
+
+# The First Hour Decides the Day
+URL: https://wefocusapp.com/library/first-hour-of-the-day.html
+Updated: 2026-12-13
+
+What you do in the first sixty minutes after waking sets your attention, mood, and cognitive ceiling for the next twelve hours. Most people sabotage themselves before they're fully awake.
+
+Key idea (Sleep, ~6 min read): The first hour sets the day's cognitive and emotional ceiling — what you load first wins.
+
+The alarm goes off. Before your eyes have fully opened your hand has already found the phone. Thirty seconds later you're scrolling — news, email, a notification from a group chat, an Instagram story from someone you went to college with. You haven't stood up yet. You've already been reactive for three minutes.
+
+This is the default morning for most people now, and it is quietly catastrophic. Not because of any single input, but because of what the first hour is: the most plastic, most directional window of the entire day. The brain is freshly rebooted, neurochemistry is being calibrated, and the ambient signals it picks up in those minutes set the tone for the next twelve hours. Most of us are letting strangers and algorithms set that tone for us.
+
+## The cortisol awakening response
+
+The body executes a precise hormonal handoff in the first 30 to 45 minutes after waking, called the cortisol awakening response. Cortisol surges roughly 50% above its already-elevated morning baseline. This is not stress. This is the body's preferred way to wake up — cortisol mobilizes glucose, sharpens attention, and tilts the autonomic nervous system toward action.
+
+The surge is blunt-edged: it doesn't distinguish between "got out of bed and walked to the kitchen" and "saw a passive-aggressive email and felt my chest tighten." If the first cortisol spike of the day is colored by a real or perceived threat, the rest of the day's stress response runs from a higher baseline. People who scroll high-arousal news first thing report measurably elevated cortisol two hours later than people who don't. The system was going to fire anyway. What you fed it determined the flavor.
+
+## Light is the master signal
+
+Of every lever available to a person who wants to feel alert by mid-morning and sleepy at a reasonable hour, none is as powerful as bright outdoor light within an hour of waking. The melanopsin receptors in the retina — distinct from the ones you see colors with — read the wavelength and intensity of incoming light and use that information to anchor the entire circadian system: cortisol, melatonin onset roughly 16 hours later, body temperature, hunger, and mood.
+
+The dose required is large. Indoor light, even at the brightest office setting, runs around 500 lux. Overcast outdoor daylight is 10,000. Direct sun is 100,000. Five to ten minutes outside, eyes open (not staring at the sun — just facing the brighter half of the sky), is roughly equivalent to an hour under indoor lighting and is the single best thing a person who feels groggy at 11 AM and wired at 11 PM can do without a prescription.
+
+## What the phone does to morning cognition
+
+The phone-first morning has a second, subtler cost beyond the cortisol issue. The first hour is when the brain decides what it's for that day. Identity, intention, the question of "what does the version of me I want to be do today" — all of this gets answered, implicitly, by what's in front of the eyes during that window.
+
+A morning that begins with thirty other people's priorities (emails, notifications, news) is a morning in which your own priorities never quite form. The day's first cognitive move is reactive, and the rest of the day tends to inherit that posture. People who reliably do hard, original work in the morning all describe roughly the same protocol: the phone stays untouched until the hard thing has been started. Not finished — started. After that the inbox is fine.
+
+## The protocol that costs nothing
+
+Three moves, none of them expensive:
+
+No phone for sixty minutes after waking. Charge it in another room. Use a real alarm clock. Yes, the urge to check is strong; that's the point — the urge itself is what you're training out.
+
+Ten minutes of outdoor light within the first hour. Coffee on a balcony or front step, a walk around the block, sitting near an open window if outside isn't possible. Cloudy days count.
+
+The hardest task first, before the easy ones. Most people structure their day with the difficult work in the middle, after they've "warmed up" with email. The warm-up is the problem. The hard task is what the morning brain is for. Move it forward; move easy tasks back. The day will be unrecognizable in a week.
+
+## Key takeaways
+
+- The first hour sets the day's cognitive and emotional ceiling — what you load first wins.
+- Bright outdoor light within 30 minutes of waking is the single biggest non-pharmacological lever for alertness.
+- Phone-first mornings preload you with reactivity and other people's priorities before yours are formed.
+- Three moves: no phone for 60 min, 10 min of outdoor light, hardest task before any easy ones.
+
+## Put this into practice on your iPhone
+
+- How to have a phone-free morning on iPhone
+- How to block apps at certain times on iPhone
+- Screen time calculator
+
+## Further reading
+
+Andrew Huberman, Huberman Lab podcast. Till Roenneberg, Internal Time (2012).
+
+From the free WeFocus Library (42 five-minute essays on attention, deep work, dopamine, habits and sleep, built into the app for offline reading). Browse all published essays.
+
+Where can I read all 42 essays in the WeFocus Library?
+All 42 five-minute essays are included free inside the Library tab of WeFocus on iPhone and iPad — offline, with no account required. We also publish a new essay on this website every week.
+
+---
+
+# Friction Is the Lever
+URL: https://wefocusapp.com/library/friction-beats-willpower.html
+Updated: 2026-12-13
+
+Willpower is unreliable, motivation is volatile, discipline is exhausting. The one thing that works on every day, in every mood, for every person, is making the wrong choice slightly harder than the right one.
+
+Key idea (Habits, ~6 min read): Willpower is mood-dependent and unreliable. Environment is a 24-hour resource that works regardless of mood.
+
+A small experiment, free, takes one minute. Put your phone in a drawer in another room. Set a thirty-minute timer. Try to do focused work.
+
+Most people report the same thing: they're a noticeably better worker than they were yesterday. They didn't develop more discipline overnight. They didn't get more motivated. They just made the wrong choice — picking up the phone — require getting out of the chair, walking to another room, and opening a drawer. Twenty seconds of friction. The behavior almost entirely stopped.
+
+This is not a trick. This is the most reliable lever in behavior change, and most attempts at "trying harder" fail because they ignore it.
+
+## Why willpower keeps failing you
+
+The traditional model of self-control runs through a concept psychologists called ego depletion — the idea that willpower is a finite resource that gets drained through use and needs to be replenished. The original research, by Roy Baumeister in the 1990s, made a powerful case for it, and the framing entered popular culture as "decision fatigue."
+
+The replication crisis has been less kind to the specific mechanism than to the lived experience. Whether willpower is depleted like a battery or more like a mood is still debated. What is not debated is that willpower as a tool for behavior change is unreliable in the way moods are unreliable: some days you have plenty, some days you have none, and you cannot predict which is which until you wake up and try.
+
+A strategy that only works when you happen to be in the right mood is not a strategy. It is a hope. Friction is a strategy because it works whether you're feeling motivated or not — the wrong choice is harder, full stop, regardless of your mood.
+
+## BJ Fogg's behavior model
+
+The Stanford behavioral scientist BJ Fogg has spent thirty years on a single equation: B = MAT. Behavior happens when Motivation, Ability, and a Trigger all converge at the same moment. Take any one out and the behavior doesn't fire.
+
+Most self-improvement advice focuses on the M term — get more motivated, want it more, find your why. Fogg's contribution is to observe that the A term is almost always the easier lever. You cannot reliably crank up motivation. You can reliably crank up ability by removing obstacles, or crank down ability for the bad behavior by adding them.
+
+The phone-in-another-room move works because it doesn't try to make you a different person. It doesn't try to reduce your desire to check the phone — that desire is unchanged. What it changes is the difficulty. The behavior costs more, so even at the same motivation level it stops firing.
+
+## The 20-second rule
+
+The Harvard psychologist Shawn Achor proposed a sharper version of the same idea: the 20-second rule. Most automatic behaviors — the unconscious phone pickup, the reflex bag of chips, the autopilot Netflix open — fire within roughly 20 seconds of the cue. If you can introduce 20 seconds of friction between cue and behavior, the loop breaks. The conscious mind has time to engage. The autopilot loses.
+
+Twenty seconds is a tiny number, which is part of what makes it powerful. You're not building a fortress. You're adding a doorknob. The phone in the drawer in the other room is maybe 25 seconds of friction; the laptop closed and stored on a high shelf is 30. None of these are heroic. They are, individually, barely-noticeable inconveniences. They reshape behavior anyway.
+
+The same rule runs in reverse for good behaviors: subtract 20 seconds from the path. Workout clothes laid out the night before; journal on the bedside table, pen on top; meditation cushion in the middle of the floor, not in a closet. Make the right thing the easy thing.
+
+## Designing the environment instead of policing yourself
+
+The reframe is the whole technique. The question is not "how do I become someone who doesn't pick up their phone?" The question is "what would my environment have to look like for picking up my phone to require effort?"
+
+The first question is heroic, requires constant vigilance, and most people fail at it. The second question is logistical, takes a Saturday afternoon, and produces durable behavior change with no further willpower input.
+
+People who do their best work all describe some version of this. The writer's office has no internet. The runner's shoes are by the door. The cook's knives are sharp and visible. None of these people are more disciplined than you are. They just stopped using discipline as the lever and started using the room.
+
+## Key takeaways
+
+- Willpower is mood-dependent and unreliable. Environment is a 24-hour resource that works regardless of mood.
+- Behavior = Motivation × Ability × Trigger (Fogg). Crank down ability for the bad thing and it stops firing.
+- Twenty seconds of friction is enough to break most automatic-pickup loops (Achor's 20-second rule).
+- Audit the room before you audit yourself. The right environment makes discipline mostly unnecessary.
+
+## Put this into practice on your iPhone
+
+- App blocker strict mode and exit friction on iPhone
+- Why Screen Time limits fail and how to fix them
+- Which iPhone app blocker fits you?
+
+## Further reading
+
+BJ Fogg, Tiny Habits (2019). Shawn Achor, The Happiness Advantage (2010).
+
+From the free WeFocus Library (42 five-minute essays on attention, deep work, dopamine, habits and sleep, built into the app for offline reading). Browse all published essays.
+
+Where can I read all 42 essays in the WeFocus Library?
+All 42 five-minute essays are included free inside the Library tab of WeFocus on iPhone and iPad — offline, with no account required. We also publish a new essay on this website every week.
+
+---
+
+# The Hour Before Sleep
+URL: https://wefocusapp.com/library/hour-before-sleep-phone.html
+Updated: 2026-12-13
+
+The first hour of the day matters. The last hour matters more. Most people spend it doing the three things almost guaranteed to wreck the next day.
+
+Key idea (Sleep, ~6 min read): The last hour gates the descent into sleep. Bright lights, hot rooms, work, and arousing content all block it.
+
+11:47 PM. You meant to be in bed by 11. You're in bed, technically — body horizontal, lights off — but the phone is six inches from your face, and you're on the fourth open loop: a news article you didn't mean to open, an email you didn't mean to send, an Instagram tab that opened itself somehow, and a YouTube video about something irrelevant playing on autoplay in another tab. Your eyes are tired. Your mind is wide awake. You will, in twenty minutes, put the phone down and lie there confused that you can't sleep.
+
+The last hour before sleep is one of the most leveraged hours in a person's day, and it is the one almost everyone is squandering. The good news: the fix is concrete, free, and works within a week.
+
+## What the last hour is biologically for
+
+The body's transition into sleep is a coordinated drop. Core temperature falls by about 1°F. Cortisol declines toward its overnight low. Melatonin, secreted by the pineal gland, begins to rise — usually about two hours before habitual sleep time. The brain's arousal systems quiet. The default mode network comes online and starts doing the unhurried integration work that consolidates the day.
+
+All of this is gated by signals from the environment. The brain is reading the room — light level, temperature, social arousal, cognitive load — and deciding whether to permit the descent. Almost every input the modern environment provides at 10 PM is a signal not to descend.
+
+## What screens do
+
+The popular story is that screens hurt sleep because of blue light. The blue-light story is partly true and largely overstated. The melatonin-suppressing effect of phone screens is real but modest — at typical distance and brightness, you're delaying melatonin onset by perhaps 15–30 minutes. Meaningful, not catastrophic.
+
+The bigger problem with screens at night is not the wavelength. It's the content. Email, news, social, work Slack, anything algorithmic — all of these are arousing in the cognitive sense. They prompt thought. They engage the threat system. They activate planning and rumination. The brain that was about to descend gets pulled back up, and the next thirty minutes of melatonin work are wasted.
+
+A boring book on paper, by warm lamplight, doesn't have this problem. A movie on a TV across the room, watched passively, mostly doesn't either. A phone six inches from your face delivering personalized arousal at 11 PM does.
+
+## The wind-down protocol
+
+The protocol that works is the one elite sleepers — athletes, musicians, people whose careers depend on rest — have converged on. It is not exotic. It is just protected.
+
+Dim the lights an hour before bed. The signal to the pineal gland is light intensity, not just wavelength. Lamps, not overhead. Warm, not cool.
+
+Drop the temperature. The body needs to lose about a degree to fall asleep. A room at 65–68°F (18–20°C) facilitates this. A room at 74° fights it.
+
+No work after a hard cutoff. The exact time varies by person, but the cutoff is the point: stop checking work email, work Slack, work documents at some defined hour. The brain needs to know the workday is over to begin the descent.
+
+Phone out of the bedroom. The hardest one and the most important one. A regular alarm clock costs ten dollars. The benefit — to your sleep, to your morning, to your relationship with the device — is hard to overstate.
+
+Boring on purpose. Read fiction on paper. Take a warm shower. Wash dishes. Stretch. Talk quietly. The goal of the last hour is not to be entertained. It's to be transitioned.
+
+## The non-negotiable
+
+If you do one thing from the list above, do this: get the phone out of the bedroom. Charge it in the kitchen, in the bathroom, in another room — anywhere that requires getting out of bed to reach it.
+
+The single move does roughly three things at once. It removes the temptation to do "just one more check" before sleep, which is what wrecks the descent. It removes the temptation to scroll the moment you wake at 3 AM, which is what wrecks the rest of the night. And it gives you back the first hour of the next morning, which determines the rest of the day.
+
+One purchase, ten dollars, ten minutes of setup, and almost every dimension of your sleep — onset, depth, continuity, morning recovery — improves measurably within a week. The reason almost nobody does it is not that the move is hard. It's that the relationship with the phone is closer than most people want to admit. The first night without it in the room is genuinely uncomfortable. The second night isn't. By the second week you wonder why you put up with it for so long.
+
+## Key takeaways
+
+- The last hour gates the descent into sleep. Bright lights, hot rooms, work, and arousing content all block it.
+- Screens hurt sleep mostly through content, not blue light. A phone delivering personalized arousal at 11 PM is the problem.
+- The protocol: dim lights, cool room, hard cutoff on work, boring activity on paper, phone out of the bedroom.
+- If you do one thing: phone in another room overnight. Ten-dollar alarm clock fixes the entire night and the next morning.
+
+## Put this into practice on your iPhone
+
+- How to stop doomscrolling at night on iPhone
+- Set an automatic bedtime app schedule on iPhone
+- iOS 27 Screen Time Schedule & Time Allowances
+
+## Further reading
+
+Matthew Walker, Why We Sleep (2017). Andrew Huberman, Huberman Lab podcast.
+
+From the free WeFocus Library (42 five-minute essays on attention, deep work, dopamine, habits and sleep, built into the app for offline reading). Browse all published essays.
+
+Where can I read all 42 essays in the WeFocus Library?
+All 42 five-minute essays are included free inside the Library tab of WeFocus on iPhone and iPad — offline, with no account required. We also publish a new essay on this website every week.
+
+---
+
+# The Focus Library
+URL: https://wefocusapp.com/library/
+Updated: 2026-12-13
+
+Short, research-backed five-minute essays on attention, dopamine, deep work, habits and sleep — written to help you understand why phones pull so hard, and how to build calmer days.
+
+Free to read: every essay below is drawn directly from the 42-essay Library built into WeFocus on iPhone and iPad. We publish a new essay on the web every Monday — and all 42 are already free to read offline inside the app, with no account required.
+
+## Published essays
+
+- AttentionThe True Cost of a Quick CheckA ten-second phone glance costs an average of 23 minutes to refocus. What Gloria Mark’s research and attention residue mean for your day.
+
+- DopamineThe Modern Dopamine TrapWhy variable-reward feeds hijack dopamine, how the pleasure-pain seesaw works, and why adding friction beats willpower every time.
+
+- SleepThe First Hour Decides the DayChecking feeds in bed puts your brain into reactive mode before breakfast. Why protecting the first hour changes attention for the rest of the day.
+
+- HabitsFriction Is the LeverEvery second of friction between impulse and distraction weakens the habit loop. How to design phone boundaries that hold without relying on discipline.
+
+- SleepThe Hour Before SleepIt isn’t only blue light — emotional stimulation and alert feeds in bed delay deep sleep and drain tomorrow’s focus. What actually helps.
+
+- AttentionNotifications Are a TaxEven an unanswered buzz splits working memory. The research on notification interruptions and how to silence noise without missing real emergencies.
+
+## Read all 42 essays offline
+
+Inside WeFocus, the Library tab includes all 42 five-minute essays across eight themes — Attention, Deep Work, Dopamine, Habits, Sleep, Mind, Time and Presence — free with no account and no ads. Looking for step-by-step iPhone instructions? Visit the Screen Time guides or try our free focus tools.
+
+ 
+
+ 
+
+## About WeFocus
+
+ WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: Distraction Blocker”.
+
+---
+
+# Notifications Are a Tax
+URL: https://wefocusapp.com/library/notifications-attention-tax.html
+Updated: 2026-12-13
+
+Every badge on your home screen, every ping you can't ignore, every "you have a new…" is collecting a small fee in attention, energy, and quiet anxiety. Most of them don't deserve it.
+
+Key idea (Attention, ~5 min read): Each interruption costs ~23 minutes of attention recovery (Mark, UC Irvine). Multiply by daily notification count.
+
+Unlock your phone right now and look at the home screen. Count the red badges. For most people the answer is somewhere between 8 and 40 — emails unread, messages waiting, app stores wanting an update, photo apps wanting a backup, social apps wanting a glance. Each badge is a small, polite request for a piece of your attention. None of them are emergencies. All of them are, in aggregate, taxing you.
+
+The cost is real and quantifiable. It is also almost entirely optional. Almost no one will explain this to you, because the apps that send the notifications are competing for the same attention and the operating systems that surface them earn their living downstream of that competition. The audit has to come from you.
+
+## What a notification actually costs
+
+Gloria Mark, who has spent two decades at UC Irvine studying attention in office environments, has measured the cost of interruption with the precision of an actuarial table. The headline finding: after a typical interruption, a knowledge worker takes roughly 23 minutes to fully return to the prior task. The interruption itself is brief. The recovery is not.
+
+A phone that delivers 80 notifications a day is delivering, in pure attentional terms, the equivalent of getting interrupted every twelve minutes for the entire waking day. Even if you ignore most of them, the glance — the half-second to read what arrived, decide whether to act, and put the phone down — fires the same context-switch tax in the brain. The badge doesn't have to be acted on to do damage. It just has to be seen.
+
+Multiply 23 minutes by a daily count and the arithmetic becomes uncomfortable. Most people, audited honestly, are losing several productive hours per day to notification residue alone.
+
+## The anxiety you didn't realize you were paying
+
+The attention cost is one ledger. The emotional cost is another, and it's often the larger one. A badge is, neurologically, an open loop — an unresolved task signaling its presence. The brain doesn't ignore open loops. It keeps them in working memory, slightly tense, until they're closed.
+
+Forty open loops on a home screen is forty small unresolved tensions running in the background of your nervous system, all day, every day. People who do a notification audit and turn off most of them describe — almost universally — the same sensation in the following days: a quieting they hadn't realized was missing. The chronic low-grade alertness lifts. Mood improves. Sleep improves. None of these are placebo. The brain was, in fact, doing work it didn't need to be doing, and that work was costing energy that's now available for something else.
+
+## The audit: every notification on every app, today
+
+The intervention is one hour, once. Open Settings → Notifications on iOS (or its equivalent on Android). Walk through every app. For each one, make a deliberate decision about three settings: whether it can deliver a banner, whether it can show a badge, whether it can make a sound.
+
+The default should be off, for everything. A small number of apps will earn their way back to on: messages from specific humans, calendar alerts for the next thirty minutes, a ride-share when you've ordered a car, perhaps your work's emergency channel. Most won't.
+
+Social apps don't earn it. News apps don't earn it. Shopping apps absolutely don't earn it. Email almost never earns it (the inbox is fine; check it twice a day). The vast majority of notifications you've grown accustomed to are not serving any function in your life that couldn't be served just as well by you opening the app when you happened to think of it.
+
+## The two-question rule
+
+A simpler heuristic for the audit, if you don't want to think app-by-app:
+
+Do I need this in real time? If the answer is no — if it could wait until you happen to check the app yourself — turn the notification off. Most communication and almost all marketing fails this test.
+
+If yes, from whom? Most notification systems allow per-contact or per-thread settings. The right answer is rarely "every message from every person from this app." It's "messages from my partner and my mother, in real time. Everyone else, when I check."
+
+A phone that runs through this filter ends up genuinely quiet for hours at a time, only interrupting for the small set of things you've explicitly decided are worth interrupting for. The first day in that state, most people report a small surprise: the phone is much less interesting now. That's not a bug. That's the whole point. A phone that earns its way into your attention by genuinely useful interruption, rather than by manufactured urgency, is the phone you actually wanted in the first place.
+
+## Key takeaways
+
+- Each interruption costs ~23 minutes of attention recovery (Mark, UC Irvine). Multiply by daily notification count.
+- Badges are open loops your nervous system keeps tracking even when you ignore them. The energy cost is real.
+- Default should be off. Earn the way back on a per-app basis using the two-question filter.
+- Two questions: do I need this in real time? If yes — only from whom? Most apps fail both questions.
+
+## Put this into practice on your iPhone
+
+- iPhone Focus Mode vs an app blocker
+- How planned breaks replace constant checking
+- Apple Screen Time vs an app blocker
+
+## Further reading
+
+Gloria Mark, Attention Span (2023). Cal Newport, Digital Minimalism (2019).
+
+From the free WeFocus Library (42 five-minute essays on attention, deep work, dopamine, habits and sleep, built into the app for offline reading). Browse all published essays.
+
+Where can I read all 42 essays in the WeFocus Library?
+All 42 five-minute essays are included free inside the Library tab of WeFocus on iPhone and iPad — offline, with no account required. We also publish a new essay on this website every week.
 
 ---
 
