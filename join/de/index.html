@@ -22,6 +22,7 @@ button,#go,.store{display:flex;align-items:center;justify-content:center;gap:8px
 aside{margin:24px 0 14px}h2{font-size:1.05rem;letter-spacing:-.02em;margin:0 0 6px}
 aside p,footer{font-size:.91rem}aside p{margin-bottom:12px}.store{border:1px solid #a19b92;width:fit-content;margin:auto;padding:10px 22px}
 #group{display:flex;align-items:center;justify-content:center;margin:-29px auto 10px;gap:4px;flex-wrap:wrap;position:relative}
+#clock[hidden]+#group{margin-top:0}
 #group span{display:grid;place-items:center;height:34px;width:34px;background:#171614;color:white;border-radius:50%;border:2px solid #fffdf9}
 #group span+span{margin-left:-12px}#group small{flex-basis:100%;font-size:.84rem;font-weight:550}#group svg{width:16px;height:16px;fill:currentColor}
 @media(prefers-reduced-motion:no-preference){#group span{animation:appear .32s ease-out both}@keyframes appear{from{opacity:0;transform:translateY(6px)}}}
@@ -35,7 +36,11 @@ footer{color:#615c55;margin-top:22px}footer a{display:inline-block;padding:8px}
 <div hidden id="clock" aria-hidden="true"></div>
 <div id="group" hidden><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 16A11 11 0 0 1 8 3a10 10 0 1 0 13 13zM17 1l1.5 4L23 7l-4.5 1.5L17 13l-2-4.5L11 7l4-2z"/></svg></span>
 <span hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 20C0 4 12 7 21 1c2 13-4 20-15 18l9-10z"/></svg></span>
-<span hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M1 10L23 1 15 23l-4-9 8-9-10 8z"/></svg></span><small></small></div>
+<span hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M1 10L23 1 15 23l-4-9 8-9-10 8z"/></svg></span>
+<span hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 1 3 14h7l-1 9L21 9h-8z"/></svg></span>
+<span hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M0 20 7 8l3 5 5-10 9 17z"/></svg></span>
+<span hidden aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></span>
+<small></small></div>
 <div id="status" role="status">Einladung wird geprüft …</div>
 <div id="until"></div>
 <a hidden id="go">In WeFocus öffnen</a>
@@ -83,15 +88,17 @@ async function check(){
     const data=await res.json()
     end=data.end*1000
     if(data.left[0]||end-Date.now()<900000){show(text.closed);return}
-    if(data.left.length>=6){show(text.full);return}
+    const full=data.left.length>=6
     const joined=data.left.filter(left=>!left).length
     const group=el('group')
-    if(!clock.hidden && group.dataset.count===String(joined) && end-Date.now()>900000)return
-    show(text.end+format(end),true)
+    const roster=data.left.join(',')
+    if(!clock.hidden && group.dataset.roster===roster)return
+    show(full?text.full:text.end+format(end),!full)
     group.hidden=false
-    group.dataset.count=joined
-    group.querySelectorAll('span').forEach((s,i)=>{s.hidden=i>=joined})
+    group.dataset.roster=roster
+    group.querySelectorAll('span').forEach((s,i)=>{s.hidden=data.left[i]!==false})
     group.querySelector('small').textContent=joined===1?text.solo:joined+' '+text.group
+    if(full)return
     el('until').textContent=text.cutoff+format(end-900000)
     clock.hidden=false
     timer=setInterval(tick,1000)
