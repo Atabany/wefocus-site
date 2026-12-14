@@ -54,6 +54,13 @@
    ]
   },
   {
+   "@type": "DefinedTerm",
+   "name": "Focus Together",
+   "description": "A silent, camera-free body doubling feature in WeFocus that lets up to six people share one live focus timer via a private link or QR code with no account. Each person chooses their own apps to block locally through Apple Screen Time.",
+   "inDefinedTermSet": "https://wefocusapp.com/press.html",
+   "url": "https://wefocusapp.com/guides/focus-together-study-with-friends-iphone.html"
+  },
+  {
    "@type": "Article",
    "headline": "Focus together on iPhone — without accounts or social feeds",
    "description": "How to study or work together on iPhone with a shared focus timer and Screen Time app blocking for up to six people — no accounts or profiles.",
@@ -97,6 +104,22 @@
     },
     {
      "@type": "Question",
+     "name": "How late can a friend join an active session?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Friends can join as long as at least 15 minutes remain before the host’s finish time. Inside the final 15 minutes, invitations close while the existing group finishes normally."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Focus Together use my camera or microphone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Focus Together is completely silent and camera-free — there is no video call, voice room, or chat box."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Is Focus Together free?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -116,7 +139,7 @@
      "name": "What happens if a friend ends their session early?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Your own focus block and Screen Time shield keep running normally until your timer finishes. Only the participant count updates quietly."
+      "text": "Your own focus block and Screen Time shield keep running normally until your timer finishes. Only the anonymous symbol list updates quietly."
      }
     }
    ]
@@ -165,7 +188,7 @@
     <h1>Focus together on iPhone — without accounts or social feeds</h1>
     <p class="lead">Body doubling works best when it stays quiet. Here is how to run a shared focus timer with friends on iPhone while each person blocks their own distracting apps.</p>
     <p class="byline">By <a href="../about.html" rel="author">Mohamed Elatabany</a>, maker of WeFocus · Updated <time datetime="2026-12-14">December 2026</time></p>
-    <nav class="toc" aria-label="On this page"><p class="toc-title">On this page</p><ol><li><a href="#why-body-doubling-works-and-why-most-group-study-apps-get-in-the-way">Why body doubling works — and why most group study apps get in the way</a></li><li><a href="#how-to-start-a-focus-together-session-on-iphone">How to start a Focus Together session on iPhone</a></li><li><a href="#what-stays-private-in-focus-together">What stays private in Focus Together</a></li><li><a href="#questions">Questions</a></li></ol></nav>
+    <nav class="toc" aria-label="On this page"><p class="toc-title">On this page</p><ol><li><a href="#why-body-doubling-works-and-why-most-group-study-apps-get-in-the-way">Why body doubling works — and why most group study apps get in the way</a></li><li><a href="#how-to-start-a-focus-together-session-on-iphone">How to start a Focus Together session on iPhone</a></li><li><a href="#what-stays-private-in-focus-together">What stays private in Focus Together</a></li><li><a href="#how-focus-together-compares-to-other-study-with-friends-apps">How Focus Together compares to other study-with-friends apps</a></li><li><a href="#questions">Questions</a></li></ol></nav>
     <div class="answer"><p><strong>Quick answer:</strong> In WeFocus, start a timed focus block (at least 15 minutes), tap <strong>Invite friends</strong>, and share the link or QR code with up to six people. Everyone joins the same live countdown while choosing their own apps to block locally through Apple’s Screen Time — with no account, login, or public profile.</p></div>
 
 <h2 id="why-body-doubling-works-and-why-most-group-study-apps-get-in-the-way">Why body doubling works — and why most group study apps get in the way</h2>
@@ -190,17 +213,29 @@
 <ul class="tight">
   <li><strong>No account or username:</strong> You never sign up or hand over an email address.</li>
   <li><strong>Local app blocking:</strong> Each person’s Screen Time selection stays strictly on their own iPhone or iPad. Friends never see which apps you block.</li>
-  <li><strong>Temporary rooms:</strong> The relay only stores the session end time and anonymous participant status, and expires automatically after the block finishes. See the <a href="../privacy.html#together">Focus Together privacy details</a>.</li>
-  <li><strong>Works with planned breaks and strict rules:</strong> Each person can still use their own ending-early rule or planned 5-minute break independently.</li>
+  <li><strong>Temporary rooms &amp; 15-minute cutoff:</strong> Invitations stay open while at least 15 minutes remain (matching Apple Screen Time’s minimum interval). The relay only stores the end time and anonymous participant status, and expires automatically after the block finishes. See the <a href="../privacy.html#together">Focus Together privacy details</a>.</li>
+  <li><strong>Host &amp; guest rules stay independent:</strong> The host keeps their chosen ending-early rule and any planned 5-minute break; guests confirm their own app selection and run a separate flexible block without breaks ending at the host’s finish time.</li>
 </ul>
 
-<p>Related guides: <a href="block-apps-while-studying.html">Block apps while studying on iPhone</a> · <a href="how-to-block-apps-on-iphone.html">How to block apps on iPhone</a> · <a href="../compare/best-app-blockers-iphone.html">Best app blockers for iPhone</a>.</p>
+<h2 id="how-focus-together-compares-to-other-study-with-friends-apps">How Focus Together compares to other study-with-friends apps</h2>
+<table class="stack">
+  <thead><tr><th>Approach</th><th>Account / Camera</th><th>Real iOS Screen Time blocking</th><th>Best for</th></tr></thead>
+  <tbody>
+    <tr><td data-label="Approach"><strong>WeFocus Focus Together</strong></td><td data-label="Account / Camera">No account, no camera</td><td data-label="Real iOS Screen Time blocking">Yes — local per device</td><td data-label="Best for">Quiet study &amp; silent body doubling with up to 6 friends</td></tr>
+    <tr><td data-label="Approach"><strong>Webcam coworking (e.g. Focusmate)</strong></td><td data-label="Account / Camera">Account + live webcam</td><td data-label="Real iOS Screen Time blocking">No</td><td data-label="Best for">Scheduled video accountability with strangers</td></tr>
+    <tr><td data-label="Approach"><strong>Gamified tree timers (Forest / Flora)</strong></td><td data-label="Account / Camera">Account for rooms</td><td data-label="Real iOS Screen Time blocking">Soft timer (leaving withers tree)</td><td data-label="Best for">Visual garden rewards &amp; streaks</td></tr>
+  </tbody>
+</table>
+
+<p>Related guides &amp; comparisons: <a href="body-doubling-iphone-adhd.html">Silent body doubling on iPhone (ADHD &amp; study)</a> · <a href="../compare/best-body-doubling-apps-iphone.html">Best body doubling apps for iPhone</a> · <a href="../compare/focusmate-alternative.html">Focusmate alternative (no camera)</a> · <a href="../compare/forest-alternative.html">Forest &amp; Flora alternative</a> · <a href="block-apps-while-studying.html">Block apps while studying on iPhone</a>.</p>
 
 <h2 id="questions">Questions</h2>
 <details><summary>How many people can join one Focus Together session?</summary><p>Up to six people (the host plus up to five friends) can share one Focus Together countdown.</p></details>
+<details><summary>How late can a friend join an active session?</summary><p>Friends can join as long as at least 15 minutes remain before the host’s finish time. Inside the final 15 minutes, invitations close while the existing group finishes normally.</p></details>
+<details><summary>Does Focus Together use my camera or microphone?</summary><p>No. Focus Together is completely silent and camera-free — there is no video call, voice room, or chat box.</p></details>
 <details><summary>Is Focus Together free?</summary><p>Yes. Focus Together is included in the free version of WeFocus on iPhone and iPad, with no account required.</p></details>
 <details><summary>Can my friends see which apps I am blocking?</summary><p>No. App blocking happens locally through Apple’s Screen Time on each person’s device. Your app selection is never uploaded or shared with the group.</p></details>
-<details><summary>What happens if a friend ends their session early?</summary><p>Your own focus block and Screen Time shield keep running normally until your timer finishes. Only the participant count updates quietly.</p></details>
+<details><summary>What happens if a friend ends their session early?</summary><p>Your own focus block and Screen Time shield keep running normally until your timer finishes. Only the anonymous symbol list updates quietly.</p></details>
 
     <aside class="cta" aria-label="Download WeFocus">
   <img src="../assets/icon-96.png" width="64" height="64" alt="WeFocus app icon" class="cta-icon">

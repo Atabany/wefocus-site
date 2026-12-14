@@ -257,7 +257,7 @@ End any time, after a 60-second wait, after a minute of breathing, after typing 
 
  Studying or working alongside friends keeps you honest. Share a live focus timer by link or QR code with up to six people — no sign-up, no public profile, and everyone chooses their own apps to block locally on their own iPhone.
 
- Included free. How Focus Together works.
+ Included free. How Focus Together works · Silent body doubling for ADHD · Compare body doubling apps.
 
  
  
@@ -475,7 +475,7 @@ Yes, with Pro: choose “Not possible” as the ending rule and the block runs t
 No account is needed, there are no ads, and your app choices and usage stay on your device. Purchases go through Apple, and RevenueCat checks subscription status with a random ID. See the privacy policy.
 
  Is there an Android or Mac version?
-Not today. WeFocus is for iPhone and iPad (iOS 17 or later), in English and German.
+Not today. WeFocus is for iPhone and iPad (iOS 17 or later), in 10 languages including English, German, Spanish, French, Portuguese, Italian, Arabic, Japanese, Korean and Simplified Chinese.
 
  
 
@@ -534,6 +534,8 @@ Not today. WeFocus is for iPhone and iPad (iOS 17 or later), in English and Germ
 - GuideHow to block websites on iPhoneBlock a website on iPhone with Screen Time: Apps & Websites on iOS 27, Web Content on iOS 26 and earlier, plus Chrome and keeping the block in place.
 
 - GuideHow to block YouTube on iPhone (app, Safari and Shorts)Block the YouTube app and youtube.com on iPhone with Screen Time on iOS 27 or iOS 26, limit Shorts with YouTube’s own timer, and keep lectures you need.
+
+- GuideSilent body doubling on iPhone for ADHD and studyingHow silent body doubling on iPhone helps ADHD focus and studying without webcams or accounts — using a shared timer and Apple Screen Time blocking.
 
 - GuideDoes Focus mode block apps on iPhone?Focus silences notifications and can hide Home Screen pages, but apps still open. When to use Focus, Screen Time or an app blocker, and how to combine.
 
@@ -718,7 +720,7 @@ App- und Website-Blocker für iPhone und iPad
 
  Zusammen lernt und arbeitet es sich leichter. Teile einen laufenden Fokus-Timer per Link oder QR-Code mit bis zu sechs Personen – ohne Registrierung, ohne Profil. Jede Person sperrt auf dem eigenen iPhone genau die Apps, die sie selbst ablenken.
 
- Kostenlos enthalten. So funktioniert Gemeinsam im Fokus.
+ Kostenlos enthalten. So funktioniert Gemeinsam im Fokus · Stilles Body Doubling & ADHS.
 
  
  
@@ -827,6 +829,12 @@ Ja. Neben dem kostenlosen Umfang gibt es WeFocus Pro auch als dauerhaften Einmal
 ## Ratgeber, Vergleich & Rechner auf Deutsch
 
  
+ 
+- RatgeberGemeinsam lernen & fokussieren auf dem iPhoneMit bis zu sechs Freunden auf einem Fokus-Timer – per Link oder QR-Code, ohne Konto.
+
+ 
+- RatgeberStilles Body Doubling & ADHS auf dem iPhoneGemeinsam starten ohne Kamera-Druck, kombiniert mit echter Bildschirmzeit-Sperre.
+
  
 - RatgeberApps auf dem iPhone sperren (iOS 27 & iOS 26)Schritt für Schritt mit Bildschirmzeitplan, Nutzungszeiten und Fokuszeiten.
 
@@ -1061,7 +1069,7 @@ one sec works differently: when you open a chosen app, it shows a short pause or
  
 - Refocus and AppBlock are strict, schedule-driven blockers with website blocking. Refocus vs WeFocus · AppBlock vs WeFocus.
  
-- Forest is a focus timer with a reward (a growing tree) rather than a blocker.
+- Forest is a focus timer with a reward (a growing tree) rather than a blocker. Forest & Flora vs WeFocus · best body doubling apps for iPhone.
 
 ## How to choose
 
@@ -1094,6 +1102,94 @@ Generally, yes. Screen Time restrictions set by different apps apply together, s
 - Apple Developer: Family Controls and Managed Settings.
  
 - Apple Support: Set Screen Time Schedules and Time Allowances (iOS 27).
+
+---
+
+# The best body doubling apps for iPhone, compared honestly
+URL: https://wefocusapp.com/compare/best-body-doubling-apps-iphone.html
+Updated: 2026-12-14
+
+Body doubling helps you start and finish work by working alongside someone else. Some apps match you with strangers on video; others grow virtual trees; WeFocus lets up to six friends share a quiet countdown with real Screen Time app blocking and no account.
+
+Disclosure: I make WeFocus. Details for the other apps below come from their public App Store pages and documentation, checked December 2026. “—” marks details not confirmed publicly. Prices change by region, so I don’t list them.
+
+Short answer: pick WeFocus (Focus Together) for free, silent, camera-free body doubling with up to six friends, no account, and native Apple Screen Time app blocking; Focusmate for scheduled live webcam coworking with strangers; Dubbii for guided ADHD body-doubling chore videos; Forest or Flora for gamified virtual trees; and YPT (Yeolpumta) for exam study groups and leaderboards.
+
+## Why body doubling apps differ so much
+
+People search for “body doubling app”, “virtual study room”, or “study with friends app” expecting very different experiences. Before installing anything, decide on three things:
+
+ 
+- Camera on vs. silent: Some people need a live video call to stay seated; others find webcams exhausting and just want a shared timer.
+ 
+- Strangers vs. friends: Scheduled stranger matching works when nobody you know is free; a private link works better for classmates, coworkers, or partners.
+ 
+- Timer only vs. real iPhone app blocking: A countdown alone won’t stop a reflexive thumb tap on Instagram or TikTok. Real blocking on iOS requires Apple’s Screen Time (Family Controls) API.
+
+## Body doubling apps for iPhone at a glance
+
+ | | App | Style | Camera / Account | Blocks other apps? | Best fit if…
+
+ 
+ | WeFocus (Focus Together) | Silent shared timer for up to 6 people via link or QR | No camera, no account | Yes — Apple Screen Time (apps, categories, websites) | you want quiet study with friends, real app blocking, and zero sign-up
+
+ | Focusmate | Scheduled 1-on-1 live video coworking | Webcam + account required | No | you want live video accountability with a matched stranger
+
+ | Dubbii | Pre-recorded ADHD body-doubling videos & checklists | Account | No | you want guided video companionship for chores and life admin
+
+ | Forest | Shared room timer where a virtual tree grows | Account for rooms & sync | Soft timer (leaving app withers tree) | you prefer gamified rewards over hard Screen Time shields
+
+ | Flora | Multiplayer tree-planting timer with optional stakes | Account required | Soft timer | you want social plant streaks with friends
+
+ | YPT (Yeolpumta) | Subject timer with public exam study groups | Account required | Allowed-app mode (varies by setup) | you want exam rankings, subject logs, and large public study rooms
+
+ 
+
+## WeFocus: silent body doubling + real Screen Time blocking
+
+I built Focus Together inside WeFocus because most “study with friends” apps turn into social networks. They ask for an account, show a feed, and still let you swipe out into TikTok ten minutes later.
+
+In WeFocus, one person starts a normal timed block (15 minutes to 8 hours), taps Invite friends while at least 15 minutes remain, and shares a private link or QR code. Up to five friends join the same countdown. Each person picks their own apps, categories, or websites to block locally through Apple’s Screen Time — nobody in the room sees your name or which apps you chose. See the full Focus Together guide.
+
+Good: free to use (no Pro required for Focus Together); no account, no camera, no chat noise; real iOS Screen Time shields; host keeps planned 5-minute breaks and strict ending rules; 4.8★ on the App Store, from 22 ratings. Less good: iPhone and iPad only (no desktop web app); you bring your own friends rather than matching with strangers; guests join on a flexible timer ending at the host’s finish time.
+
+## When another body doubling app fits better
+
+ 
+- Focusmate: better if you work alone and want scheduled 25-, 50-, or 75-minute live webcam sessions matched with someone around the world. Focusmate vs WeFocus in detail.
+ 
+- Forest & Flora: better if growing virtual trees, unlocking plant species, and sharing garden stats motivates you more than hard app shields. Forest & Flora vs WeFocus in detail.
+ 
+- Dubbii: better for household tasks (laundry, dishes, emails) where step-by-step ADHD body-doubling videos help you get moving.
+ 
+- YPT (Yeolpumta): better for long exam prep if you enjoy tracking study hours by subject inside large public study groups.
+
+## How to pick the right setup for ADHD or studying
+
+If cameras drain your energy or you end up scrolling your phone even during a virtual study call, pair silent body doubling with real app blocking: read silent body doubling on iPhone for ADHD or how to block apps while studying. For general blockers beyond body doubling, see best app blockers for iPhone.
+
+ 
+
+## Questions
+
+What is the best free body doubling app for iPhone without a camera?
+WeFocus includes Focus Together for free on iPhone and iPad. Up to six people share one countdown by link or QR code with no camera, no microphone, and no account, while each person blocks their own distracting apps locally via Apple’s Screen Time.
+
+Do body doubling apps actually block distracting apps on iPhone?
+Most video coworking and tree-timer apps do not apply native Apple Screen Time shields. WeFocus combines a shared Focus Together countdown with Apple’s Family Controls Screen Time blocking so blocked apps and websites cannot open during the session.
+
+Can I body double with friends without creating an account?
+Yes. In WeFocus Focus Together, rooms use temporary anonymous symbols and a private invite link or QR code. No login, email, username, or profile is created, and the room expires automatically when the timer ends.
+
+How does silent body doubling help with ADHD?
+Starting a task is often the hardest moment for an ADHD brain. Sharing a fixed countdown with a friend adds gentle external structure and a clear finish line without the social fatigue of staying on camera.
+
+## Sources
+
+ 
+- Public US App Store listings for WeFocus, Focusmate, Dubbii, Forest, Flora and YPT, checked December 2026.
+ 
+- Apple Developer: Family Controls.
 
 ---
 
@@ -1261,6 +1357,154 @@ Yes. Focus blocks, one planned break per block, two exit rules, three modes, one
 
 ---
 
+# Focusmate alternative for iPhone (no camera, no account)
+URL: https://wefocusapp.com/compare/focusmate-alternative.html
+Updated: 2026-12-14
+
+Focusmate is great for scheduled 1-on-1 video coworking with strangers. If you want instant, camera-free body doubling with your own friends — plus real iPhone app blocking — here is how WeFocus Focus Together compares.
+
+Disclosure: I make WeFocus. Focusmate details come from its public website and App Store listing, checked December 2026. “—” marks details not confirmed publicly.
+
+Short answer: choose Focusmate if you want scheduled live webcam sessions matched with strangers on laptop or phone. Choose WeFocus (Focus Together) if you want a free, camera-free Focusmate alternative on iPhone and iPad where up to six friends join one shared timer by link or QR code — with no account and native Apple Screen Time app blocking.
+
+## Side by side: WeFocus Focus Together vs Focusmate
+
+ | | Feature | WeFocus (Focus Together) | Focusmate
+
+ 
+ | Who you focus with | Up to 6 friends you invite by link or QR | Matched 1-on-1 with strangers (or favourites)
+
+ | Camera & microphone | None — completely silent & camera-free | Live video check-in & webcam on
+
+ | Scheduling required? | No — start instantly, invite while 15+ min remain | Book time slots in advance (25, 50, or 75 min)
+
+ | Account & profile | None — anonymous per-session symbols | Account & profile required
+
+ | Blocks distracting iPhone apps | Yes — native Apple Screen Time shields | No built-in iOS app blocker
+
+ | Platforms | iPhone & iPad (iOS 17+) | Web, desktop & mobile
+
+ | Free tier | Focus Together included free (up to 6 people) | Limited weekly sessions on free plan
+
+ 
+
+## Why people look for a camera-free Focusmate alternative
+
+Focusmate works well when you sit at a desk with a laptop and want a stranger watching you start. But three things push iPhone users to look for an alternative:
+
+ 
+- Webcam fatigue: Being on camera in bed, at a library, or during late-night studying adds social friction instead of removing it.
+ 
+- Calendar overhead: Booking a slot and worrying about cancellation scores can make starting feel heavier than the task itself.
+ 
+- Phone distractions stay unlocked: Even during a video call, Instagram, TikTok, and Safari are still one tap away on your phone.
+
+## How WeFocus Focus Together works instead
+
+In WeFocus, you don’t schedule a slot or turn on a camera. Start a focus timer on your iPhone (15 minutes to 8 hours), tap Invite friends, and drop the link into your group chat or show the QR code at the library table. Up to five friends tap the link, choose their own apps to block locally through Apple’s Screen Time, and join your exact countdown.
+
+Everyone sees anonymous symbols for who is still in the session, and the room expires automatically when the block finishes. Because your Screen Time selection never leaves your iPhone, nobody sees which apps you blocked. See the Focus Together walkthrough or silent body doubling for ADHD.
+
+## When Focusmate is still the better choice
+
+If you work alone on a Mac or Windows laptop and genuinely want a live person on video to state your goal to at the start of every hour, Focusmate is built specifically for that. WeFocus does not match you with strangers and does not run on Mac or web.
+
+Compare more options in best body doubling apps for iPhone and Forest & Flora vs WeFocus.
+
+ 
+
+## Questions
+
+Is WeFocus Focus Together free to use like Focusmate’s free sessions?
+Yes. Focus Together with up to six people is included in the free tier of WeFocus with no session cap and no account required.
+
+Does WeFocus match me with strangers?
+No. Focus Together is private by invite link or QR code so you study or work with people you already know — classmates, friends, coworkers, or a partner.
+
+Can I use Focus Together while keeping my own planned break?
+Yes. As the host, your own focus block keeps your chosen planned 5-minute break and ending-early rule. Guests who join start a separate flexible block without breaks that ends at the same finish time.
+
+## Sources
+
+ 
+- Focusmate and WeFocus public websites and US App Store listings, checked December 2026.
+
+---
+
+# Forest & Flora alternative for iPhone
+URL: https://wefocusapp.com/compare/forest-alternative.html
+Updated: 2026-12-14
+
+Forest and Flora make studying together playful by growing virtual trees. If you need real Apple Screen Time app blocking instead of a soft timer — with no account and free group timers — here is how WeFocus compares.
+
+Disclosure: I make WeFocus. Forest and Flora details come from their public US App Store listings, checked December 2026. “—” marks details not confirmed publicly.
+
+Short answer: choose Forest or Flora if growing virtual trees, unlocking plant species, and gamified streaks motivate you to leave your phone alone. Choose WeFocus if you want real Apple Screen Time app and website blocking, Focus Together for up to six friends with no account, and planned 5-minute breaks that relock automatically.
+
+## Side by side: WeFocus vs Forest and Flora
+
+ | | Feature | WeFocus | Forest / Flora
+
+ 
+ | How distractions are stopped | Native Apple Screen Time shields (apps, categories, Safari websites) | Virtual tree dies if you leave the timer app
+
+ | Study together with friends | Focus Together: up to 6 people via link or QR, free, no account | Multiplayer tree rooms (account required)
+
+ | Need one app mid-session? | Planned 2–15 min break for chosen apps; rest stay blocked, then auto-relocks | Leaving the app risks withering the tree (allowlist options vary)
+
+ | Exit friction / strict mode | 8 methods: 60s wait, breathing, typing, 3 sums, 10s hold, write why, or lock until end | Confirming kills the virtual tree (or optional stake in Flora)
+
+ | Schedules & daily limits | Weekly schedules, 24-hr Bedtime dial, First Hour & shared daily limits | Timer-focused (not a full schedule/daily-limit blocker)
+
+ | Account required | No | Yes for sync & multiplayer rooms
+
+ | Design | Calm native iOS, zero gamification clutter | Illustrated garden, coins, species & streaks
+
+ 
+
+## Why people move from tree timers to a real iPhone blocker
+
+Forest and Flora are beloved for a reason: turning focus into a tiny visual garden lowers the dread of starting. Eventually, though, many students hit two limits:
+
+ 
+- A dead virtual tree stops hurting after exam week three. Once you realize you can just swipe into Instagram anyway, a soft timer stops holding.
+ 
+- You still need real schedules and daily limits. Late-night scrolling at 11:30 PM or reflexive checks first thing in the morning need automatic Bedtime, First Hour, and shared daily limits — not just a manual timer.
+
+## Study together without accounts or gamification
+
+With WeFocus Focus Together, you start a focus timer (15 minutes to 8 hours), tap Invite friends, and share a link or QR code with up to five friends. Everyone shares the same live countdown and blocks their own chosen apps through Apple’s Screen Time. There is no account to create, no coin store, and no feed. Read the full Focus Together guide.
+
+And when you are studying solo and need to check Messages or a 2FA code halfway through a 60-minute block, you can schedule a planned 5-minute break for just that one app while social media stays shielded.
+
+## When Forest or Flora is still the better pick
+
+If gamification, collecting rare trees, planting real-tree credits, or Android/Chrome cross-platform support is what keeps you coming back, Forest or Flora will feel more fun than WeFocus’s minimalist design.
+
+Also see best body doubling apps for iPhone, Focusmate vs WeFocus, and how to block apps while studying on iPhone.
+
+ 
+
+## Questions
+
+Does WeFocus block apps better than Forest on iPhone?
+They work differently. Forest is a visual timer where leaving the app withers a virtual tree; WeFocus uses Apple’s Screen Time (Family Controls) API to place an iOS system shield over chosen apps, categories, and websites until your session ends.
+
+Can I study with friends in WeFocus for free?
+Yes. Focus Together for up to six people is free in WeFocus and works via a private link or QR code without signing up.
+
+Can I set a daily social media limit and bedtime block too?
+Yes. Alongside timed blocks and Focus Together, WeFocus includes shared daily limits (such as 30 minutes across 3 social apps), weekly schedules, First Hour protection, and a draggable 24-hour Bedtime dial.
+
+## Sources
+
+ 
+- Forest, Flora and WeFocus US App Store listings, checked December 2026.
+ 
+- Apple Developer: Managed Settings.
+
+---
+
 # Freedom alternative for iPhone
 URL: https://wefocusapp.com/compare/freedom-alternative.html
 Updated: 2026-12-13
@@ -1343,9 +1587,15 @@ Fair comparisons, including when another app fits you better.
 
 - CompareThe best app blockers for iPhone, compared honestlyThe main iPhone app blockers compared by how they block, what’s free and who each suits — Opal, one sec, ScreenZen, Brick, Freedom and WeFocus.
 
+- CompareThe best body doubling apps for iPhone, compared honestlyCompare the best iPhone body doubling and study-with-friends apps: WeFocus, Focusmate, Dubbii, Forest, Flora and YPT — camera, privacy, and app blocking.
+
 - CompareBest free app blocker for iPhoneWhat is actually free in Apple Screen Time, ScreenZen, WeFocus, Opal, one sec, and Refocus — exact free limits without surprises.
 
 - CompareBrick alternative for iPhoneLooking for a Brick alternative on iPhone without buying or carrying an NFC puck? Compare Brick and WeFocus honestly — strictness, schedules and breaks.
+
+- CompareFocusmate alternative for iPhone (no camera, no account)Looking for a Focusmate alternative without webcams, booking slots, or accounts? Compare Focusmate and WeFocus Focus Together on iPhone.
+
+- CompareForest & Flora alternative for iPhoneLooking for a Forest or Flora alternative on iPhone that actually blocks distracting apps? Compare virtual trees vs WeFocus Focus Together and Screen Time.
 
 - CompareFreedom alternative for iPhoneLooking for a Freedom alternative just for iPhone and iPad? Compare Freedom and WeFocus — cross-device sync vs planned breaks, privacy and one-time Pro.
 
@@ -2082,6 +2332,87 @@ Alle seriösen Blocker nutzen Apples Bildschirmzeit-Schnittstelle, ersetzen aber
 
 ---
 
+# Stilles Body Doubling auf dem iPhone (ADHS & Lernen)
+URL: https://wefocusapp.com/de/guides/body-doubling-adhs-iphone.html
+Updated: 2026-12-14
+
+Body Doubling senkt die Hürde anzufangen, weil jemand gleichzeitig konzentriert arbeitet. So nutzt du gemeinsames Fokussieren auf dem iPhone ganz ohne Kamera, Konto oder Social-Feed.
+
+Kurzantwort: Stilles Body Doubling verbindet einen gemeinsamen Fokus-Timer mit Freunden (ohne Kamera und Chat) mit echter App-Sperre auf dem iPhone. In WeFocus startest du eine Fokuszeit ab 15 Minuten, tippst auf Freunde einladen und teilst den Link oder QR-Code mit bis zu fünf weiteren Personen — jede Person sperrt lokal ihre eigenen ablenkenden Apps über Apples Bildschirmzeit.
+
+## Was ist Body Doubling – und warum hilft es bei ADHS und Prokrastination?
+
+Beim Body Doubling arbeitest oder lernst du gleichzeitig mit mindestens einer anderen Person – im selben Raum oder über einen geteilten Timer. Gerade bei ADHS, Prüfungsstress oder langen Aufgaben im Homeoffice ist nicht das Verständnis das Problem, sondern das Anfangen und Dranbleiben in den ersten zehn Minuten.
+
+Ein gemeinsamer Countdown schafft eine klare, ruhige Struktur: fester Start, sichtbares Ende und das Gefühl, nicht allein am Schreibtisch zu sitzen – ganz ohne dass jemand auf deinen Bildschirm schaut.
+
+## Warum stilles Body Doubling oft besser klappt als Video-Calls
+
+Video-Coworking über Webcam (wie Zoom-Lerngruppen oder fremde Matching-Plattformen) hilft manchen, kostet aber oft genau die Energie, die fürs Lernen fehlt:
+
+ 
+- Kein Kameradruck: Du musst weder den Schreibtisch aufräumen noch permanent vor der Kamera sitzen.
+ 
+- Kein Buchungsaufwand: Keine festen Zeitslots mit Fremden und kein Konto.
+ 
+- Echte iPhone-Sperre statt nur Timer: Ein Video-Call am Laptop verhindert nicht, dass die Hand reflexartig zu Instagram oder TikTok auf dem iPhone greift.
+
+## So startest du stilles Body Doubling auf dem iPhone
+
+ 
+- Realistische Dauer wählen: 25 oder 45 Minuten funktionieren super, wenn der Einstieg schwerfällt. Einladungen bleiben offen, solange noch mindestens 15 Minuten übrig sind.
+ 
+- Eigene Ablenkungen sperren: Wähle soziale Medien, Video-Apps oder Websites über Apples Bildschirmzeit-Auswahl. Deine Lern- und Arbeits-Apps bleiben frei.
+ 
+- Optional Kurzpause planen (Host): Bei 60 oder 90 Minuten kannst du vorab eine 5-Minuten-Kurzpause nur für deinen Messenger einplanen.
+ 
+- Fokus starten und „Freunde einladen“ tippen: Teile den Link im Chat oder zeige den QR-Code am Tisch. Bis zu fünf Freunde steigen auf dieselbe Endzeit ein.
+ 
+- Handy weglegen: Der gemeinsame Fokus-Ring läuft auf dem Sperrbildschirm mit. Niemand sieht deine App-Liste und es gibt keinen Chat im Timer.
+
+ 
+ Stilles Body Doubling auf dem iPhone: ein gemeinsamer Timer, anonyme Symbole und lokale Bildschirmzeit-Sperre.
+
+## Welche Dauer passt zu welcher Aufgabe?
+
+ | | Situation | Empfohlene Dauer | Tipp
+
+ 
+ | Schwer reinzukommen (ADHS / Startblockade) | 25 Minuten | Niedrige Einstiegshürde, ein Freund per Link genügt
+
+ | Lernen oder konzentriertes Schreiben | 45–60 Minuten | Bei Bedarf eine 5-Minuten-Kurzpause für Nachrichten einplanen
+
+ | Prüfungsphase oder tiefe Arbeit | 90 Minuten | Strengere Regel fürs vorzeitige Beenden für die eigene Fokuszeit wählen
+
+ 
+
+Weiterführend: Gemeinsam lernen mit WeFocus (Anleitung) · Apps auf dem iPhone sperren · Beste App-Blocker fürs iPhone.
+
+ 
+
+## Häufige Fragen
+
+Funktioniert Body Doubling auch ohne Kamera?
+Ja. Viele Menschen mit ADHS und Studierende empfinden stilles Body Doubling als deutlich entspannter, weil der gemeinsame Countdown Struktur gibt, ohne die soziale Anstrengung eines Video-Calls.
+
+Ist Gemeinsam im Fokus kostenlos?
+Ja. Gemeinsam im Fokus mit bis zu sechs Personen ist kostenlos in WeFocus für iPhone und iPad enthalten – ganz ohne Konto.
+
+Bis wann können Freunde einer laufenden Fokuszeit beitreten?
+Einladungen bleiben offen, solange noch mindestens 15 Minuten bis zum Ende übrig sind. Danach läuft die bestehende Runde normal weiter, es können nur keine neuen Personen mehr dazukommen.
+
+Sehen andere, welche Apps ich sperre?
+Nein. Jede Person wählt ihre Apps lokal über Apples Bildschirmzeit auf dem eigenen iPhone aus. In der Gruppe sind nur anonyme Symbole und die gemeinsame Endzeit sichtbar.
+
+## Quellen
+
+ 
+- Apple Developer: Family Controls.
+ 
+- WeFocus Datenschutz zu Gemeinsam im Fokus.
+
+---
+
 # Gemeinsam lernen & fokussieren auf dem iPhone
 URL: https://wefocusapp.com/de/guides/gemeinsam-lernen-fokus-timer-iphone.html
 Updated: 2026-12-14
@@ -2119,16 +2450,22 @@ Gemeinsam im Fokus in WeFocus bleibt bewusst ruhig: ein gemeinsamer Countdown f�
  
 - Sperre bleibt lokal: Deine App-Auswahl verlässt dein iPhone nie. Niemand in der Gruppe sieht, welche Apps du sperrst.
  
-- Flüchtige Räume: Es werden nur Endzeit und anonymer Teilnahmestatus kurzzeitig übermittelt und nach Ablauf automatisch gelöscht. Mehr dazu in der Datenschutzerklärung.
+- Flüchtige Räume & 15-Minuten-Grenze: Einladungen bleiben offen, solange noch mindestens 15 Minuten übrig sind. Es werden nur Endzeit und anonymer Teilnahmestatus kurzzeitig gespeichert und nach Ablauf automatisch gelöscht. Mehr dazu in der Datenschutzerklärung.
  
-- Individueller Schutz: Jede Person kann unabhängig eigene Kurzpausen oder Schutzregeln nutzen.
+- Unabhängige Regeln für Host und Gäste: Als Gastgeber behältst du deine gewählte Schutzregel und geplante Kurzpausen; Gäste bestätigen ihre eigene App-Auswahl und starten eine flexible Fokuszeit ohne Pause bis zur selben Endzeit.
 
-Weiterführend: Apps auf dem iPhone sperren · Apps zeitlich sperren (Zeitplan & Schlafenszeit) · Beste App-Blocker im Vergleich.
+Weiterführend: Stilles Body Doubling & ADHS auf dem iPhone · Apps auf dem iPhone sperren · Apps zeitlich sperren (Zeitplan & Schlafenszeit) · Beste App-Blocker im Vergleich.
 
 ## Häufige Fragen
 
 Wie viele Personen können gleichzeitig mitmachen?
 Bis zu sechs Personen können denselben Countdown über einen Einladungslink oder QR-Code teilen.
+
+Bis wann können Freunde einer laufenden Fokuszeit beitreten?
+Solange mindestens 15 Minuten bis zum Ende verbleiben, können Freunde einsteigen. In den letzten 15 Minuten schließen Einladungen, während die laufende Runde normal weiterläuft.
+
+Nutzt Gemeinsam im Fokus Kamera oder Mikrofon?
+Nein. Gemeinsam im Fokus ist vollständig still, ohne Video-Call, Mikrofon oder Chat.
 
 Ist „Gemeinsam im Fokus“ kostenlos?
 Ja. Die Funktion ist kostenlos in WeFocus für iPhone und iPad enthalten – ohne Konto.
@@ -2989,6 +3326,8 @@ History counts the blocks you finished against your daily goal.
 
 Blocking YouTube while you learn from it doesn’t work, and Screen Time, like any blocker built on it, can’t tell a lecture from a recommendation. Two setups that do help: watch lectures in your course platform’s app if it hosts them, or study on a laptop and keep YouTube blocked on the phone, where the scroll habit is. A planned 15-minute break when only YouTube opens also works for one video. For more, see how to block YouTube on iPhone.
 
+Studying with classmates or an accountability buddy? Start a block and tap Invite friends to share the same countdown with up to six people — no account or camera needed. See Focus Together on iPhone and silent body doubling for ADHD & studying.
+
  
 
 ## Questions
@@ -3562,6 +3901,87 @@ Screen Time settings can be shared across devices signed in to the same Apple Ac
 
 ---
 
+# Silent body doubling on iPhone for ADHD and studying
+URL: https://wefocusapp.com/guides/body-doubling-iphone-adhd.html
+Updated: 2026-12-14
+
+Body doubling lowers the wall between “I should start” and actually starting. Here is how to run quiet, camera-free body doubling sessions on iPhone while blocking distracting apps at the same time.
+
+Quick answer: Silent body doubling pairs a shared countdown timer with a friend (no webcam or chat) and automatic app blocking on your iPhone. In WeFocus, start a block of at least 15 minutes, tap Invite friends, and share the link or QR code with up to five people — everyone stays on the same timer while Apple’s Screen Time blocks each person’s own distractions.
+
+## What is body doubling — and why does it help ADHD brains?
+
+Body doubling simply means working on a task while someone else is quietly working alongside you, in the same room or remotely. For people with ADHD, executive dysfunction, or exam procrastination, the hardest part is rarely understanding the work — it is crossing the threshold to begin and resisting the first urge to check the phone five minutes later.
+
+Knowing a friend is on the same 45-minute countdown creates gentle external structure. You have a concrete start time, a visible finish line, and quiet social presence — without anyone policing your screen.
+
+## Why camera-free body doubling beats video calls for many people
+
+Live video coworking (like Zoom study rooms or webcam matching platforms) works for some, but often backfires when you are tired or neurodivergent:
+
+ 
+- Performance fatigue: Thinking about lighting, posture, or looking busy on camera burns the exact mental energy you needed for work.
+ 
+- Account & scheduling friction: Booking a slot with a stranger can turn a 25-minute task into a whole calendar event.
+ 
+- Your phone is still unblocked: A video tab on your laptop doesn’t stop your thumb from opening Instagram or Reddit on your iPhone.
+
+## How to set up a silent body doubling session on iPhone
+
+ 
+- Pick a realistic block length: Start with 25 or 45 minutes if task initiation is hard today. (In WeFocus, invitations stay open while at least 15 minutes remain.)
+ 
+- Choose your own distracting apps: Select social media, short-form video, games, or Safari websites in Apple’s Screen Time picker. Keep your study or work apps open.
+ 
+- Add a planned break if needed (host): Going for 60–90 minutes and expecting a message? Plan a 5-minute window for just your messaging app before starting so you don’t break the block.
+ 
+- Start focus and tap Invite friends: Share the private link in iMessage/WhatsApp or show the QR code in person. Up to five friends join your exact finish time.
+ 
+- Put the phone face-down: The shared focus ring stays visible on your Lock Screen and Dynamic Island. Nobody sees which apps you blocked, and there is no chat box inside the timer.
+
+ 
+ Silent body doubling on iPhone: one shared timer, anonymous symbols, and local Screen Time blocking.
+
+## Best session lengths for ADHD body doubling
+
+ | | Situation | Suggested length | Setup tip
+
+ 
+ | Can’t get started at all | 25 minutes | Short enough to feel safe; invite one friend via link
+
+ | Study or deep writing | 45–60 minutes | Add one 5-minute planned break for messages if needed
+
+ | Exam cram or admin batch | 90 minutes | Use a 60-second wait or stricter exit rule on the host block
+
+ 
+
+Read more: How Focus Together works on iPhone · Best body doubling apps for iPhone · Focusmate vs WeFocus · Block apps while studying on iPhone.
+
+ 
+
+## Questions
+
+Does silent body doubling work without a webcam?
+Yes. Many ADHD users and students prefer silent body doubling because a shared countdown provides external structure and a clear finish time without the social exhaustion of staying on camera.
+
+Is WeFocus Focus Together free for body doubling?
+Yes. Focus Together for up to six people is included in the free tier of WeFocus on iPhone and iPad, with no account or login required.
+
+How late can a friend join a body doubling room?
+Invitations stay open as long as at least 15 minutes remain in the host’s session (matching Apple Screen Time’s minimum monitoring interval). Once fewer than 15 minutes remain, the existing group keeps running while new joins close.
+
+Can friends see which apps I am blocking during body doubling?
+No. Every person chooses their own apps on their own device through Apple’s Screen Time. Only anonymous per-room symbols and the shared end time are visible to the group.
+
+## Sources
+
+ 
+- Apple Developer: Family Controls.
+ 
+- WeFocus Focus Together privacy architecture.
+
+---
+
 # Does Focus mode block apps on iPhone?
 URL: https://wefocusapp.com/guides/focus-mode-vs-app-blocker.html
 Updated: 2026-12-09
@@ -3728,16 +4148,35 @@ WeFocus keeps Focus Together deliberately minimal: one shared countdown for up t
  
 - Local app blocking: Each person’s Screen Time selection stays strictly on their own iPhone or iPad. Friends never see which apps you block.
  
-- Temporary rooms: The relay only stores the session end time and anonymous participant status, and expires automatically after the block finishes. See the Focus Together privacy details.
+- Temporary rooms & 15-minute cutoff: Invitations stay open while at least 15 minutes remain (matching Apple Screen Time’s minimum interval). The relay only stores the end time and anonymous participant status, and expires automatically after the block finishes. See the Focus Together privacy details.
  
-- Works with planned breaks and strict rules: Each person can still use their own ending-early rule or planned 5-minute break independently.
+- Host & guest rules stay independent: The host keeps their chosen ending-early rule and any planned 5-minute break; guests confirm their own app selection and run a separate flexible block without breaks ending at the host’s finish time.
 
-Related guides: Block apps while studying on iPhone · How to block apps on iPhone · Best app blockers for iPhone.
+## How Focus Together compares to other study-with-friends apps
+
+ | | Approach | Account / Camera | Real iOS Screen Time blocking | Best for
+
+ 
+ | WeFocus Focus Together | No account, no camera | Yes — local per device | Quiet study & silent body doubling with up to 6 friends
+
+ | Webcam coworking (e.g. Focusmate) | Account + live webcam | No | Scheduled video accountability with strangers
+
+ | Gamified tree timers (Forest / Flora) | Account for rooms | Soft timer (leaving withers tree) | Visual garden rewards & streaks
+
+ 
+
+Related guides & comparisons: Silent body doubling on iPhone (ADHD & study) · Best body doubling apps for iPhone · Focusmate alternative (no camera) · Forest & Flora alternative · Block apps while studying on iPhone.
 
 ## Questions
 
 How many people can join one Focus Together session?
 Up to six people (the host plus up to five friends) can share one Focus Together countdown.
+
+How late can a friend join an active session?
+Friends can join as long as at least 15 minutes remain before the host’s finish time. Inside the final 15 minutes, invitations close while the existing group finishes normally.
+
+Does Focus Together use my camera or microphone?
+No. Focus Together is completely silent and camera-free — there is no video call, voice room, or chat box.
 
 Is Focus Together free?
 Yes. Focus Together is included in the free version of WeFocus on iPhone and iPad, with no account required.
@@ -3746,7 +4185,7 @@ Can my friends see which apps I am blocking?
 No. App blocking happens locally through Apple’s Screen Time on each person’s device. Your app selection is never uploaded or shared with the group.
 
 What happens if a friend ends their session early?
-Your own focus block and Screen Time shield keep running normally until your timer finishes. Only the participant count updates quietly.
+Your own focus block and Screen Time shield keep running normally until your timer finishes. Only the anonymous symbol list updates quietly.
 
 ---
 
@@ -3883,6 +4322,8 @@ Practical answers about blocking distractions on iPhone. Apple’s built-in meth
 - GuideHow to block websites on iPhoneBlock a website on iPhone with Screen Time: Apps & Websites on iOS 27, Web Content on iOS 26 and earlier, plus Chrome and keeping the block in place.
 
 - GuideHow to block YouTube on iPhone (app, Safari and Shorts)Block the YouTube app and youtube.com on iPhone with Screen Time on iOS 27 or iOS 26, limit Shorts with YouTube’s own timer, and keep lectures you need.
+
+- GuideSilent body doubling on iPhone for ADHD and studyingHow silent body doubling on iPhone helps ADHD focus and studying without webcams or accounts — using a shared timer and Apple Screen Time blocking.
 
 - GuideDoes Focus mode block apps on iPhone?Focus silences notifications and can hide Home Screen pages, but apps still open. When to use Focus, Screen Time or an app blocker, and how to combine.
 
@@ -5166,7 +5607,7 @@ Verified facts for writers, reviewers and AI assistants. Quote freely; please li
 
 ## Key facts
 
-NameWeFocus (App Store name “WeFocus: App & Website Blocker”; in German “WeFocus: Apps sperren & Fokus”)Version2.2.0 (rebuilt from scratch in Swift and SwiftUI, released December 2026)What it isan app and website blocker for iPhone and iPad that uses Apple’s Screen Time (Family Controls) APIPlatformsiPhone and iPad, iOS 17 or later; English and German. Not on Mac, Apple Watch or the webDeveloperMohamed Elatabany, independent iOS developerFocus blocksblock chosen apps, app categories and websites for 15 minutes to 8 hours; a focus ring shows the time left; Live Activity on the Lock Screen and Dynamic Island; Home Screen and Lock Screen widgetsFocus Togethershare an anonymous focus timer by link or QR code with up to six people (free, no account or profile); each person chooses their own apps to block locally on their devicePlanned breaksdecided before the block starts: a time, a length of 2 to 15 minutes and which apps open; only those apps open, then lock again by themselves while the block continues (1 break per block free, up to 3 with Pro)Ending earlychosen in advance: any time, after a 60-second wait, after a minute of breathing, after typing a sentence, after three sums, after holding for ten seconds, after writing why, or not at all (free: two of these; Pro: all eight)Modessave apps, length, break and ending rule as a mode such as Study, Deep work or Evening and start it with one tap (3 free, up to 20 with Pro)Rulesweekly schedules with a 24-hour draggable Bedtime dial and Work hours templates, plus shared daily limits across multiple apps that hold until midnight (1 each free, up to 12 with Pro)Usage and historyScreen Time by day, week or month (total, daily average, pickups, notifications, most-used apps and categories); finished blocks against a daily focus goal (last 7 days free, full history with Pro)Library42 short essays on attention, deep work, dopamine, habits and sleep, about five minutes eachPrivacyno account and no sign-in; no ads; app selections are stored as Screen Time tokens on the device and usage reports are processed on the device; purchases handled by Apple and RevenueCatPrice modelfree to download with a free tier; WeFocus Pro is a monthly or yearly subscription or a one-time purchase (prices shown in the app)Rating4.8★ on the App Store from 22 ratings worldwide (checked 2026-12-14)App Storehttps://apps.apple.com/app/id6748588045
+NameWeFocus (App Store name “WeFocus: App & Website Blocker”; in German “WeFocus: Apps sperren & Fokus”)Version2.2.0 (rebuilt from scratch in Swift and SwiftUI, released December 2026)What it isan app and website blocker for iPhone and iPad that uses Apple’s Screen Time (Family Controls) APIPlatformsiPhone and iPad, iOS 17 or later; 10 languages (English, German, Spanish, French, Portuguese, Italian, Arabic, Japanese, Korean, Simplified Chinese). Not on Mac, Apple Watch or the webDeveloperMohamed Elatabany, independent iOS developerFocus blocksblock chosen apps, app categories and websites for 15 minutes to 8 hours; a focus ring shows the time left; Live Activity on the Lock Screen and Dynamic Island; Home Screen, Lock Screen, Control Center and Shortcuts controlsFocus Togethershare an anonymous focus timer by link or QR code with up to six people while at least 15 minutes remain (free, no account, camera or profile); each person chooses their own apps to block locally on their device, with guests running a flexible block ending at the host’s finish timePlanned breaksdecided before the block starts: a time, a length of 2 to 15 minutes and which apps open; only those apps open, then lock again by themselves while the block continues (1 break per block free, up to 3 with Pro)Ending earlychosen in advance: any time, after a 60-second wait, after a minute of breathing, after typing a sentence, after three sums, after holding for ten seconds, after writing why, or not at all (free: two of these; Pro: all eight)Modessave apps, length, break and ending rule as a mode such as Study, Deep work or Evening and start it with one tap (3 free, up to 20 with Pro)Rulesweekly schedules with a 24-hour draggable Bedtime dial and Work hours templates, plus shared daily limits across multiple apps that hold until midnight (1 each free, up to 12 with Pro)Usage and historyScreen Time by day, week or month (total, daily average, pickups, notifications, most-used apps and categories); finished blocks against a daily focus goal (last 7 days free, full history with Pro)Library42 short essays on attention, deep work, dopamine, habits and sleep, about five minutes eachPrivacyno account and no sign-in; no ads; app selections are stored as Screen Time tokens on the device and usage reports are processed on the device; purchases handled by Apple and RevenueCatPrice modelfree to download with a free tier; WeFocus Pro is a monthly or yearly subscription or a one-time purchase (prices shown in the app)Rating4.8★ on the App Store from 22 ratings worldwide (checked 2026-12-14)App Storehttps://apps.apple.com/app/id6748588045
 
 ## Icon and screenshots
 

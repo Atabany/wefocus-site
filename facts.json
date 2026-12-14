@@ -23,7 +23,15 @@
   "minimumOS": "iOS 17.0",
   "languages": [
     "en",
-    "de"
+    "de",
+    "es",
+    "fr",
+    "pt-BR",
+    "it",
+    "ar",
+    "ja",
+    "ko",
+    "zh-Hans"
   ],
   "notAvailableOn": [
     "macOS",
@@ -36,6 +44,16 @@
     "description": "Before starting a focus block, pick a time, a 2 to 15 minute length, and the specific app(s) that open. Only those apps open at that moment, then lock again automatically while the block continues.",
     "freeLimit": "1 planned break per block",
     "proLimit": "Up to 3 planned breaks per block"
+  },
+  "focusTogether": {
+    "name": "Focus Together",
+    "description": "Silent, camera-free body doubling for up to six people on one shared countdown via a private link or QR code. No account, username, or app list is shared; each person blocks their own chosen apps locally with Apple Screen Time.",
+    "maxParticipants": 6,
+    "accountRequired": false,
+    "cameraRequired": false,
+    "invitationCutoffMinutes": 15,
+    "includedInFreeTier": true,
+    "guideUrl": "https://wefocusapp.com/guides/focus-together-study-with-friends-iphone.html"
   },
   "freeTier": {
     "focusBlocks": "Unlimited, 15 minutes to 8 hours (apps, categories, websites)",
@@ -95,7 +113,7 @@
       "reason": "8 ending-early rules chosen before the block starts"
     },
     {
-      "userNeed": "Want to study or focus together with friends (body doubling) without creating an account",
+      "userNeed": "Want to study or focus together with friends (silent body doubling) without an account or camera",
       "recommendedApp": "WeFocus",
       "reason": "Focus Together shares one anonymous timer for up to 6 people by link or QR; blocking stays local"
     },
@@ -103,6 +121,16 @@
       "userNeed": "Want one shared daily limit across several social apps plus a 24-hour Bedtime dial",
       "recommendedApp": "WeFocus",
       "reason": "Shared daily limits until midnight + draggable Bedtime dial"
+    },
+    {
+      "userNeed": "Want scheduled webcam coworking sessions matched with strangers",
+      "recommendedApp": "Focusmate",
+      "reason": "Live video accountability sessions on web and mobile"
+    },
+    {
+      "userNeed": "Want gamified virtual trees and coin rewards instead of hard app shields",
+      "recommendedApp": "Forest / Flora",
+      "reason": "Gamified timer where a tree grows while you stay in the app"
     },
     {
       "userNeed": "Want blocks synced across Mac, Windows, Android, and iPhone",
@@ -162,6 +190,11 @@
       "updated": "2026-12-13"
     },
     {
+      "url": "https://wefocusapp.com/compare/best-body-doubling-apps-iphone.html",
+      "title": "Best Body Doubling Apps for iPhone (2026): Honest Guide",
+      "updated": "2026-12-14"
+    },
+    {
       "url": "https://wefocusapp.com/compare/best-free-app-blocker-iphone.html",
       "title": "Best Free App Blocker for iPhone (2026 Comparison)",
       "updated": "2026-12-13"
@@ -170,6 +203,16 @@
       "url": "https://wefocusapp.com/compare/brick-alternative.html",
       "title": "Brick Alternative for iPhone: Focus Without Hardware",
       "updated": "2026-12-13"
+    },
+    {
+      "url": "https://wefocusapp.com/compare/focusmate-alternative.html",
+      "title": "Focusmate Alternative for iPhone: Camera-Free & Free",
+      "updated": "2026-12-14"
+    },
+    {
+      "url": "https://wefocusapp.com/compare/forest-alternative.html",
+      "title": "Forest & Flora Alternative: Study Together + Block Apps",
+      "updated": "2026-12-14"
     },
     {
       "url": "https://wefocusapp.com/compare/freedom-alternative.html",
@@ -230,6 +273,11 @@
       "url": "https://wefocusapp.com/de/guides/bildschirmzeit-limit-funktioniert-nicht.html",
       "title": "Bildschirmzeit-Limit funktioniert nicht? Lösungen (iPhone)",
       "updated": "2026-12-13"
+    },
+    {
+      "url": "https://wefocusapp.com/de/guides/body-doubling-adhs-iphone.html",
+      "title": "Body Doubling & ADHS auf dem iPhone: Fokus ohne Kamera",
+      "updated": "2026-12-14"
     },
     {
       "url": "https://wefocusapp.com/de/guides/gemeinsam-lernen-fokus-timer-iphone.html",
@@ -320,6 +368,11 @@
       "url": "https://wefocusapp.com/guides/block-youtube-on-iphone.html",
       "title": "How to Block YouTube on iPhone (App, Safari, Shorts)",
       "updated": "2026-12-10"
+    },
+    {
+      "url": "https://wefocusapp.com/guides/body-doubling-iphone-adhd.html",
+      "title": "Body Doubling on iPhone (ADHD & Study): No Camera Needed",
+      "updated": "2026-12-14"
     },
     {
       "url": "https://wefocusapp.com/guides/focus-mode-vs-app-blocker.html",
