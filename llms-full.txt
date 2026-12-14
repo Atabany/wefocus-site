@@ -510,6 +510,8 @@ Not today. WeFocus is for iPhone and iPad (iOS 17 or later), in English and Germ
 
 - GuideHow to block Instagram on iPhone (app, Safari and Reels)Block the Instagram app and instagram.com in Safari with Screen Time on iOS 27 or iOS 26, then add a daily limit, a schedule or a break for DMs.
 
+- GuideHow to block Reddit on iPhone (app and website)Block the Reddit app, reddit.com, and old.reddit.com on iPhone using iOS 27 and iOS 26 Screen Time, or lock Reddit on a shared daily limit with WeFocus.
+
 - GuideHow to block TikTok on iPhone (app and website)Block the TikTok app and tiktok.com on iPhone using iOS 27 and iOS 26 Screen Time, or lock TikTok on a schedule and daily limit with WeFocus.
 
 - GuideHow to block websites on iPhoneBlock a website on iPhone with Screen Time: Apps & Websites on iOS 27, Web Content on iOS 26 and earlier, plus Chrome and keeping the block in place.
@@ -531,6 +533,8 @@ Not today. WeFocus is for iPhone and iPad (iOS 17 or later), in English and Germ
 - GuideHow to lock Screen Time settings for yourself on iPhoneWant a Screen Time passcode you can’t trivially ignore? How adults set up a self-control Screen Time passcode safely — plus software alternatives.
 
 - GuideApple Screen Time vs an app blocker (for adults)Built-in Apple Screen Time vs a dedicated iPhone app blocker: what iOS 27 Screen Time Schedule and Time Allowances do well, and where blockers help.
+
+- GuideHow to read your iPhone Screen Time reportHow to read your iPhone Screen Time weekly report (iOS 27 & iOS 26) — daily averages, pickups, notifications, and how to turn those numbers into limits.
 
 - GuideHow to stop doomscrolling at nightHow to stop scrolling in bed: a Screen Time Schedule (iOS 27) or Downtime (iOS 26), a bedtime block, the phone out of the bedroom, and the research.
 
@@ -795,6 +799,9 @@ Ja. Neben dem kostenlosen Umfang gibt es WeFocus Pro auch als dauerhaften Einmal
 - RatgeberApps auf dem iPhone sperren (iOS 27 & iOS 26)Schritt für Schritt mit Bildschirmzeitplan, Nutzungszeiten und Fokuszeiten.
 
  
+- RatgeberApps zeitlich sperren (Zeitplan & Schlafenszeit)Arbeitszeiten, 24h-Schlafenszeit-Zifferblatt und gemeinsame Tageslimits einrichten.
+
+ 
 - RatgeberBildschirmzeit-Limit funktioniert nicht?Die häufigsten Ursachen auf dem iPhone und wie Sperren wirklich halten.
 
  
@@ -802,6 +809,9 @@ Ja. Neben dem kostenlosen Umfang gibt es WeFocus Pro auch als dauerhaften Einmal
 
  
 - VergleichDie besten App-Blocker fürs iPhone (2026)WeFocus, Opal, one sec, ScreenZen, Brick und Freedom ehrlich verglichen.
+
+ 
+- VergleichOpal-Alternative fürs iPhoneGeplante 5-Minuten-Kurzpausen, Datenschutz ohne Konto und Einmalkauf im Vergleich.
 
  
 - ToolBildschirmzeit-RechnerRechne aus, wie viele volle Tage pro Jahr am Handy verschwinden.
@@ -1009,7 +1019,9 @@ one sec works differently: when you open a chosen app, it shows a short pause or
 ## ScreenZen, Brick, Freedom and the rest
 
  
-- ScreenZen adds delays and open limits and is free, supported by tips. A good first try if you want friction without paying. See best free iPhone app blockers.
+- ScreenZen adds delays and open limits and is free, supported by tips. A good first try if you want friction without paying. ScreenZen vs WeFocus · best free iPhone app blockers.
+ 
+- Jomo brings gamified streaks, squads, and Mac + iPhone condition rules. Jomo vs WeFocus.
  
 - Brick moves the off switch into a small physical device. If you always end software blocks early, separating the unlock from your phone can work where apps don’t. Brick vs WeFocus.
  
@@ -1022,7 +1034,7 @@ one sec works differently: when you open a chosen app, it shows a short pause or
 ## How to choose
 
  
-- Find your pattern. Look at your activity in Settings → Screen Time (tap Daily Average on iOS 27): many short pickups point to a pause app; long sessions point to timed blocks or schedules. The screen time calculator shows what the total adds up to.
+- Find your pattern. Look at your activity in Settings → Screen Time (tap Daily Average on iOS 27): many short pickups point to a pause app; long sessions point to timed blocks or schedules. See our Screen Time weekly report guide or try the screen time calculator.
  
 - Decide your exit. If a hard block makes you quit the app altogether, choose one with a softer way out — a wait, a pause, or a planned break.
  
@@ -1305,11 +1317,85 @@ Fair comparisons, including when another app fits you better.
 
 - CompareFreedom alternative for iPhoneLooking for a Freedom alternative just for iPhone and iPad? Compare Freedom and WeFocus — cross-device sync vs planned breaks, privacy and one-time Pro.
 
+- CompareJomo alternative for iPhoneLooking for a Jomo alternative on iPhone? Compare Jomo and WeFocus on planned breaks, strict mode, privacy without an account, and one-time Pro.
+
 - Compareone sec alternative: a pause or a planned break?one sec pauses you before an app opens; WeFocus blocks apps for a set time with a break you plan. How they differ, and when to use each or both.
 
 - CompareAn Opal alternative with planned breaksLooking for an Opal alternative? How WeFocus differs: planned breaks, eight ways to end early, no account, and a one-time purchase option.
 
 - CompareRefocus alternative for iPhoneLooking for a Refocus alternative on iPhone? Compare Refocus and WeFocus on per-app planned breaks, strict mode, privacy, and one-time pricing.
+
+- CompareScreenZen alternative for iPhoneComparing ScreenZen and WeFocus on iPhone: open-count delays vs timed focus blocks, planned breaks, shared daily limits, and strict mode.
+
+---
+
+# Jomo alternative for iPhone
+URL: https://wefocusapp.com/compare/jomo-alternative.html
+Updated: 2026-12-14
+
+Jomo packs deep rule customization and social challenges. If you want a calmer, zero-account iPhone blocker with planned breaks and a one-time Pro option, here is how WeFocus compares.
+
+Disclosure: I make WeFocus. Jomo details come from its public App Store listing and reviews, checked December 2026. “—” marks details not confirmed publicly.
+
+Short answer: choose Jomo if you enjoy journaling prompts, streaks, squad accountability, and complex rule conditions. Choose WeFocus if you prefer a calm, distraction-free interface with no account, planned 5-minute breaks for one app mid-session, a 24-hour Bedtime dial, and an optional one-time Pro purchase.
+
+## Side by side: WeFocus vs Jomo
+
+ | | Feature | WeFocus | Jomo
+
+ 
+ | Blocking engine | Apple Screen Time API | Apple Screen Time API
+
+ | Account required | No | Yes / optional profile for squads & sync
+
+ | Per-app planned break inside a block | Yes: 2–15 min window for chosen app, then auto-relocks | Breaks & rule pauses
+
+ | Exit protection / strict mode | 8 methods (60s wait, breathing, typing, three sums, hold 10s, write why, lock until end) | Strict mode & condition locks
+
+ | Shared daily limits & schedules | Yes: shared daily limits until midnight, weekday schedules & 24-hr Bedtime dial | Yes: schedules, limits & condition-based rules
+
+ | Design philosophy | Minimalist, native iOS, zero gamification clutter | Gamified streaks, squads & custom rule builder
+
+ | Platforms | iPhone & iPad (iOS 17+) | iPhone, iPad & Mac
+
+ | Paid model | Monthly, yearly, or one-time purchase | Subscription (see App Store)
+
+ 
+
+## Why some people prefer a calmer alternative to Jomo
+
+Jomo is powerful, especially if you want Mac sync or friend squads. The trade-off is surface area: more badges, accounts, and rule menus inside an app whose job is to keep you off your phone.
+
+WeFocus takes the opposite approach. Open the app, spin the focus dial from 15 minutes to 8 hours, add a planned break if you know you’ll need Messages or 2FA, pick your exit rule, and lock your phone. There is no account to create, no feed inside the blocker, and no ad trackers.
+
+## Built for both schedules and spontaneous deep work
+
+ 
+- Shared daily limits: give 3 social apps one shared 30-minute daily budget. Spend 2 minutes in chat, 3 in feeds, and 25 in video, and all three stay blocked until midnight.
+ 
+- 24-hour Bedtime dial: drag one overnight arc (e.g. 10:30 PM – 7:00 AM) to stop late-night doomscrolling automatically.
+ 
+- Eight ways to protect your focus: apply the same exit protection to timed sessions, schedules, and daily limits.
+
+Also compare Opal vs WeFocus, Refocus vs WeFocus, and all top iPhone app blockers.
+
+## Questions
+
+Does WeFocus work on Mac like Jomo?
+No. WeFocus is iPhone and iPad only (iOS 17 or later). If Mac-to-iPhone synced blocking is essential for you, Jomo or Freedom is a better fit.
+
+Can I try WeFocus without creating an account?
+Yes. WeFocus has no sign-up or login screen. Your Screen Time selections and Usage charts stay on your device.
+
+Does WeFocus offer a one-time purchase instead of a subscription?
+Yes. Alongside a real free tier, WeFocus Pro is available monthly, yearly, or as a one-time purchase that never renews.
+
+## Sources
+
+ 
+- Jomo and WeFocus US App Store listings and public reviews, checked December 2026.
+ 
+- Apple Developer: Managed Settings.
 
 ---
 
@@ -1554,6 +1640,88 @@ Yes. Beyond the free tier, WeFocus Pro offers a one-time purchase option alongsi
 
 ---
 
+# ScreenZen alternative for iPhone
+URL: https://wefocusapp.com/compare/screenzen-alternative.html
+Updated: 2026-12-14
+
+ScreenZen is great for adding a pause and daily open limits to distracting apps. If you want timed focus blocks with planned breaks and stricter exit rules, here is how WeFocus compares.
+
+Disclosure: I make WeFocus. ScreenZen details come from its public App Store page and public reviews, checked December 2026. “—” marks details not confirmed publicly.
+
+Short answer: choose ScreenZen if you want a free, tip-supported app built around launch pauses and daily open counts. Choose WeFocus if you want timed focus sessions (15 min to 8 hr), planned 5-minute breaks that open one app and relock automatically, a 24-hour Bedtime dial, and 8 exit-protection rules with no account.
+
+## Side by side: WeFocus vs ScreenZen
+
+ | | Feature | WeFocus | ScreenZen
+
+ 
+ | Primary approach | Timed focus blocks, planned breaks, schedules & shared daily limits | Launch pauses, daily open counts & time-per-open limits
+
+ | How it blocks | Apple Screen Time API | Apple Screen Time API
+
+ | Per-app planned break inside a running block | Yes: pick one app for 2–15 min; rest stay blocked, auto-relocks | — (built around open-by-open unlocks rather than scheduled mid-block breaks)
+
+ | Strict mode / exit friction | 8 chosen methods (60s wait, breathing, typing, three sums, hold 10s, write why, lock until end) | Strict block & pause delays
+
+ | Shared daily limit across multiple apps | Yes (e.g. 30 min shared across 3 social apps until midnight) | App-group limits & open counts
+
+ | Bedtime blocking | Dedicated 24-hour draggable Bedtime dial | Schedule rules
+
+ | Account | None | Optional / sync
+
+ | Pricing model | Generous free tier; Pro monthly, yearly, or one-time purchase | Free with optional tips
+
+ 
+
+## When ScreenZen is the better fit
+
+ScreenZen earned its reputation honestly: it is free to use (supported by optional tips), and if your main problem is reflexively tapping Instagram 30 times a day for two minutes at a time, capping daily opens with a short breathing pause works remarkably well. If that workflow already fits you, stay with ScreenZen.
+
+## When people switch to WeFocus
+
+Three situations push people to look for a ScreenZen alternative:
+
+ 
+- Deep work and study blocks: when you want 45, 90, or 180 minutes of uninterrupted work with a live Lock Screen countdown rather than managing open counters.
+ 
+- One essential app mid-session: with planned breaks, you schedule a 5-minute window for Messages or a banking app before you start. Everything else stays shielded, and the break app locks again on its own.
+ 
+- Clear, predictable strictness: instead of negotiating with yourself mid-urge, you choose one of eight protection rules upfront — from a 60-second wait to locking until the end of the session or rule.
+
+ 
+ WeFocus pairs a 15-minute to 8-hour focus dial with planned breaks and chosen exit protection.
+
+## Switching from ScreenZen to WeFocus
+
+ 
+- In ScreenZen, pause or remove overlapping app groups so two Screen Time blockers do not conflict on the same app.
+ 
+- Install WeFocus, grant Apple Screen Time access once, and pick your distracting apps and Safari websites.
+ 
+- Set a shared daily limit in Rules (for example, 30 minutes across Social), drag the Bedtime dial for overnight blocking, and save your Study or Deep Work sessions as modes.
+
+Also compare one sec vs WeFocus, Opal vs WeFocus, and best free iPhone app blockers.
+
+## Questions
+
+Can I run ScreenZen and WeFocus at the same time?
+Apple’s Screen Time allows multiple apps to apply shields, and the strictest shield wins. In practice, overlapping two blockers on the same app can cause confusing unlock behavior, so it is cleaner to let one app manage a given set of apps.
+
+Does WeFocus have a free tier without a subscription?
+Yes. The free tier includes unlimited focus blocks, one planned break per block, two exit-protection rules, three saved modes, one schedule, one daily limit, full Usage trends, the 42-essay Library, and 7 days of History. Optional Pro also offers a one-time purchase.
+
+Does WeFocus track my Screen Time pickups and notifications?
+Yes. The Usage tab shows your daily average, busiest day, pickups, and notifications by day, week, or month — processed entirely on your iPhone with no account.
+
+## Sources
+
+ 
+- ScreenZen and WeFocus US App Store listings and public reviews, checked December 2026.
+ 
+- Apple Developer: Family Controls.
+
+---
+
 # Die besten App-Blocker fürs iPhone im Vergleich
 URL: https://wefocusapp.com/de/compare/beste-app-blocker-iphone.html
 Updated: 2026-12-13
@@ -1607,6 +1775,79 @@ Apples Bildschirmzeit ist kostenlos integriert, ScreenZen finanziert sich freiwi
 
 Funktionieren iPhone App-Blocker ohne Konto und Cloud?
 Ja — WeFocus verlangt weder Konto noch Registrierung. Alle App-Auswahlen liegen ausschließlich als anonyme Bildschirmzeit-Tokens auf deinem iPhone.
+
+---
+
+# Opal-Alternative fürs iPhone
+URL: https://wefocusapp.com/de/compare/opal-alternative.html
+Updated: 2026-12-14
+
+Opal ist der bekannteste Bildschirmzeit-Blocker im App Store — verlangt aber Konto und Abo. So unterscheidet sich WeFocus bei geplanten Pausen, Privatsphäre und Preismodell.
+
+Transparenz: Ich entwickle WeFocus. Alle Angaben zu Opal stammen aus dem öffentlichen App-Store-Eintrag und öffentlichen Rezensionen (Stand Dezember 2026).
+
+Kurzantwort: Wähle Opal, wenn du eine große Community, Fokus-Scores und Mac-Sync möchtest. Wähle WeFocus, wenn du kein Konto anlegen willst, geplante 5-Minuten-Kurzpausen für genau eine App mitten in der Fokuszeit brauchst, acht Schutzregeln selbst wählen möchtest und neben Abos auch einen Einmalkauf bevorzugst.
+
+## Im Direktvergleich: WeFocus vs. Opal
+
+ | | Funktion | WeFocus | Opal
+
+ 
+ | Sperrtechnik | Apple Bildschirmzeit (Family Controls) | Apple Bildschirmzeit (Family Controls)
+
+ | Konto erforderlich | Nein | Ja
+
+ | Geplante Kurzpause für eine App | Ja: 2–15 Min. vorab planen, danach automatische Sperre | Pausen entsperren die aktive Sitzung
+
+ | Vorzeitiges Beenden erschweren | 8 Regeln (60 Sek. warten, Atmen, Satz tippen, 3 Aufgaben, 10 Sek. halten, Grund nennen, gar nicht) | Strenger Modus / Pausen-Verzögerung
+
+ | Gemeinsame Tageslimits & Schlafenszeit | Ja: gemeinsames Tageslimit für mehrere Apps + 24h-Schlafenszeit-Zifferblatt | Zeitpläne & App-Limits
+
+ | Plattformen | iPhone & iPad (ab iOS 17) | iPhone, iPad & Mac
+
+ | Preismodell | Gratis-Umfang; Pro monatlich, jährlich oder Einmalkauf | Gratis-Basis; Pro-Abo (siehe App Store)
+
+ 
+
+## Warum viele eine Opal-Alternative suchen
+
+In deutschen und englischen App-Store-Bewertungen zu Opal tauchen regelmäßig drei Punkte auf: das verpflichtende Konto, hohe laufende Abo-Kosten und das Problem, für eine einzige Arbeits- oder WhatsApp-Nachricht eine ganze Sperre pausieren zu müssen — woraufhin eine kurze Pause oft wieder im Feed endet.
+
+Genau für diesen Moment baut WeFocus geplante Kurzpausen ein: Vor dem Start legst du fest, dass sich etwa nach 25 Minuten nur dein Messenger für fünf Minuten öffnet. Instagram, TikTok und YouTube bleiben gesperrt. Nach fünf Minuten sperrt WeFocus den Messenger automatisch wieder, und deine Fokuszeit läuft weiter.
+
+ 
+ Während der geplanten Kurzpause zählt der Fokus-Ring die Pausenzeit herunter — alle anderen Apps bleiben gesperrt.
+
+## So wechselst du sauber von Opal zu WeFocus
+
+ 
+- Schalte aktive Zeitpläne in Opal aus, damit sich zwei Bildschirmzeit-Apps nicht überschneiden.
+ 
+- Lade WeFocus gratis im App Store, erlaube einmalig den Bildschirmzeit-Zugriff und wähle deine Apps und Websites.
+ 
+- Richte unter Regeln dein gemeinsames Tageslimit und deine Schlafenszeit am 24-Stunden-Zifferblatt ein.
+ 
+- Falls du ein Opal-Abo hast, kündige es unter Einstellungen → [dein Name] → Abonnements.
+
+Sieh dir auch unseren Vergleich der besten App-Blocker fürs iPhone und die Anleitung Apps zeitlich sperren an.
+
+## Häufige Fragen
+
+Funktioniert WeFocus wirklich ohne Registrierung?
+Ja. Es gibt keinen Login und kein Benutzerkonto. Deine App-Auswahl und Nutzungsberichte bleiben ausschließlich auf deinem iPhone.
+
+Gibt es WeFocus Pro als Einmalkauf ohne Abo?
+Ja. Neben dem großzügigen kostenlosen Umfang kannst du WeFocus Pro monatlich, jährlich oder einmalig dauerhaft freischalten.
+
+Synchronisiert WeFocus mit dem Mac?
+Nein, WeFocus konzentriert sich auf iPhone und iPad (ab iOS 17). Wenn du eine Mac-Synchronisierung brauchst, ist Opal oder Freedom besser geeignet.
+
+## Quellen
+
+ 
+- Öffentliche App-Store-Einträge von Opal und WeFocus (Deutschland & USA), geprüft Dezember 2026.
+ 
+- Apple Developer: Family Controls.
 
 ---
 
@@ -1693,6 +1934,75 @@ Ja. Telefon, Wecker und alle Apps, die du nicht zum Sperren auswählst, funktion
 
 Kann ein App-Blocker sehen, welche Apps ich sperre?
 Nein. Über Apples Family-Controls-Schnittstelle erhält WeFocus nur anonyme System-Tokens statt App-Namen, und alle Daten bleiben auf deinem Gerät.
+
+---
+
+# Apps zeitlich sperren auf dem iPhone
+URL: https://wefocusapp.com/de/guides/apps-zeitlich-sperren-iphone.html
+Updated: 2026-12-14
+
+Ob Arbeitszeit von 9 bis 12 Uhr, Schlafenszeit ab 22:30 Uhr oder ein gemeinsames Tageslimit für Social Media: So sperrst du Apps automatisch nach Uhrzeit.
+
+Kurzantwort: Unter iOS 27 öffnest du Einstellungen → Bildschirmzeit → Bildschirmzeitplan (unter iOS 26 und älter: Auszeit), um Apps zu festen Uhrzeiten zu sperren. Für flexible Arbeitszeiten, geteilte Tageslimits über mehrere Apps und einen Schutz gegen vorzeitiges Aufheben nutzt du Zeitpläne und das 24-Stunden-Schlafenszeit-Zifferblatt in WeFocus.
+
+## Methode 1: Feste Sperrzeiten mit Apples Bildschirmzeit
+
+### Unter iOS 27
+
+ 
+- Öffne Einstellungen → Bildschirmzeit → Bildschirmzeitplan.
+ 
+- Aktiviere Geplant und wähle entweder Täglich oder Tage anpassen (z. B. Montag bis Freitag).
+ 
+- Stelle Start- und Endzeit ein. Apps, die immer erreichbar bleiben sollen (Telefon, Nachrichten, Karten), legst du unter Immer erlaubt fest.
+
+### Unter iOS 26 und älter
+
+ 
+- Öffne Einstellungen → Bildschirmzeit → Auszeit.
+ 
+- Aktiviere Geplant, wähle deine Tage und Uhrzeiten und pflege unter Immer erlaubt die Ausnahmen.
+
+Grenze der eingebauten Lösung: Du kannst nur ein einziges Auszeit-Fenster anlegen — nicht getrennt für Vormittags-Arbeit (9–12 Uhr) und Schlafenszeit (22:30–7 Uhr). Außerdem lässt sich die Sperre ohne fremden Code per Tipp auf „Limit ignorieren“ umgehen. Siehe Warum Bildschirmzeit-Limits oft nicht halten.
+
+## Methode 2: Mehrere Zeitpläne, Schlafenszeit & geteilte Tageslimits mit WeFocus
+
+WeFocus nutzt Apples offizielle Bildschirmzeit-Schnittstelle, trennt aber Schlafenszeit, Arbeitszeiten und Tageslimits sauber voneinander:
+
+ 
+- 24-Stunden-Schlafenszeit-Zifferblatt: Ziehe Start- und Endzeit direkt auf dem Zifferblatt (z. B. 22:30 bis 7:00 Uhr) und wähle die Nächte, in denen Feeds gesperrt bleiben.
+ 
+- Wochen-Zeitpläne für Arbeit oder Uni: Blockiere Social Media und Videos automatisch montags bis freitags von 9:00 bis 12:00 Uhr.
+ 
+- Gemeinsames Tageslimit: Gib zum Beispiel drei Social-Apps zusammen 30 Minuten pro Tag. Nach 30 Minuten gesamt bleiben alle drei bis Mitternacht gesperrt.
+ 
+- Schutz gegen vorzeitiges Ändern: Lege für jede Regel fest, ob 60 Sekunden Wartezeit, Rechenaufgaben oder vollständige Sperre gelten.
+
+ 
+ Am 24-Stunden-Zifferblatt stellst du deine Schlafenszeit in Sekunden ein.
+
+ 
+ Unter „Regeln“ laufen Zeitpläne und Tageslimits automatisch im Hintergrund.
+
+Weiterführend: Apps auf dem iPhone sperren (Komplettanleitung) · Websites in Safari sperren · Beste App-Blocker im Vergleich.
+
+## Häufige Fragen
+
+Kann ich gleichzeitig einen Arbeitszeitplan und ein Tageslimit nutzen?
+Ja. In WeFocus sind ein Wochen-Zeitplan und ein Tageslimit bereits kostenlos enthalten (mit Pro bis zu zwölf Regeln kombiniert). So blockierst du Social Media morgens komplett und begrenzt es nachmittags auf 30 Minuten.
+
+Sperrt WeFocus auch über Mitternacht hinweg?
+Ja. Über das Schlafenszeit-Zifferblatt oder eigene Zeitpläne funktionieren Sperren über Mitternacht (z. B. 22:30 bis 7:00 Uhr) zuverlässig bis zum nächsten Morgen.
+
+Bleiben Notrufe und wichtige Apps erreichbar?
+Ja. WeFocus sperrt ausschließlich die Apps, Kategorien und Websites, die du selbst im Apple-Bildschirmzeit-Dialog auswählst.
+
+## Quellen
+
+ 
+- iOS 27.2 Bildschirmzeit → Bildschirmzeitplan & Nutzungszeiten, geprüft Dezember 2026.
+ 
+- Apple Support: Bildschirmzeit auf dem iPhone verwenden.
 
 ---
 
@@ -2741,6 +3051,91 @@ Yes. Screen Time and WeFocus both block the app while keeping it installed, alon
 
 ---
 
+# How to block Reddit on iPhone (app and website)
+URL: https://wefocusapp.com/guides/block-reddit-on-iphone.html
+Updated: 2026-12-14
+
+Deleting the Reddit app rarely lasts when Google search results open reddit.com straight in Safari. Here is how to block both the app and the web versions cleanly on iPhone.
+
+Short answer: on iOS 27 open Settings → Screen Time → Apps & Websites, block Reddit, then switch to Blocked and tap + → Add Website to block reddit.com (which covers old.reddit.com too). On iOS 26 and earlier, set a 1-minute limit under App Limits and add reddit.com under Content & Privacy Restrictions → Web Content → Never Allow.
+
+## Method 1: Block the Reddit app with Apple Screen Time
+
+### On iOS 27
+
+ 
+- Open Settings → Screen Time → Apps & Websites.
+ 
+- Find Reddit (or search for it), tap it, and select Block App — or set a daily cap under Time Allowance.
+
+### On iOS 26 and earlier
+
+ 
+- Open Settings → Screen Time → App Limits → Add Limit.
+ 
+- Expand Information & Reading (or Social), select Reddit, and tap Next.
+ 
+- Choose 1 minute (or your daily cap), turn on Block at End of Limit, and tap Add.
+
+## Method 2: Block reddit.com in Safari
+
+Even without the app, typing “reddit” at the end of a search query pulls you straight back into endless threads in Safari. Block the domain as well:
+
+### On iOS 27
+
+ 
+- Open Settings → Screen Time → Apps & Websites.
+ 
+- Tap the Blocked tab at the top.
+ 
+- Tap + → Add Website, enter reddit.com, and confirm Block Website.
+
+### On iOS 26 and earlier
+
+ 
+- Open Settings → Screen Time → Content & Privacy Restrictions and enable it.
+ 
+- Tap Content Restrictions → Web Content → Limit Adult Websites.
+ 
+- Under Never Allow, tap Add Website and add reddit.com.
+
+Blocking reddit.com covers subdomains like www.reddit.com and old.reddit.com in Safari. See how to block websites on iPhone for Chrome and other browsers.
+
+## Method 3: Keep Reddit out of work hours — without losing lookup access forever
+
+The tricky part about Reddit is that it is half distraction and half genuine troubleshooting tool. A permanent ban feels too extreme, while Screen Time’s “Ignore Limit” button is too easy to tap on autopilot.
+
+With WeFocus (built on Apple’s Screen Time API), you can handle Reddit three ways:
+
+ 
+- Shared daily limit: bundle Reddit, reddit.com, YouTube, and social feeds into one 30-minute daily limit under Rules. Once the shared pool runs out, they stay blocked until midnight.
+ 
+- Weekday work & Bedtime schedules: block Reddit automatically from 9 AM to noon and overnight via the 24-hour Bedtime dial.
+ 
+- Focus sessions with a 5-minute planned break: block Reddit during deep work, or allow one 5-minute planned break — and choose a 60-second wait or strict lock so you cannot casually dismiss it.
+
+Related guides: block YouTube on iPhone · block Instagram on iPhone · block TikTok on iPhone.
+
+## Questions
+
+Does blocking reddit.com also block old.reddit.com?
+Yes. Blocking the root domain reddit.com in Apple Screen Time blocks www.reddit.com and old.reddit.com in Safari as well.
+
+Can I allow Reddit on weekends but block it during weekday mornings?
+Yes. In WeFocus, create a weekday schedule (Monday–Friday, e.g. 9:00 AM – 12:00 PM) and select both the Reddit app and reddit.com in the Screen Time picker.
+
+Why can I still dismiss Apple Screen Time limits on Reddit?
+Without a passcode held by someone else, Apple Screen Time shows “Ignore Limit” right on the block screen. Read why Screen Time limits fail and how to harden them.
+
+## Sources
+
+ 
+- iOS 27.2 Screen Time → Apps & Websites → Blocked → + → Add Website verified December 2026.
+ 
+- Apple Support: Use Screen Time on your iPhone.
+
+---
+
 # How to block TikTok on iPhone (app and website)
 URL: https://wefocusapp.com/guides/block-tiktok-on-iphone.html
 Updated: 2026-12-13
@@ -2806,7 +3201,7 @@ Built-in Screen Time limits show “One more minute” and “Ignore Limit” ri
  
 - Timed focus blocks with planned breaks: block TikTok, Instagram and YouTube for 90 minutes while scheduling a 5-minute planned break for Messages — and choose an ending rule like a 60-second wait, typing a sentence, or “Not possible” (Pro).
 
-Related: block Instagram on iPhone · block YouTube (and Shorts) on iPhone · stop doomscrolling at night.
+Related: block Instagram on iPhone · block YouTube (and Shorts) on iPhone · block Reddit on iPhone · stop doomscrolling at night.
 
 ## Questions
 
@@ -3331,6 +3726,8 @@ Practical answers about blocking distractions on iPhone. Apple’s built-in meth
 
 - GuideHow to block Instagram on iPhone (app, Safari and Reels)Block the Instagram app and instagram.com in Safari with Screen Time on iOS 27 or iOS 26, then add a daily limit, a schedule or a break for DMs.
 
+- GuideHow to block Reddit on iPhone (app and website)Block the Reddit app, reddit.com, and old.reddit.com on iPhone using iOS 27 and iOS 26 Screen Time, or lock Reddit on a shared daily limit with WeFocus.
+
 - GuideHow to block TikTok on iPhone (app and website)Block the TikTok app and tiktok.com on iPhone using iOS 27 and iOS 26 Screen Time, or lock TikTok on a schedule and daily limit with WeFocus.
 
 - GuideHow to block websites on iPhoneBlock a website on iPhone with Screen Time: Apps & Websites on iOS 27, Web Content on iOS 26 and earlier, plus Chrome and keeping the block in place.
@@ -3352,6 +3749,8 @@ Practical answers about blocking distractions on iPhone. Apple’s built-in meth
 - GuideHow to lock Screen Time settings for yourself on iPhoneWant a Screen Time passcode you can’t trivially ignore? How adults set up a self-control Screen Time passcode safely — plus software alternatives.
 
 - GuideApple Screen Time vs an app blocker (for adults)Built-in Apple Screen Time vs a dedicated iPhone app blocker: what iOS 27 Screen Time Schedule and Time Allowances do well, and where blockers help.
+
+- GuideHow to read your iPhone Screen Time reportHow to read your iPhone Screen Time weekly report (iOS 27 & iOS 26) — daily averages, pickups, notifications, and how to turn those numbers into limits.
 
 - GuideHow to stop doomscrolling at nightHow to stop scrolling in bed: a Screen Time Schedule (iOS 27) or Downtime (iOS 26), a bedtime block, the phone out of the bedroom, and the research.
 
@@ -3965,6 +4364,79 @@ Try the 4-question app blocker finder or read the best free iPhone app blockers.
 
 ---
 
+# How to read your iPhone Screen Time report
+URL: https://wefocusapp.com/guides/screen-time-weekly-report-guide.html
+Updated: 2026-12-14
+
+Total hours alone hide how fragmented your day really is. Here is how to read daily averages, pickups, and notifications on iOS 27 and iOS 26 — and turn them into rules that stick.
+
+Short answer: open Settings → Screen Time → See All App & Website Activity on iPhone and switch between Day and Week. Look past the headline total to three numbers that predict distraction best: your daily average, pickups per day (and first pickup after waking), and notifications per app.
+
+## Where to find your weekly Screen Time report
+
+ 
+- Open Settings → Screen Time on your iPhone.
+ 
+- Tap See All App & Website Activity (both iOS 27 and iOS 26).
+ 
+- Use the Week and Day tabs at the top to compare this week against your daily average.
+ 
+- Scroll past Most Used to inspect Pickups (including which app you open first after unlocking) and Notifications.
+
+## The 4 numbers that actually matter
+
+### 1. Daily average vs. busiest day
+
+A calm 2-hour average often hides a 4-hour spike on your busiest day — usually Thursday or Sunday night. Checking the busiest day shows whether your problem is a steady weekday habit or weekend doomscrolling.
+
+### 2. Pickups per day
+
+Someone with 2 hours of screen time and 90 pickups loses far more deep work than someone with 2 hours and 18 pickups. Every reflex unlock breaks focus, even if you only check a feed for 30 seconds. See the true cost of a quick phone check.
+
+### 3. First app after pickup
+
+Screen Time lists which apps you launch first immediately after unlocking. Those top two or three apps are your automatic reflexes — the exact ones to put inside a morning schedule or shared daily limit.
+
+### 4. Notifications per app
+
+High notification counts drive high pickup counts. Before you even block an app, open Settings → Notifications and turn off non-human alerts (promos, likes, trending digests) for your top three noisy apps.
+
+## Turn your report into a concrete blocking plan
+
+ 
+ WeFocus Usage shows your daily average, total time, pickups, notifications, and busiest day on-device — right next to your blocking rules.
+
+Once you spot the pattern in your weekly report, match it to the right tool:
+
+ 
+- High spikes after 10 PM: drag the 24-hour Bedtime dial in WeFocus (or set Screen Time Schedule on iOS 27 / Downtime on iOS 26). See how to stop doomscrolling at night.
+ 
+- Bouncing between 2–3 social apps: instead of three separate timers, create one shared daily limit in WeFocus (for example, 30 minutes total across 3 social apps). Once the shared budget hits zero, all three stay blocked until midnight.
+ 
+- High pickups during work or study: run a 45- or 90-minute focus block with a 5-minute planned break for Messages so you stop checking “just in case”.
+
+Want to see what your daily average adds up to in full days per year? Try the Screen Time Calculator.
+
+## Questions
+
+Why does my Screen Time look unusually high on some days?
+Common causes include a Safari tab left active, “Share Across Devices” combining iPad and Mac usage into one total, or Always-On / standby video playback. Check Settings → Screen Time → Share Across Devices if you want iPhone-only totals.
+
+What is a healthy number of iPhone pickups per day?
+There is no single clinical cutoff, but most people notice a clear jump in focus when they drop from 70–100+ reflex pickups down to under 35 intentional checks per day.
+
+Does WeFocus send my Screen Time usage data to a server?
+No. WeFocus renders Usage reports using Apple’s DeviceActivityReport extension directly on your iPhone. There is no account and no server-side usage tracking.
+
+## Sources
+
+ 
+- Apple Support: Get started with Screen Time on iPhone.
+ 
+- Apple Developer: Device Activity.
+
+---
+
 # How to stop doomscrolling at night
 URL: https://wefocusapp.com/guides/stop-doomscrolling-at-night.html
 Updated: 2026-12-09
@@ -4542,7 +5014,7 @@ Verified facts for writers, reviewers and AI assistants. Quote freely; please li
 
 ## Key facts
 
-NameWeFocus (App Store name “WeFocus: App & Website Blocker”; in German “WeFocus: Apps sperren & Fokus”)Version2.2.0 (rebuilt from scratch in Swift and SwiftUI, released December 2026)What it isan app and website blocker for iPhone and iPad that uses Apple’s Screen Time (Family Controls) APIPlatformsiPhone and iPad, iOS 17 or later; English and German. Not on Mac, Apple Watch or the webDeveloperMohamed Elatabany, independent iOS developerFocus blocksblock chosen apps, app categories and websites for 15 minutes to 8 hours; a focus ring shows the time left; Live Activity on the Lock Screen and Dynamic Island; Home Screen and Lock Screen widgetsPlanned breaksdecided before the block starts: a time, a length of 2 to 15 minutes and which apps open; only those apps open, then lock again by themselves while the block continues (1 break per block free, up to 3 with Pro)Ending earlychosen in advance: any time, after a 60-second wait, after a minute of breathing, after typing a sentence, after three sums, after holding for ten seconds, after writing why, or not at all (free: two of these; Pro: all eight)Modessave apps, length, break and ending rule as a mode such as Study, Deep work or Evening and start it with one tap (3 free, up to 20 with Pro)Rulesweekly schedules with a 24-hour draggable Bedtime dial and Work hours templates, plus shared daily limits across multiple apps that hold until midnight (1 each free, up to 12 with Pro)Usage and historyScreen Time by day, week or month (total, daily average, pickups, notifications, most-used apps and categories); finished blocks against a daily focus goal (last 7 days free, full history with Pro)Library42 short essays on attention, deep work, dopamine, habits and sleep, about five minutes eachPrivacyno account and no sign-in; no ads; app selections are stored as Screen Time tokens on the device and usage reports are processed on the device; purchases handled by Apple and RevenueCatPrice modelfree to download with a free tier; WeFocus Pro is a monthly or yearly subscription or a one-time purchase (prices shown in the app)Rating4.8★ on the App Store from 22 ratings worldwide (checked 2026-12-13)App Storehttps://apps.apple.com/app/id6748588045
+NameWeFocus (App Store name “WeFocus: App & Website Blocker”; in German “WeFocus: Apps sperren & Fokus”)Version2.2.0 (rebuilt from scratch in Swift and SwiftUI, released December 2026)What it isan app and website blocker for iPhone and iPad that uses Apple’s Screen Time (Family Controls) APIPlatformsiPhone and iPad, iOS 17 or later; English and German. Not on Mac, Apple Watch or the webDeveloperMohamed Elatabany, independent iOS developerFocus blocksblock chosen apps, app categories and websites for 15 minutes to 8 hours; a focus ring shows the time left; Live Activity on the Lock Screen and Dynamic Island; Home Screen and Lock Screen widgetsPlanned breaksdecided before the block starts: a time, a length of 2 to 15 minutes and which apps open; only those apps open, then lock again by themselves while the block continues (1 break per block free, up to 3 with Pro)Ending earlychosen in advance: any time, after a 60-second wait, after a minute of breathing, after typing a sentence, after three sums, after holding for ten seconds, after writing why, or not at all (free: two of these; Pro: all eight)Modessave apps, length, break and ending rule as a mode such as Study, Deep work or Evening and start it with one tap (3 free, up to 20 with Pro)Rulesweekly schedules with a 24-hour draggable Bedtime dial and Work hours templates, plus shared daily limits across multiple apps that hold until midnight (1 each free, up to 12 with Pro)Usage and historyScreen Time by day, week or month (total, daily average, pickups, notifications, most-used apps and categories); finished blocks against a daily focus goal (last 7 days free, full history with Pro)Library42 short essays on attention, deep work, dopamine, habits and sleep, about five minutes eachPrivacyno account and no sign-in; no ads; app selections are stored as Screen Time tokens on the device and usage reports are processed on the device; purchases handled by Apple and RevenueCatPrice modelfree to download with a free tier; WeFocus Pro is a monthly or yearly subscription or a one-time purchase (prices shown in the app)Rating4.8★ on the App Store from 22 ratings worldwide (checked 2026-12-14)App Storehttps://apps.apple.com/app/id6748588045
 
 ## Icon and screenshots
 

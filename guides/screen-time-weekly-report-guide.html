@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>iPhone Screen Time Report: Pickups, Averages &amp; Trends</title>
+<meta name="description" content="How to read your iPhone Screen Time weekly report (iOS 27 &amp; iOS 26) — daily averages, pickups, notifications, and how to turn those numbers into limits.">
+<link rel="canonical" href="https://wefocusapp.com/guides/screen-time-weekly-report-guide.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6748588045">
+<meta name="theme-color" content="#F1EDE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E0E0D" media="(prefers-color-scheme: dark)">
+<meta name="author" content="Mohamed Elatabany">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="WeFocus">
+<meta property="og:title" content="iPhone Screen Time Report: Pickups, Averages &amp; Trends">
+<meta property="og:description" content="How to read your iPhone Screen Time weekly report (iOS 27 &amp; iOS 26) — daily averages, pickups, notifications, and how to turn those numbers into limits.">
+<meta property="og:url" content="https://wefocusapp.com/guides/screen-time-weekly-report-guide.html">
+<meta property="og:image" content="https://wefocusapp.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="WeFocus: the focus ring with a planned break, beside the app icon">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="iPhone Screen Time Report: Pickups, Averages &amp; Trends">
+<meta name="twitter:description" content="How to read your iPhone Screen Time weekly report (iOS 27 &amp; iOS 26) — daily averages, pickups, notifications, and how to turn those numbers into limits.">
+<meta name="twitter:image" content="https://wefocusapp.com/assets/og.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" type="text/plain" title="WeFocus LLM summary" href="https://wefocusapp.com/llms.txt">
+<link rel="alternate" type="application/json" title="WeFocus verified facts" href="https://wefocusapp.com/facts.json">
+<link rel="alternate" type="application/atom+xml" title="WeFocus guides and tools" href="https://wefocusapp.com/feed.xml">
+<link rel="stylesheet" href="../assets/style.css?v=4">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://wefocusapp.com/about.html#author",
+   "name": "Mohamed Elatabany",
+   "url": "https://wefocusapp.com/about.html",
+   "jobTitle": "Independent iOS developer",
+   "knowsAbout": [
+    "iOS development",
+    "Apple Screen Time API",
+    "Family Controls",
+    "Digital wellbeing"
+   ],
+   "sameAs": [
+    "https://github.com/Atabany"
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "How to read your iPhone Screen Time report",
+   "description": "How to read your iPhone Screen Time weekly report (iOS 27 & iOS 26) — daily averages, pickups, notifications, and how to turn those numbers into limits.",
+   "url": "https://wefocusapp.com/guides/screen-time-weekly-report-guide.html",
+   "image": "https://wefocusapp.com/assets/og.png",
+   "datePublished": "2026-12-14",
+   "dateModified": "2026-12-14",
+   "inLanguage": "en",
+   "author": {
+    "@id": "https://wefocusapp.com/about.html#author"
+   },
+   "publisher": {
+    "@id": "https://wefocusapp.com/about.html#author"
+   },
+   "mainEntityOfPage": "https://wefocusapp.com/guides/screen-time-weekly-report-guide.html",
+   "about": {
+    "@type": "Thing",
+    "name": "Blocking distracting apps on iPhone"
+   },
+   "mentions": {
+    "@id": "https://wefocusapp.com/#app"
+   },
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     "h1",
+     ".answer"
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why does my Screen Time look unusually high on some days?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Common causes include a Safari tab left active, “Share Across Devices” combining iPad and Mac usage into one total, or Always-On / standby video playback. Check Settings → Screen Time → Share Across Devices if you want iPhone-only totals."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a healthy number of iPhone pickups per day?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no single clinical cutoff, but most people notice a clear jump in focus when they drop from 70–100+ reflex pickups down to under 35 intentional checks per day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does WeFocus send my Screen Time usage data to a server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. WeFocus renders Usage reports using Apple’s DeviceActivityReport extension directly on your iPhone. There is no account and no server-side usage tracking."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://wefocusapp.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://wefocusapp.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to read your iPhone Screen Time report",
+     "item": "https://wefocusapp.com/guides/screen-time-weekly-report-guide.html"
+    }
+   ]
+  }
+ ]
+}</script>
+<script src="../assets/app-bar.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="../index.html"><img src="../assets/icon-96.png" width="32" height="32" alt=""><span>WeFocus</span></a>
+    <nav class="main-nav" aria-label="Main"><a href="../guides/index.html">Guides</a><a href="../library/index.html">Library</a><a href="../tools/index.html">Tools</a><a href="../compare/index.html">Compare</a><a href="../about.html">About</a></nav>
+    <a class="lang-switch" href="../de/index.html" hreflang="de" lang="de">DE</a>
+    <details class="nav-menu"><summary>Menu</summary><nav aria-label="Menu"><a href="../guides/index.html">Guides</a><a href="../library/index.html">Library</a><a href="../tools/index.html">Tools</a><a href="../compare/index.html">Compare</a><a href="../about.html">About</a><a href="../press.html">Fact sheet</a><a href="../support.html">Support</a><a href="../de/index.html" hreflang="de" lang="de">Deutsch</a></nav></details>
+    <a class="badge-link header-badge" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-g-screen-time-weekly-report-guide&amp;mt=8"><img src="../assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
+  </div>
+</header>
+<main id="main" class="wrap article">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span> <a href="../guides/index.html">Guides</a> <span aria-hidden="true">/</span> <span aria-current="page">How to read your iPhone Screen Time report</span></nav>
+  <article>
+    <h1>How to read your iPhone Screen Time report</h1>
+    <p class="lead">Total hours alone hide how fragmented your day really is. Here is how to read daily averages, pickups, and notifications on iOS 27 and iOS 26 — and turn them into rules that stick.</p>
+    <p class="byline">By <a href="../about.html" rel="author">Mohamed Elatabany</a>, maker of WeFocus · Updated <time datetime="2026-12-14">December 2026</time></p>
+    <nav class="toc" aria-label="On this page"><p class="toc-title">On this page</p><ol><li><a href="#where-to-find-your-weekly-screen-time-report">Where to find your weekly Screen Time report</a></li><li><a href="#the-4-numbers-that-actually-matter">The 4 numbers that actually matter</a></li><li><a href="#turn-your-report-into-a-concrete-blocking-plan">Turn your report into a concrete blocking plan</a></li><li><a href="#questions">Questions</a></li><li><a href="#sources">Sources</a></li></ol></nav>
+    <div class="answer"><p><strong>Short answer:</strong> open <span class="path">Settings → Screen Time → See All App &amp; Website Activity</span> on iPhone and switch between <strong>Day</strong> and <strong>Week</strong>. Look past the headline total to three numbers that predict distraction best: your <strong>daily average</strong>, <strong>pickups per day</strong> (and first pickup after waking), and <strong>notifications per app</strong>.</p></div>
+
+<h2 id="where-to-find-your-weekly-screen-time-report">Where to find your weekly Screen Time report</h2>
+<ol class="steps">
+  <li>Open <span class="path">Settings → Screen Time</span> on your iPhone.</li>
+  <li>Tap <strong>See All App &amp; Website Activity</strong> (both iOS 27 and iOS 26).</li>
+  <li>Use the <strong>Week</strong> and <strong>Day</strong> tabs at the top to compare this week against your daily average.</li>
+  <li>Scroll past <strong>Most Used</strong> to inspect <strong>Pickups</strong> (including which app you open first after unlocking) and <strong>Notifications</strong>.</li>
+</ol>
+
+<h2 id="the-4-numbers-that-actually-matter">The 4 numbers that actually matter</h2>
+<h3>1. Daily average vs. busiest day</h3>
+<p>A calm 2-hour average often hides a 4-hour spike on your busiest day — usually Thursday or Sunday night. Checking the <strong>busiest day</strong> shows whether your problem is a steady weekday habit or weekend doomscrolling.</p>
+
+<h3>2. Pickups per day</h3>
+<p>Someone with 2 hours of screen time and <strong>90 pickups</strong> loses far more deep work than someone with 2 hours and 18 pickups. Every reflex unlock breaks focus, even if you only check a feed for 30 seconds. See <a href="../library/cost-of-a-quick-check.html">the true cost of a quick phone check</a>.</p>
+
+<h3>3. First app after pickup</h3>
+<p>Screen Time lists which apps you launch first immediately after unlocking. Those top two or three apps are your automatic reflexes — the exact ones to put inside a morning schedule or shared daily limit.</p>
+
+<h3>4. Notifications per app</h3>
+<p>High notification counts drive high pickup counts. Before you even block an app, open <span class="path">Settings → Notifications</span> and turn off non-human alerts (promos, likes, trending digests) for your top three noisy apps.</p>
+
+<h2 id="turn-your-report-into-a-concrete-blocking-plan">Turn your report into a concrete blocking plan</h2>
+<figure class="shot">
+  <div class="phone"><img src="../assets/screen-usage.webp" width="600" height="1304" alt="WeFocus Usage screen showing 2 hr 16 min daily average, 245 weekly pickups, 476 notifications, and busiest day bar chart" loading="lazy"></div>
+  <figcaption>WeFocus Usage shows your daily average, total time, pickups, notifications, and busiest day on-device — right next to your blocking rules.</figcaption>
+</figure>
+
+<p>Once you spot the pattern in your weekly report, match it to the right tool:</p>
+<ul class="tight">
+  <li><strong>High spikes after 10 PM:</strong> drag the 24-hour <strong>Bedtime</strong> dial in WeFocus (or set <span class="path">Screen Time Schedule</span> on iOS 27 / <strong>Downtime</strong> on iOS 26). See <a href="stop-doomscrolling-at-night.html">how to stop doomscrolling at night</a>.</li>
+  <li><strong>Bouncing between 2–3 social apps:</strong> instead of three separate timers, create one <strong>shared daily limit</strong> in WeFocus (for example, 30 minutes total across 3 social apps). Once the shared budget hits zero, all three stay blocked until midnight.</li>
+  <li><strong>High pickups during work or study:</strong> run a 45- or 90-minute focus block with a 5-minute <a href="planned-breaks.html">planned break</a> for Messages so you stop checking “just in case”.</li>
+</ul>
+<p>Want to see what your daily average adds up to in full days per year? Try the <a href="../tools/screen-time-calculator.html">Screen Time Calculator</a>.</p>
+
+<h2 id="questions">Questions</h2>
+<details><summary>Why does my Screen Time look unusually high on some days?</summary><p>Common causes include a Safari tab left active, “Share Across Devices” combining iPad and Mac usage into one total, or Always-On / standby video playback. Check <span class="path">Settings → Screen Time → Share Across Devices</span> if you want iPhone-only totals.</p></details>
+<details><summary>What is a healthy number of iPhone pickups per day?</summary><p>There is no single clinical cutoff, but most people notice a clear jump in focus when they drop from 70–100+ reflex pickups down to under 35 intentional checks per day.</p></details>
+<details><summary>Does WeFocus send my Screen Time usage data to a server?</summary><p>No. WeFocus renders Usage reports using Apple’s DeviceActivityReport extension directly on your iPhone. There is no account and no server-side usage tracking.</p></details>
+
+<h2 id="sources">Sources</h2>
+<ul class="tight">
+  <li><a href="https://support.apple.com/guide/iphone/iphb0c7313c9/ios">Apple Support: Get started with Screen Time on iPhone</a>.</li>
+  <li><a href="https://developer.apple.com/documentation/deviceactivity">Apple Developer: Device Activity</a>.</li>
+</ul>
+
+    <aside class="cta" aria-label="Download WeFocus">
+  <img src="../assets/icon-96.png" width="64" height="64" alt="WeFocus app icon" class="cta-icon">
+  <div class="cta-body">
+    <p class="cta-title">Block it with WeFocus</p>
+    <p class="cta-text">Free to download. No account — your app choices and usage stay on your iPhone.</p>
+    <p class="rating"><span class="stars" style="--fill:96%" aria-hidden="true">★★★★★</span> <strong>4.8</strong> on the App Store · from 22 ratings</p>
+  </div>
+  <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-g-screen-time-weekly-report-guide&amp;mt=8"><img src="../assets/app-store-badge.svg" width="150" height="50" alt="Download on the App Store"></a>
+</aside>
+    <section class="facts" aria-labelledby="facts-h">
+  <h2 id="facts-h">About WeFocus</h2>
+  <p>WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: App & Website Blocker”.</p>
+</section>
+    <p class="correction">Spotted something out of date or wrong? <a href="../support.html">Tell me</a> and I’ll fix it.</p>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cta">
+      <img src="../assets/icon-96.png" width="48" height="48" alt="WeFocus app icon">
+      <p><strong>WeFocus</strong> — block the noise, plan the break, finish the work.</p>
+      <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-g-screen-time-weekly-report-guide&amp;mt=8"><img src="../assets/app-store-badge.svg" width="135" height="45" alt="Download on the App Store"></a>
+    </div>
+    <nav class="footer-links" aria-label="Footer"><a href="../guides/index.html">Guides</a><a href="../library/index.html">Library</a><a href="../tools/index.html">Tools</a><a href="../compare/index.html">Compare</a><a href="../about.html">About</a><a href="../press.html">Fact sheet</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../de/index.html" hreflang="de">Deutsch</a></nav>
+    <p class="fine">© 2026 Mohamed Elatabany. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+  </div>
+</footer>
+<div class="app-bar" data-app-bar hidden>
+  <img class="app-bar-icon" src="../assets/icon-96.png" width="40" height="40" alt="">
+  <p class="app-bar-text"><strong>WeFocus</strong><span><span class="stars" aria-hidden="true">★</span> 4.8 from 22 ratings<span class="app-bar-free"> · Free</span></span></p>
+  <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-g-screen-time-weekly-report-guid-bar&amp;mt=8"><img src="../assets/app-store-badge.svg" width="120" height="40" alt="Download WeFocus on the App Store"></a>
+</div>
+</body>
+</html>
