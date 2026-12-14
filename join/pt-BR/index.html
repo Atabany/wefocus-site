@@ -55,9 +55,10 @@ footer{color:#615c55;margin-top:22px}footer a{display:inline-block;padding:8px}
 </aside>
 <footer><a href="https://apps.apple.com/app/id6748588045">Página na App Store ↗</a> · <a href="https://wefocusapp.com/">WeFocus</a> · <a href="https://wefocusapp.com/privacy.html#together">Privacidade</a></footer>
 </main><script>
-const text={"invalid":"Abra o link completo enviado pela pessoa que convidou você.","offline":"Não foi possível verificar este convite agora.","closed":"A entrada foi encerrada. Peça uma nova sessão.","full":"Todos os seis lugares estão ocupados.","end":"Terminam juntos às {time}","cutoff":"Entre até às {time}","solo":"Uma pessoa nesta sessão","group":"{n} pessoas nesta sessão","copied":"Link copiado","manual":"Selecione e copie este link","copy":"Copiar link de convite"}, el=id=>document.getElementById(id)
+const text={"invalid":"Abra o link completo enviado pela pessoa que convidou você.","offline":"Não foi possível verificar este convite agora.","closed":"A entrada foi encerrada. Peça uma nova sessão.","full":"Todos os seis lugares estão ocupados.","end":"Terminam juntos às {time}","tooLate":"Faltam menos de 15 minutos. Não dá mais para entrar no grupo.","cutoff":"Dá para entrar até as {time}, 15 minutos antes do fim da sessão.","solo":"Uma pessoa nesta sessão","group":"{n} pessoas nesta sessão","copied":"Link copiado","manual":"Selecione e copie este link","copy":"Copiar link de convite"}, el=id=>document.getElementById(id)
 const id=location.hash.slice(1), go=el('go'), copy=el('copy'), clock=el('clock')
-let end=0, timer, checking=false
+const minimum=15*60*1000
+let end=0, timer, expiry, checking=false
 const inviteURL='https://wefocusapp.com/join/#'+id
 const format=date=>new Date(date).toLocaleTimeString(document.documentElement.lang,{hour:'numeric',minute:'2-digit'})
 const countText=n=>n===1?text.solo:(n===2&&text.two?text.two:text.group.replace('{n}',String(n)))
@@ -70,10 +71,19 @@ function show(message,enabled=false,retry=false){
   el("group").hidden=true
   el('until').textContent=''
   clearInterval(timer)
+  clearTimeout(expiry)
+}
+function pastCutoff(){
+  const remaining=end-Date.now()
+  if(!end||remaining>=minimum)return false
+  if(remaining<=0){show(text.closed);return true}
+  show(text.tooLate)
+  expiry=setTimeout(()=>show(text.closed),remaining)
+  return true
 }
 function tick(){
+  if(pastCutoff())return
   const remaining=end-Date.now()
-  if(remaining<900000){show(text.closed);return}
   const n=Math.ceil(remaining/1000)
   clock.classList.toggle('long',n>=3600)
   clock.textContent=(n>=3600?Math.floor(n/3600)+':':'')+String(Math.floor(n/60)%60).padStart(2,'0')+':'+String(n%60).padStart(2,'0')
@@ -89,7 +99,8 @@ async function check(){
     if(!res.ok)throw Error()
     const data=await res.json()
     end=data.end*1000
-    if(data.left[0]||end-Date.now()<900000){show(text.closed);return}
+    if(data.left[0]){show(text.closed);return}
+    if(pastCutoff())return
     const full=data.left.length>=6
     const joined=data.left.filter(left=>!left).length
     const group=el('group')
@@ -101,11 +112,11 @@ async function check(){
     group.querySelectorAll('span').forEach((s,i)=>{s.hidden=data.left[i]!==false})
     group.querySelector('small').textContent=countText(joined)
     if(full)return
-    el('until').textContent=text.cutoff.replace('{time}',format(end-900000))
+    el('until').textContent=text.cutoff.replace('{time}',format(end-minimum))
     clock.hidden=false
     timer=setInterval(tick,1000)
     tick()
-  }catch{show(text.offline,true,true)}
+  }catch{if(!pastCutoff())show(text.offline,true,true)}
   finally{checking=false}
 }
 copy.onclick=async()=>{
