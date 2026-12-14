@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="it" dir="ltr"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f1ede6"><title>Focus insieme. · WeFocus</title>
+<meta name="description" content="Ti hanno invitato a concentrarti insieme. Scegli tu quali app bloccare."><meta property="og:title" content="Focus insieme. · WeFocus">
+<meta property="og:description" content="Ti hanno invitato a concentrarti insieme. Scegli tu quali app bloccare."><meta property="og:image" content="https://wefocusapp.com/assets/og.png">
+<link rel="icon" href="https://wefocusapp.com/assets/icon-96.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1ede6;color:#171614;font:1rem/1.44 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;text-align:center}
+main{max-width:460px;padding:clamp(16px,4vh,48px) 18px 32px;margin:auto}a{color:inherit;text-underline-offset:4px}
+header{display:flex;align-items:center;justify-content:center;gap:9px;font-weight:700;letter-spacing:-.04em;font-size:1.2rem}
+img{border-radius:25%;width:36px;height:36px}h1{font:600 clamp(2.15rem,9vw,2.85rem)/1.06 Georgia,serif;letter-spacing:-.055em;margin:22px 0 10px;text-wrap:balance}
+html[lang=ar] h1,html[lang=ja] h1,html[lang=ko] h1,html[lang="zh-Hans"] h1{font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.18}
+p{margin:0 auto 16px;max-width:35ch;text-wrap:pretty;color:#59544e}
+.invite{background:#fffdf9;padding:20px 16px 12px;border-radius:28px;box-shadow:0 1px 2px #22180912,0 12px 36px #22180908}
+#clock{display:grid;place-items:center;direction:ltr;width:144px;aspect-ratio:1;border:7px solid #171614;border-right-color:#e1dcd4;border-radius:50%;margin:0 auto 12px;font-size:1.8rem;font-weight:650;letter-spacing:-.055em;font-variant-numeric:tabular-nums}
+#clock.long{font-size:1.5rem}#status{font-weight:650;font-size:1.1rem;text-wrap:balance}#until{font-size:.94rem;color:#645f59}
+button,#go,.store{display:flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:600;text-decoration:none;padding:12px 14px;min-height:48px;width:100%;border:none;border-radius:28px;cursor:pointer;background:none;color:inherit}
+#go{background:#171614;color:white;margin:16px auto 4px}#go:after{content:'→';font-size:1.18em}[dir=rtl] #go:after{content:'←'}
+#copy{font-size:.95rem}svg{width:19px;height:19px}input{width:100%;padding:10px;font:inherit}
+aside{margin:24px 0 14px}h2{font-size:1.05rem;letter-spacing:-.02em;margin:0 0 6px}
+aside p,footer{font-size:.91rem}aside p{margin-bottom:12px}.store{border:1px solid #a19b92;width:fit-content;margin:auto;padding:10px 22px}
+#group{display:flex;align-items:center;justify-content:center;margin:-29px auto 10px;gap:4px;flex-wrap:wrap;position:relative}
+#clock[hidden]+#group{margin-top:0}
+#group span{display:grid;place-items:center;height:34px;width:34px;background:#171614;color:white;border-radius:50%;border:2px solid #fffdf9}
+#group span+span{margin-inline-start:-12px}#group small{flex-basis:100%;font-size:.84rem;font-weight:550}#group svg{width:16px;height:16px;fill:currentColor}
+@media(prefers-reduced-motion:no-preference){#group span{animation:appear .32s ease-out both}@keyframes appear{from{opacity:0;transform:translateY(6px)}}}
+footer{color:#615c55;margin-top:22px}footer a{display:inline-block;padding:8px}
+[hidden]{display:none!important}:focus-visible{outline:3px solid #3478f6;outline-offset:4px}
+@media(prefers-color-scheme:dark){body{background:#141312;color:#faf9f5}.invite{background:#252421}p,#until,footer{color:#c7c3bc}#group span{background:#faf9f5;color:#171614;border-color:#252421}#go{background:#faf9f5;color:#141312}#clock{border-color:#faf9f5;border-right-color:#47433f}}
+</style></head><body><main>
+<header><img alt="" src="https://wefocusapp.com/assets/icon-96.png">WeFocus</header>
+<h1>Focus insieme.</h1><p>Ti hanno invitato a concentrarti insieme. Scegli tu quali app bloccare.</p>
+<section class="invite">
+<div hidden id="clock" aria-hidden="true"></div>
+<div id="group" hidden><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 16A11 11 0 0 1 8 3a10 10 0 1 0 13 13zM17 1l1.5 4L23 7l-4.5 1.5L17 13l-2-4.5L11 7l4-2z"/></svg></span>
+<span hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 20C0 4 12 7 21 1c2 13-4 20-15 18l9-10z"/></svg></span>
+<span hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M1 10L23 1 15 23l-4-9 8-9-10 8z"/></svg></span>
+<span hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 1 3 14h7l-1 9L21 9h-8z"/></svg></span>
+<span hidden aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M0 20 7 8l3 5 5-10 9 17z"/></svg></span>
+<span hidden aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></span>
+<small></small></div>
+<div id="status" role="status">Verifica dell’invito…</div>
+<div id="until"></div>
+<a hidden id="go">Apri in WeFocus</a>
+<button hidden id="copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16H4a2 2 0 0 1-2-2V5a3 3 0 0 1 3-3h9a2 2 0 0 1 2 2v1"/></svg><span aria-live="polite">Copia link di invito</span></button>
+<input hidden id="manual" readonly aria-label="Seleziona e copia questo link">
+<button hidden id="retry">Riprova</button>
+</section>
+<aside><h2>Nuovo su WeFocus?</h2>
+<p>Per ora servono un invito TestFlight e WeFocus 2.2. La versione sull’App Store non supporta ancora l’accesso.</p>
+<p id="return" hidden>Salva il link. Dopo l’installazione, aprilo di nuovo sul tuo iPhone o iPad.</p>
+</aside>
+<footer><a href="https://apps.apple.com/app/id6748588045">Scheda App Store ↗</a> · <a href="https://wefocusapp.com/">WeFocus</a> · <a href="https://wefocusapp.com/privacy.html#together">Privacy</a></footer>
+</main><script>
+const text={"invalid":"Apri il link completo che ti è stato inviato.","offline":"Impossibile verificare l’invito in questo momento.","closed":"L’accesso è chiuso. Chiedi una nuova sessione.","full":"Tutti e sei i posti sono occupati.","end":"Fine insieme alle {time}","cutoff":"Unisciti entro le {time}","solo":"Una persona in questa sessione","group":"{n} persone in questa sessione","copied":"Link copiato","manual":"Seleziona e copia questo link","copy":"Copia link di invito"}, el=id=>document.getElementById(id)
+const id=location.hash.slice(1), go=el('go'), copy=el('copy'), clock=el('clock')
+let end=0, timer, checking=false
+const inviteURL='https://wefocusapp.com/join/#'+id
+const format=date=>new Date(date).toLocaleTimeString(document.documentElement.lang,{hour:'numeric',minute:'2-digit'})
+const countText=n=>n===1?text.solo:(n===2&&text.two?text.two:text.group.replace('{n}',String(n)))
+function show(message,enabled=false,retry=false){
+  el('status').textContent=message
+  el('retry').hidden=!retry
+  go.hidden=copy.hidden=el('return').hidden=!enabled
+  if(!enabled) el('manual').hidden=true
+  clock.hidden=true
+  el("group").hidden=true
+  el('until').textContent=''
+  clearInterval(timer)
+}
+function tick(){
+  const remaining=end-Date.now()
+  if(remaining<900000){show(text.closed);return}
+  const n=Math.ceil(remaining/1000)
+  clock.classList.toggle('long',n>=3600)
+  clock.textContent=(n>=3600?Math.floor(n/3600)+':':'')+String(Math.floor(n/60)%60).padStart(2,'0')+':'+String(n%60).padStart(2,'0')
+}
+async function check(){
+  if(checking)return
+  if(!/^[a-f0-9]{32}$/.test(id)){show(text.invalid);return}
+  checking=true
+  go.href='wefocus://join/'+id
+  try{
+    const res=await fetch('https://wefocus-together.seawindow-worker.workers.dev/preview',{method:'POST',credentials:'omit',body:id,signal:AbortSignal.timeout(8000)})
+    if(res.status===410){show(text.closed);return}
+    if(!res.ok)throw Error()
+    const data=await res.json()
+    end=data.end*1000
+    if(data.left[0]||end-Date.now()<900000){show(text.closed);return}
+    const full=data.left.length>=6
+    const joined=data.left.filter(left=>!left).length
+    const group=el('group')
+    const roster=data.left.join(',')
+    if(!group.hidden && group.dataset.roster===roster)return
+    show(full?text.full:text.end.replace('{time}',format(end)),!full)
+    group.hidden=false
+    group.dataset.roster=roster
+    group.querySelectorAll('span').forEach((s,i)=>{s.hidden=data.left[i]!==false})
+    group.querySelector('small').textContent=countText(joined)
+    if(full)return
+    el('until').textContent=text.cutoff.replace('{time}',format(end-900000))
+    clock.hidden=false
+    timer=setInterval(tick,1000)
+    tick()
+  }catch{show(text.offline,true,true)}
+  finally{checking=false}
+}
+copy.onclick=async()=>{
+  const label=copy.querySelector('span')
+  try{
+    await navigator.clipboard.writeText(inviteURL)
+    label.textContent=text.copied
+    setTimeout(()=>{label.textContent=text.copy},3000)
+  }catch{
+    label.textContent=text.manual
+    const field=el('manual')
+    field.hidden=false;field.value=inviteURL;field.select()
+  }
+}
+el('retry').onclick=check
+addEventListener('hashchange',()=>location.reload())
+addEventListener('pageshow',check)
+setInterval(()=>{if(!document.hidden&&!el('group').hidden)check()},15000)
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()})
+</script></body></html>

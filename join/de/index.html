@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8">
+<html lang="de" dir="ltr"><head><meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
 
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -12,19 +12,20 @@
 main{max-width:460px;padding:clamp(16px,4vh,48px) 18px 32px;margin:auto}a{color:inherit;text-underline-offset:4px}
 header{display:flex;align-items:center;justify-content:center;gap:9px;font-weight:700;letter-spacing:-.04em;font-size:1.2rem}
 img{border-radius:25%;width:36px;height:36px}h1{font:600 clamp(2.15rem,9vw,2.85rem)/1.06 Georgia,serif;letter-spacing:-.055em;margin:22px 0 10px;text-wrap:balance}
+html[lang=ar] h1,html[lang=ja] h1,html[lang=ko] h1,html[lang="zh-Hans"] h1{font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.18}
 p{margin:0 auto 16px;max-width:35ch;text-wrap:pretty;color:#59544e}
 .invite{background:#fffdf9;padding:20px 16px 12px;border-radius:28px;box-shadow:0 1px 2px #22180912,0 12px 36px #22180908}
-#clock{display:grid;place-items:center;width:144px;aspect-ratio:1;border:7px solid #171614;border-right-color:#e1dcd4;border-radius:50%;margin:0 auto 12px;font-size:1.8rem;font-weight:650;letter-spacing:-.055em;font-variant-numeric:tabular-nums}
+#clock{display:grid;place-items:center;direction:ltr;width:144px;aspect-ratio:1;border:7px solid #171614;border-right-color:#e1dcd4;border-radius:50%;margin:0 auto 12px;font-size:1.8rem;font-weight:650;letter-spacing:-.055em;font-variant-numeric:tabular-nums}
 #clock.long{font-size:1.5rem}#status{font-weight:650;font-size:1.1rem;text-wrap:balance}#until{font-size:.94rem;color:#645f59}
 button,#go,.store{display:flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:600;text-decoration:none;padding:12px 14px;min-height:48px;width:100%;border:none;border-radius:28px;cursor:pointer;background:none;color:inherit}
-#go{background:#171614;color:white;margin:16px auto 4px}#go:after{content:'→';font-size:1.18em}
+#go{background:#171614;color:white;margin:16px auto 4px}#go:after{content:'→';font-size:1.18em}[dir=rtl] #go:after{content:'←'}
 #copy{font-size:.95rem}svg{width:19px;height:19px}input{width:100%;padding:10px;font:inherit}
 aside{margin:24px 0 14px}h2{font-size:1.05rem;letter-spacing:-.02em;margin:0 0 6px}
 aside p,footer{font-size:.91rem}aside p{margin-bottom:12px}.store{border:1px solid #a19b92;width:fit-content;margin:auto;padding:10px 22px}
 #group{display:flex;align-items:center;justify-content:center;margin:-29px auto 10px;gap:4px;flex-wrap:wrap;position:relative}
 #clock[hidden]+#group{margin-top:0}
 #group span{display:grid;place-items:center;height:34px;width:34px;background:#171614;color:white;border-radius:50%;border:2px solid #fffdf9}
-#group span+span{margin-left:-12px}#group small{flex-basis:100%;font-size:.84rem;font-weight:550}#group svg{width:16px;height:16px;fill:currentColor}
+#group span+span{margin-inline-start:-12px}#group small{flex-basis:100%;font-size:.84rem;font-weight:550}#group svg{width:16px;height:16px;fill:currentColor}
 @media(prefers-reduced-motion:no-preference){#group span{animation:appear .32s ease-out both}@keyframes appear{from{opacity:0;transform:translateY(6px)}}}
 footer{color:#615c55;margin-top:22px}footer a{display:inline-block;padding:8px}
 [hidden]{display:none!important}:focus-visible{outline:3px solid #3478f6;outline-offset:4px}
@@ -54,11 +55,12 @@ footer{color:#615c55;margin-top:22px}footer a{display:inline-block;padding:8px}
 </aside>
 <footer><a href="https://apps.apple.com/app/id6748588045">App Store ↗</a> · <a href="https://wefocusapp.com/de/">WeFocus</a> · <a href="https://wefocusapp.com/privacy.html#together">Datenschutz</a></footer>
 </main><script>
-const text={"invalid":"Öffne den vollständigen Link aus deiner Einladung.","offline":"Die Einladung lässt sich gerade nicht prüfen.","closed":"Du kannst nicht mehr mitmachen. Bitte um eine neue Einladung.","full":"Alle sechs Plätze sind belegt.","end":"Gemeinsames Ende um ","cutoff":"Mitmachen bis ","solo":"Eine Person ist dabei","group":"Personen sind dabei","copied":"Link kopiert","manual":"Markiere und kopiere den Link","copy":"Einladungslink kopieren"}, el=id=>document.getElementById(id)
+const text={"invalid":"Öffne den vollständigen Link aus deiner Einladung.","offline":"Die Einladung lässt sich gerade nicht prüfen.","closed":"Du kannst nicht mehr mitmachen. Bitte um eine neue Einladung.","full":"Alle sechs Plätze sind belegt.","end":"Gemeinsames Ende um {time}","cutoff":"Mitmachen bis {time}","solo":"Eine Person ist dabei","group":"{n} Personen sind dabei","copied":"Link kopiert","manual":"Markiere und kopiere den Link","copy":"Einladungslink kopieren"}, el=id=>document.getElementById(id)
 const id=location.hash.slice(1), go=el('go'), copy=el('copy'), clock=el('clock')
 let end=0, timer, checking=false
 const inviteURL='https://wefocusapp.com/join/#'+id
 const format=date=>new Date(date).toLocaleTimeString(document.documentElement.lang,{hour:'numeric',minute:'2-digit'})
+const countText=n=>n===1?text.solo:(n===2&&text.two?text.two:text.group.replace('{n}',String(n)))
 function show(message,enabled=false,retry=false){
   el('status').textContent=message
   el('retry').hidden=!retry
@@ -93,13 +95,13 @@ async function check(){
     const group=el('group')
     const roster=data.left.join(',')
     if(!group.hidden && group.dataset.roster===roster)return
-    show(full?text.full:text.end+format(end),!full)
+    show(full?text.full:text.end.replace('{time}',format(end)),!full)
     group.hidden=false
     group.dataset.roster=roster
     group.querySelectorAll('span').forEach((s,i)=>{s.hidden=data.left[i]!==false})
-    group.querySelector('small').textContent=joined===1?text.solo:joined+' '+text.group
+    group.querySelector('small').textContent=countText(joined)
     if(full)return
-    el('until').textContent=text.cutoff+format(end-900000)
+    el('until').textContent=text.cutoff.replace('{time}',format(end-900000))
     clock.hidden=false
     timer=setInterval(tick,1000)
     tick()
