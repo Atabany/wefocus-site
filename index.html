@@ -58,11 +58,11 @@
    "@id": "https://wefocusapp.com/#app",
    "name": "WeFocus",
    "alternateName": [
-    "WeFocus: Distraction Blocker",
-    "WeFocus: Schluss mit Ablenkung"
+    "WeFocus: App & Website Blocker",
+    "WeFocus: Apps sperren & Fokus"
    ],
    "description": "App and website blocker for iPhone and iPad built on Apple's Screen Time: timed focus blocks, breaks planned in advance, eight chosen ways to end early, saved modes, weekly schedules and daily limits. No account, no ads; data stays on your device.",
-   "softwareVersion": "2.1.0",
+   "softwareVersion": "2.2.0",
    "operatingSystem": "iOS 17.0 or later",
    "softwareRequirements": "iOS 17.0 or later",
    "availableOnDevice": [
@@ -79,7 +79,7 @@
     "Planned breaks: schedule 2 to 15 minute windows for specific apps (like Messages or 2FA) while everything else stays blocked",
     "Eight ending-early rules: any time, 60-second wait, minute of breathing, type a sentence, solve three sums, hold for 10 seconds, write why, or not possible",
     "One-tap saved modes (Study, Deep work, Evening; 3 free, up to 20 with Pro)",
-    "Weekly schedules with Bedtime and Work hours templates, plus daily usage limits that hold until midnight",
+    "Weekly schedules with a 24-hour draggable Bedtime dial and Work hours templates, plus shared daily limits across multiple apps that hold until midnight",
     "On-device Screen Time usage analytics (day, week, month, pickups, notifications) and finished block history",
     "42 short essays on attention, deep work, dopamine, habits, and sleep",
     "Lock Screen Live Activity, Dynamic Island countdown, and Home Screen and Lock Screen widgets",
@@ -93,9 +93,11 @@
    "screenshot": [
     "https://wefocusapp.com/assets/screen-plan.webp",
     "https://wefocusapp.com/assets/screen-running.webp",
-    "https://wefocusapp.com/assets/screen-endings.webp",
     "https://wefocusapp.com/assets/screen-break.webp",
+    "https://wefocusapp.com/assets/screen-endings.webp",
     "https://wefocusapp.com/assets/screen-rules.webp",
+    "https://wefocusapp.com/assets/screen-bedtime.webp",
+    "https://wefocusapp.com/assets/screen-usage.webp",
     "https://wefocusapp.com/assets/screen-history.webp"
    ],
    "inLanguage": [
@@ -240,10 +242,10 @@
     </div>
     <div class="hero-media">
       <svg class="ring-art" viewBox="0 0 100 100" aria-hidden="true"><path d="M78 22 A40 40 0 1 0 86 34" fill="none" stroke="currentColor" stroke-width="9"/></svg>
-      <div class="phone"><img src="assets/screen-plan.webp" width="600" height="1304" alt="WeFocus Focus screen: a 45-minute block ending at 5:49 PM with a break from 5:24 to 5:29 PM for one app, and ending early after a 60-second wait" fetchpriority="high"></div>
+      <div class="phone"><img src="assets/screen-plan.webp" width="600" height="1304" alt="WeFocus Focus dial: a 45-minute block ending at 5:36 PM with a planned break from 5:11 to 5:16 PM for one app and 60-second exit protection" fetchpriority="high"></div>
       <div class="hero-caption">
         <span class="hero-caption-dot" aria-hidden="true"></span>
-        <p><strong>Planned break at 5:24 PM:</strong> one app opens for five minutes. Everything else stays blocked, and the block keeps running.</p>
+        <p><strong>Planned break at 5:11 PM:</strong> one app opens for five minutes. Everything else stays blocked, and the block keeps running.</p>
       </div>
     </div>
   </div>
@@ -389,7 +391,7 @@
         <p>Most blockers give you two choices when you need one app: give up the whole block, or stay locked out. WeFocus adds a third. Before you start, plan a break — a time, a length and the apps that open. When it arrives, only those apps open. When it ends, they lock again on their own.</p>
         <p class="note">One break per block is free. Pro allows up to three.</p>
       </div>
-      <div class="phone"><img src="assets/screen-break.webp" width="600" height="1304" alt="During a planned break: the block shows 22:57 left and ‘Break open until about 5:07 PM, 1 app’" loading="lazy"></div>
+      <div class="phone"><img src="assets/screen-break.webp" width="600" height="1304" alt="Active planned break countdown showing 2:57 left until 4:53 PM while 1 app is open and 4 apps stay blocked" loading="lazy"></div>
     </div>
     <div class="feature">
       <div class="feature-copy">
@@ -405,19 +407,32 @@
     </div>
     <div class="feature">
       <div class="feature-copy">
-        <h2 id="modes-schedules-and-daily-limits">Modes, schedules and daily limits</h2>
-        <p>Save your favourite combinations — Study, Deep work, Evening — as one-tap modes. Add weekly schedules (with Bedtime and Work hours templates) and daily limits that block apps until midnight once you’ve used them long enough.</p>
+        <h2 id="shared-daily-limits-schedules-and-modes">Shared daily limits, schedules and modes</h2>
+        <p>Give several apps one shared daily limit (for example, 30 minutes total across 3 social apps) — once it’s used, they stay blocked until midnight. Add weekday work schedules and save your favourite setups as one-tap modes.</p>
         <p class="note">Free: three modes, one schedule and one daily limit. Pro: up to 20 modes and 12 schedules and limits.</p>
       </div>
-      <div class="phone"><img src="assets/screen-rules.webp" width="600" height="1304" alt="Rules screen: a Bedtime schedule every day 10:30 PM to 7 AM, and a 45-minute daily limit for Social" loading="lazy"></div>
+      <div class="phone"><img src="assets/screen-rules.webp" width="600" height="1304" alt="Rules screen: Work hours schedule 9:00 AM to 12:00 PM on weekdays and a shared 30-minute daily limit across 3 social apps" loading="lazy"></div>
     </div>
     <div class="feature">
       <div class="feature-copy">
-        <h2 id="see-where-the-time-goes-and-what-you-got-back">See where the time goes — and what you got back</h2>
-        <p>Usage shows your Screen Time by day, week or month: total, daily average, pickups, notifications, most-used apps and categories. History shows every block you finished against a daily focus goal.</p>
-        <p>The Library has 42 short essays on attention, deep work, dopamine, habits and sleep, about five minutes each.</p>
+        <h2 id="stop-scrolling-at-bedtime">Stop scrolling at bedtime</h2>
+        <p>Drag the 24-hour Bedtime dial to set when blocking starts and ends each night — or drag the whole window at once. Choose which nights it runs so late-night feeds never steal your sleep.</p>
       </div>
-      <div class="phone"><img src="assets/screen-history.webp" width="600" height="1304" alt="History: 1 hr 50 min focused this week, daily goal rings, and a list of finished blocks" loading="lazy"></div>
+      <div class="phone"><img src="assets/screen-bedtime.webp" width="600" height="1304" alt="Bedtime 24-hour dial set from 10:30 PM to 7:00 AM for 8 hours 30 minutes every night" loading="lazy"></div>
+    </div>
+    <div class="feature">
+      <div class="feature-copy">
+        <h2 id="track-your-screen-time-pickups-amp-focus-goals">Track your screen time, pickups &amp; focus goals</h2>
+        <p>Usage breaks down your Screen Time by day, week or month: daily average, busiest day, pickups and notifications — all processed on-device. History tracks every finished block against your daily goal, and the Library includes 42 short essays on attention and habits.</p>
+      </div>
+      <div class="phone"><img src="assets/screen-usage.webp" width="600" height="1304" alt="Usage screen: weekly Screen Time trends showing 2 hr 16 min daily average, 245 pickups, 476 notifications and busiest day bar chart" loading="lazy"></div>
+    </div>
+    <div class="feature">
+      <div class="feature-copy">
+        <h2 id="see-your-focus-add-up">See your focus add up</h2>
+        <p>Every completed session fills your daily goal ring. Switch between Week and Month to see your total time focused, completed blocks and longest streak at a glance.</p>
+      </div>
+      <div class="phone"><img src="assets/screen-history.webp" width="600" height="1304" alt="Monthly History calendar showing 8 hr 35 min focused, 12 completed blocks and daily goal rings" loading="lazy"></div>
     </div>
   </div>
 </section>
@@ -519,7 +534,7 @@
     <p><a href="guides/index.html">All guides</a> · <a href="library/index.html">Focus Library</a> · <a href="tools/index.html">All free tools</a> · <a href="compare/index.html">Compare app blockers</a> · <a href="de/index.html" hreflang="de">WeFocus auf Deutsch</a></p>
     <section class="facts" aria-labelledby="facts-h">
   <h2 id="facts-h">About WeFocus</h2>
-  <p>WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: Distraction Blocker”.</p>
+  <p>WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: App & Website Blocker”.</p>
 </section>
   </div>
 </section>

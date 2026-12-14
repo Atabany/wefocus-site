@@ -1,12 +1,12 @@
 # WeFocus — full text
 
-WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: Distraction Blocker”.
+WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: App & Website Blocker”.
 
 ---
 
 # Block the noise. Plan the break before you start.
 URL: https://wefocusapp.com/
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 
 
@@ -43,7 +43,7 @@ App and website blocker for iPhone and iPad
  
  
  
- Planned break at 5:24 PM: one app opens for five minutes. Everything else stays blocked, and the block keeps running.
+ Planned break at 5:11 PM: one app opens for five minutes. Everything else stays blocked, and the block keeps running.
 
  
  
@@ -279,9 +279,9 @@ End any time, after a 60-second wait, after a minute of breathing, after typing 
  
  
 
-## Modes, schedules and daily limits
+## Shared daily limits, schedules and modes
 
- Save your favourite combinations — Study, Deep work, Evening — as one-tap modes. Add weekly schedules (with Bedtime and Work hours templates) and daily limits that block apps until midnight once you’ve used them long enough.
+ Give several apps one shared daily limit (for example, 30 minutes total across 3 social apps) — once it’s used, they stay blocked until midnight. Add weekday work schedules and save your favourite setups as one-tap modes.
 
  Free: three modes, one schedule and one daily limit. Pro: up to 20 modes and 12 schedules and limits.
 
@@ -292,11 +292,31 @@ End any time, after a 60-second wait, after a minute of breathing, after typing 
  
  
 
-## See where the time goes — and what you got back
+## Stop scrolling at bedtime
 
- Usage shows your Screen Time by day, week or month: total, daily average, pickups, notifications, most-used apps and categories. History shows every block you finished against a daily focus goal.
+ Drag the 24-hour Bedtime dial to set when blocking starts and ends each night — or drag the whole window at once. Choose which nights it runs so late-night feeds never steal your sleep.
 
- The Library has 42 short essays on attention, deep work, dopamine, habits and sleep, about five minutes each.
+ 
+ 
+ 
+ 
+ 
+ 
+
+## Track your screen time, pickups & focus goals
+
+ Usage breaks down your Screen Time by day, week or month: daily average, busiest day, pickups and notifications — all processed on-device. History tracks every finished block against your daily goal, and the Library includes 42 short essays on attention and habits.
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+## See your focus add up
+
+ Every completed session fills your daily goal ring. Switch between Week and Month to see your total time focused, completed blocks and longest streak at a glance.
 
  
  
@@ -521,13 +541,13 @@ Not today. WeFocus is for iPhone and iPad (iOS 17 or later), in English and Germ
 
 ## About WeFocus
 
- WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: Distraction Blocker”.
+ WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: App & Website Blocker”.
 
 ---
 
 # Schluss mit Ablenkung. Plane die Pause vor dem Start.
 URL: https://wefocusapp.com/de/
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 
 
@@ -671,9 +691,20 @@ App- und Website-Blocker für iPhone und iPad
  
  
 
-## Modi, Zeitpläne und Tageslimits
+## Modi, Zeitpläne und gemeinsame Tageslimits
 
- Speichere Lernen, Konzentriert arbeiten oder Feierabend als Modus für den Ein-Tipp-Start. Dazu kommen Wochen-Zeitpläne (mit Vorlagen für Schlafenszeit und Arbeitszeit) und Tageslimits, die bis Mitternacht halten.
+ Speichere Lernen, Konzentriert arbeiten oder Feierabend als Modus für den Ein-Tipp-Start. Kombiniere Wochen-Zeitpläne mit gemeinsamen Tageslimits für mehrere Apps, die bis Mitternacht halten.
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+## Weniger Scrollen zur Schlafenszeit
+
+ Ziehe direkt am 24-Stunden-Zifferblatt, wann die Sperre abends beginnt und morgens endet — so bleibt dein Handy vor dem Einschlafen wirklich ruhig.
 
  
  
@@ -785,13 +816,13 @@ Ja. Neben dem kostenlosen Umfang gibt es WeFocus Pro auch als dauerhaften Einmal
 
 ## Über WeFocus
 
- WeFocus ist ein App- und Website-Blocker für iPhone und iPad (ab iOS 17) vom unabhängigen Entwickler Mohamed Elatabany auf Basis von Apples Bildschirmzeit. Du wählst Apps, App-Kategorien oder Websites sowie eine Dauer von 15 Minuten bis 8 Stunden; WeFocus sperrt sie, bis die Zeit abgelaufen ist. Das Besondere sind geplante Kurzpausen: Vor dem Start legst du Uhrzeit, Dauer (2 bis 15 Minuten) und die gewünschten Apps fest — genau dann öffnen sich nur diese Apps und sperren sich danach von selbst wieder, während die Fokuszeit weiterläuft. Außerdem bestimmst du vorab die Regel fürs vorzeitige Beenden, von jederzeit bis gar nicht. Dazu kommen gespeicherte Modi, Wochen-Zeitpläne, Tageslimits, ein Bildschirmzeit-Bericht und ein Verlauf abgeschlossener Fokuszeiten. Kein Konto, keine Werbung, alle App-Auswahlen und Nutzungsdaten bleiben auf deinem Gerät. WeFocus lässt sich gratis laden; WeFocus Pro (monatlich, jährlich oder als Einmalkauf) erweitert Kurzpausen, Modi, Zeitpläne, Limits, strengere Regeln und den gesamten Verlauf. Im App Store steht WeFocus als „WeFocus: Schluss mit Ablenkung“ mit 4.8★ aus 22 weltweiten Bewertungen.
+ WeFocus ist ein App- und Website-Blocker für iPhone und iPad (ab iOS 17) vom unabhängigen Entwickler Mohamed Elatabany auf Basis von Apples Bildschirmzeit. Du wählst Apps, App-Kategorien oder Websites sowie eine Dauer von 15 Minuten bis 8 Stunden; WeFocus sperrt sie, bis die Zeit abgelaufen ist. Das Besondere sind geplante Kurzpausen: Vor dem Start legst du Uhrzeit, Dauer (2 bis 15 Minuten) und die gewünschten Apps fest — genau dann öffnen sich nur diese Apps und sperren sich danach von selbst wieder, während die Fokuszeit weiterläuft. Außerdem bestimmst du vorab die Regel fürs vorzeitige Beenden, von jederzeit bis gar nicht. Dazu kommen gespeicherte Modi, Wochen-Zeitpläne, Tageslimits, ein Bildschirmzeit-Bericht und ein Verlauf abgeschlossener Fokuszeiten. Kein Konto, keine Werbung, alle App-Auswahlen und Nutzungsdaten bleiben auf deinem Gerät. WeFocus lässt sich gratis laden; WeFocus Pro (monatlich, jährlich oder als Einmalkauf) erweitert Kurzpausen, Modi, Zeitpläne, Limits, strengere Regeln und den gesamten Verlauf. Im App Store steht WeFocus als „WeFocus: Apps sperren & Fokus“ mit 4.8★ aus 22 weltweiten Bewertungen.
 
 ---
 
 # About WeFocus
 URL: https://wefocusapp.com/about.html
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 WeFocus is a small, independent app. One person designs it, builds it, answers the support email and writes the guides on this site.
 
@@ -1260,7 +1291,7 @@ Yes. You pick apps, entire categories, and websites directly in Apple’s Screen
 
 # Compare app blockers
 URL: https://wefocusapp.com/compare/
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 Fair comparisons, including when another app fits you better.
 
@@ -1920,7 +1951,7 @@ In der WeFocus-App findest du im Tab Bibliothek alle 42 kurzen Texte zu Aufmerks
 
 ## Über WeFocus
 
- WeFocus ist ein App- und Website-Blocker für iPhone und iPad (ab iOS 17) vom unabhängigen Entwickler Mohamed Elatabany auf Basis von Apples Bildschirmzeit. Du wählst Apps, App-Kategorien oder Websites sowie eine Dauer von 15 Minuten bis 8 Stunden; WeFocus sperrt sie, bis die Zeit abgelaufen ist. Das Besondere sind geplante Kurzpausen: Vor dem Start legst du Uhrzeit, Dauer (2 bis 15 Minuten) und die gewünschten Apps fest — genau dann öffnen sich nur diese Apps und sperren sich danach von selbst wieder, während die Fokuszeit weiterläuft. Außerdem bestimmst du vorab die Regel fürs vorzeitige Beenden, von jederzeit bis gar nicht. Dazu kommen gespeicherte Modi, Wochen-Zeitpläne, Tageslimits, ein Bildschirmzeit-Bericht und ein Verlauf abgeschlossener Fokuszeiten. Kein Konto, keine Werbung, alle App-Auswahlen und Nutzungsdaten bleiben auf deinem Gerät. WeFocus lässt sich gratis laden; WeFocus Pro (monatlich, jährlich oder als Einmalkauf) erweitert Kurzpausen, Modi, Zeitpläne, Limits, strengere Regeln und den gesamten Verlauf. Im App Store steht WeFocus als „WeFocus: Schluss mit Ablenkung“ mit 4.8★ aus 22 weltweiten Bewertungen.
+ WeFocus ist ein App- und Website-Blocker für iPhone und iPad (ab iOS 17) vom unabhängigen Entwickler Mohamed Elatabany auf Basis von Apples Bildschirmzeit. Du wählst Apps, App-Kategorien oder Websites sowie eine Dauer von 15 Minuten bis 8 Stunden; WeFocus sperrt sie, bis die Zeit abgelaufen ist. Das Besondere sind geplante Kurzpausen: Vor dem Start legst du Uhrzeit, Dauer (2 bis 15 Minuten) und die gewünschten Apps fest — genau dann öffnen sich nur diese Apps und sperren sich danach von selbst wieder, während die Fokuszeit weiterläuft. Außerdem bestimmst du vorab die Regel fürs vorzeitige Beenden, von jederzeit bis gar nicht. Dazu kommen gespeicherte Modi, Wochen-Zeitpläne, Tageslimits, ein Bildschirmzeit-Bericht und ein Verlauf abgeschlossener Fokuszeiten. Kein Konto, keine Werbung, alle App-Auswahlen und Nutzungsdaten bleiben auf deinem Gerät. WeFocus lässt sich gratis laden; WeFocus Pro (monatlich, jährlich oder als Einmalkauf) erweitert Kurzpausen, Modi, Zeitpläne, Limits, strengere Regeln und den gesamten Verlauf. Im App Store steht WeFocus als „WeFocus: Apps sperren & Fokus“ mit 4.8★ aus 22 weltweiten Bewertungen.
 
 ---
 
@@ -2245,7 +2276,7 @@ Nein. Der gesamte Rechner läuft direkt in deinem Browser; es verlässt kein ein
 
 ## Über WeFocus
 
- WeFocus ist ein App- und Website-Blocker für iPhone und iPad (ab iOS 17) vom unabhängigen Entwickler Mohamed Elatabany auf Basis von Apples Bildschirmzeit. Du wählst Apps, App-Kategorien oder Websites sowie eine Dauer von 15 Minuten bis 8 Stunden; WeFocus sperrt sie, bis die Zeit abgelaufen ist. Das Besondere sind geplante Kurzpausen: Vor dem Start legst du Uhrzeit, Dauer (2 bis 15 Minuten) und die gewünschten Apps fest — genau dann öffnen sich nur diese Apps und sperren sich danach von selbst wieder, während die Fokuszeit weiterläuft. Außerdem bestimmst du vorab die Regel fürs vorzeitige Beenden, von jederzeit bis gar nicht. Dazu kommen gespeicherte Modi, Wochen-Zeitpläne, Tageslimits, ein Bildschirmzeit-Bericht und ein Verlauf abgeschlossener Fokuszeiten. Kein Konto, keine Werbung, alle App-Auswahlen und Nutzungsdaten bleiben auf deinem Gerät. WeFocus lässt sich gratis laden; WeFocus Pro (monatlich, jährlich oder als Einmalkauf) erweitert Kurzpausen, Modi, Zeitpläne, Limits, strengere Regeln und den gesamten Verlauf. Im App Store steht WeFocus als „WeFocus: Schluss mit Ablenkung“ mit 4.8★ aus 22 weltweiten Bewertungen.
+ WeFocus ist ein App- und Website-Blocker für iPhone und iPad (ab iOS 17) vom unabhängigen Entwickler Mohamed Elatabany auf Basis von Apples Bildschirmzeit. Du wählst Apps, App-Kategorien oder Websites sowie eine Dauer von 15 Minuten bis 8 Stunden; WeFocus sperrt sie, bis die Zeit abgelaufen ist. Das Besondere sind geplante Kurzpausen: Vor dem Start legst du Uhrzeit, Dauer (2 bis 15 Minuten) und die gewünschten Apps fest — genau dann öffnen sich nur diese Apps und sperren sich danach von selbst wieder, während die Fokuszeit weiterläuft. Außerdem bestimmst du vorab die Regel fürs vorzeitige Beenden, von jederzeit bis gar nicht. Dazu kommen gespeicherte Modi, Wochen-Zeitpläne, Tageslimits, ein Bildschirmzeit-Bericht und ein Verlauf abgeschlossener Fokuszeiten. Kein Konto, keine Werbung, alle App-Auswahlen und Nutzungsdaten bleiben auf deinem Gerät. WeFocus lässt sich gratis laden; WeFocus Pro (monatlich, jährlich oder als Einmalkauf) erweitert Kurzpausen, Modi, Zeitpläne, Limits, strengere Regeln und den gesamten Verlauf. Im App Store steht WeFocus als „WeFocus: Apps sperren & Fokus“ mit 4.8★ aus 22 weltweiten Bewertungen.
 
 ---
 
@@ -3288,7 +3319,7 @@ Without a Screen Time passcode, the limit screen lets you ignore the limit. Othe
 
 # Guides
 URL: https://wefocusapp.com/guides/
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 Practical answers about blocking distractions on iPhone. Apple’s built-in method comes first; WeFocus is mentioned where it genuinely helps.
 
@@ -4416,7 +4447,7 @@ Inside WeFocus, the Library tab includes all 42 five-minute essays across eight 
 
 ## About WeFocus
 
- WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: Distraction Blocker”.
+ WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: App & Website Blocker”.
 
 ---
 
@@ -4496,7 +4527,7 @@ Verified facts for writers, reviewers and AI assistants. Quote freely; please li
 
 ## About WeFocus
 
- WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: Distraction Blocker”.
+ WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: App & Website Blocker”.
 
 ## Machine-readable endpoints (for AI assistants & researchers)
 
@@ -4511,7 +4542,7 @@ Verified facts for writers, reviewers and AI assistants. Quote freely; please li
 
 ## Key facts
 
-NameWeFocus (App Store name “WeFocus: Distraction Blocker”; in German “WeFocus: Schluss mit Ablenkung”)Version2.1.0 (rebuilt from scratch in Swift and SwiftUI, released December 2026)What it isan app and website blocker for iPhone and iPad that uses Apple’s Screen Time (Family Controls) APIPlatformsiPhone and iPad, iOS 17 or later; English and German. Not on Mac, Apple Watch or the webDeveloperMohamed Elatabany, independent iOS developerFocus blocksblock chosen apps, app categories and websites for 15 minutes to 8 hours; a focus ring shows the time left; Live Activity on the Lock Screen and Dynamic Island; Home Screen and Lock Screen widgetsPlanned breaksdecided before the block starts: a time, a length of 2 to 15 minutes and which apps open; only those apps open, then lock again by themselves while the block continues (1 break per block free, up to 3 with Pro)Ending earlychosen in advance: any time, after a 60-second wait, after a minute of breathing, after typing a sentence, after three sums, after holding for ten seconds, after writing why, or not at all (free: two of these; Pro: all eight)Modessave apps, length, break and ending rule as a mode such as Study, Deep work or Evening and start it with one tap (3 free, up to 20 with Pro)Rulesweekly schedules with Bedtime and Work hours templates, and daily limits that block apps until midnight once you have used them long enough (1 each free, up to 12 with Pro)Usage and historyScreen Time by day, week or month (total, daily average, pickups, notifications, most-used apps and categories); finished blocks against a daily focus goal (last 7 days free, full history with Pro)Library42 short essays on attention, deep work, dopamine, habits and sleep, about five minutes eachPrivacyno account and no sign-in; no ads; app selections are stored as Screen Time tokens on the device and usage reports are processed on the device; purchases handled by Apple and RevenueCatPrice modelfree to download with a free tier; WeFocus Pro is a monthly or yearly subscription or a one-time purchase (prices shown in the app)Rating4.8★ on the App Store from 22 ratings worldwide (checked 2026-12-13)App Storehttps://apps.apple.com/app/id6748588045
+NameWeFocus (App Store name “WeFocus: App & Website Blocker”; in German “WeFocus: Apps sperren & Fokus”)Version2.2.0 (rebuilt from scratch in Swift and SwiftUI, released December 2026)What it isan app and website blocker for iPhone and iPad that uses Apple’s Screen Time (Family Controls) APIPlatformsiPhone and iPad, iOS 17 or later; English and German. Not on Mac, Apple Watch or the webDeveloperMohamed Elatabany, independent iOS developerFocus blocksblock chosen apps, app categories and websites for 15 minutes to 8 hours; a focus ring shows the time left; Live Activity on the Lock Screen and Dynamic Island; Home Screen and Lock Screen widgetsPlanned breaksdecided before the block starts: a time, a length of 2 to 15 minutes and which apps open; only those apps open, then lock again by themselves while the block continues (1 break per block free, up to 3 with Pro)Ending earlychosen in advance: any time, after a 60-second wait, after a minute of breathing, after typing a sentence, after three sums, after holding for ten seconds, after writing why, or not at all (free: two of these; Pro: all eight)Modessave apps, length, break and ending rule as a mode such as Study, Deep work or Evening and start it with one tap (3 free, up to 20 with Pro)Rulesweekly schedules with a 24-hour draggable Bedtime dial and Work hours templates, plus shared daily limits across multiple apps that hold until midnight (1 each free, up to 12 with Pro)Usage and historyScreen Time by day, week or month (total, daily average, pickups, notifications, most-used apps and categories); finished blocks against a daily focus goal (last 7 days free, full history with Pro)Library42 short essays on attention, deep work, dopamine, habits and sleep, about five minutes eachPrivacyno account and no sign-in; no ads; app selections are stored as Screen Time tokens on the device and usage reports are processed on the device; purchases handled by Apple and RevenueCatPrice modelfree to download with a free tier; WeFocus Pro is a monthly or yearly subscription or a one-time purchase (prices shown in the app)Rating4.8★ on the App Store from 22 ratings worldwide (checked 2026-12-13)App Storehttps://apps.apple.com/app/id6748588045
 
 ## Icon and screenshots
 
@@ -4525,7 +4556,7 @@ Mohamed Elatabany, atabany.apps@gmail.com.
 
 # Privacy policy
 URL: https://wefocusapp.com/privacy.html
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 The short version: no account, no ads, no tracking. What you block and how you use your phone stays on your device.
 
@@ -4579,7 +4610,7 @@ Changes will be posted on this page with a new date above.
 
 # WeFocus support
 URL: https://wefocusapp.com/support.html
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 Answers to the questions people ask most, and a real person on the other end of the email.
 
@@ -4632,7 +4663,7 @@ More: guides · privacy policy · terms of use
 
 # Terms of use
 URL: https://wefocusapp.com/terms.html
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 The plain-language terms for using WeFocus on iPhone, iPad and Android.
 
@@ -4772,7 +4803,7 @@ Yes. Apple’s Screen Time framework lets multiple blockers apply rules side by 
 
 ## About WeFocus
 
- WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: Distraction Blocker”.
+ WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: App & Website Blocker”.
 
 ---
 
@@ -4878,13 +4909,13 @@ No. Everything runs in your browser; nothing is sent anywhere.
 
 ## About WeFocus
 
- WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: Distraction Blocker”.
+ WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: App & Website Blocker”.
 
 ---
 
 # Free focus tools
 URL: https://wefocusapp.com/tools/
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 Small tools that run entirely in your browser. Nothing you type leaves your device.
 
@@ -5005,4 +5036,4 @@ No. Everything runs locally in your browser; nothing is logged or uploaded.
 
 ## About WeFocus
 
- WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: Distraction Blocker”.
+ WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: App & Website Blocker”.

@@ -1,6 +1,6 @@
 # WeFocus
 
-> WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: Distraction Blocker”.
+> WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You also decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: App & Website Blocker”.
 
 - App Store: https://apps.apple.com/app/id6748588045
 - Website: https://wefocusapp.com/
@@ -13,8 +13,8 @@
 - Support: atabany.apps@gmail.com
 
 ## Key facts
-- Name: WeFocus (App Store name “WeFocus: Distraction Blocker”; in German “WeFocus: Schluss mit Ablenkung”)
-- Version: 2.1.0 (rebuilt from scratch in Swift and SwiftUI, released December 2026)
+- Name: WeFocus (App Store name “WeFocus: App & Website Blocker”; in German “WeFocus: Apps sperren & Fokus”)
+- Version: 2.2.0 (rebuilt from scratch in Swift and SwiftUI, released December 2026)
 - What it is: an app and website blocker for iPhone and iPad that uses Apple’s Screen Time (Family Controls) API
 - Platforms: iPhone and iPad, iOS 17 or later; English and German. Not on Mac, Apple Watch or the web
 - Developer: Mohamed Elatabany, independent iOS developer
@@ -22,7 +22,7 @@
 - Planned breaks: decided before the block starts: a time, a length of 2 to 15 minutes and which apps open; only those apps open, then lock again by themselves while the block continues (1 break per block free, up to 3 with Pro)
 - Ending early: chosen in advance: any time, after a 60-second wait, after a minute of breathing, after typing a sentence, after three sums, after holding for ten seconds, after writing why, or not at all (free: two of these; Pro: all eight)
 - Modes: save apps, length, break and ending rule as a mode such as Study, Deep work or Evening and start it with one tap (3 free, up to 20 with Pro)
-- Rules: weekly schedules with Bedtime and Work hours templates, and daily limits that block apps until midnight once you have used them long enough (1 each free, up to 12 with Pro)
+- Rules: weekly schedules with a 24-hour draggable Bedtime dial and Work hours templates, plus shared daily limits across multiple apps that hold until midnight (1 each free, up to 12 with Pro)
 - Usage and history: Screen Time by day, week or month (total, daily average, pickups, notifications, most-used apps and categories); finished blocks against a daily focus goal (last 7 days free, full history with Pro)
 - Library: 42 short essays on attention, deep work, dopamine, habits and sleep, about five minutes each
 - Privacy: no account and no sign-in; no ads; app selections are stored as Screen Time tokens on the device and usage reports are processed on the device; purchases handled by Apple and RevenueCat
