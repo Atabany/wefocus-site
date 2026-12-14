@@ -92,7 +92,7 @@ async function check(){
     const joined=data.left.filter(left=>!left).length
     const group=el('group')
     const roster=data.left.join(',')
-    if(!clock.hidden && group.dataset.roster===roster)return
+    if(!group.hidden && group.dataset.roster===roster)return
     show(full?text.full:text.end+format(end),!full)
     group.hidden=false
     group.dataset.roster=roster
@@ -121,6 +121,6 @@ copy.onclick=async()=>{
 el('retry').onclick=check
 addEventListener('hashchange',()=>location.reload())
 addEventListener('pageshow',check)
-setInterval(()=>{if(!document.hidden&&!clock.hidden)check()},15000)
+setInterval(()=>{if(!document.hidden&&!el('group').hidden)check()},15000)
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()})
 </script></body></html>
