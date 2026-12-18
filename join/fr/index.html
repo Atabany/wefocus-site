@@ -50,10 +50,10 @@ footer{color:#615c55;margin-top:22px}footer a{display:inline-block;padding:8px}
 <button hidden id="retry">Réessayer</button>
 </section>
 <aside><h2>Nouveau sur WeFocus ?</h2>
-<p>Pour le moment, une invitation TestFlight et WeFocus 2.2 sont nécessaires. La version de l’App Store ne permet pas encore de rejoindre.</p>
+<p>Téléchargez WeFocus sur iPhone ou iPad. Aucun compte requis.</p>
 <p id="return" hidden>Gardez ce lien. Après l’installation, ouvrez-le à nouveau sur votre iPhone ou iPad.</p>
-</aside>
-<footer><a href="https://apps.apple.com/app/id6748588045">Fiche App Store ↗</a> · <a href="https://wefocusapp.com/">WeFocus</a> · <a href="https://wefocusapp.com/privacy.html#together">Confidentialité</a></footer>
+<a class="store" rel="noopener" target="_blank" href="https://apps.apple.com/app/id6748588045">Télécharger dans l’App Store ↗</a></aside>
+<footer><a href="https://wefocusapp.com/">WeFocus</a> · <a href="https://wefocusapp.com/privacy.html#together">Confidentialité</a></footer>
 </main><script>
 const text={"invalid":"Ouvrez le lien complet envoyé par votre proche.","offline":"Impossible de vérifier cette invitation pour le moment.","closed":"Les inscriptions sont closes. Demandez une nouvelle session.","full":"Les six places sont prises.","end":"Fin commune à {time}","tooLate":"Il reste moins de 15 minutes. Plus personne ne peut rejoindre le groupe.","cutoff":"Le groupe accepte de nouveaux participants jusqu’à {time}, soit 15 minutes avant la fin.","solo":"Une personne dans cette session","group":"{n} personnes dans cette session","copied":"Lien copié","manual":"Sélectionnez et copiez ce lien","copy":"Copier le lien d’invitation"}, el=id=>document.getElementById(id)
 const id=location.hash.slice(1), go=el('go'), copy=el('copy'), clock=el('clock')

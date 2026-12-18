@@ -50,10 +50,10 @@ footer{color:#615c55;margin-top:22px}footer a{display:inline-block;padding:8px}
 <button hidden id="retry">다시 시도</button>
 </section>
 <aside><h2>WeFocus가 처음이신가요?</h2>
-<p>현재는 TestFlight 초대와 WeFocus 2.2가 있어야 참여할 수 있어요. App Store 버전에서는 아직 참여할 수 없어요.</p>
+<p>iPhone 또는 iPad에서 WeFocus를 받아 보세요. 계정은 필요 없어요.</p>
 <p id="return" hidden>링크를 저장해 두었다가 설치 후 iPhone 또는 iPad에서 다시 열어 주세요.</p>
-</aside>
-<footer><a href="https://apps.apple.com/app/id6748588045">App Store 보기 ↗</a> · <a href="https://wefocusapp.com/">WeFocus</a> · <a href="https://wefocusapp.com/privacy.html#together">개인정보 처리방침</a></footer>
+<a class="store" rel="noopener" target="_blank" href="https://apps.apple.com/app/id6748588045">App Store에서 다운로드 ↗</a></aside>
+<footer><a href="https://wefocusapp.com/">WeFocus</a> · <a href="https://wefocusapp.com/privacy.html#together">개인정보 처리방침</a></footer>
 </main><script>
 const text={"invalid":"친구가 보낸 전체 링크를 열어 주세요.","offline":"지금은 초대를 확인할 수 없어요.","closed":"참여가 마감되었어요. 친구에게 새 세션을 요청해 보세요.","full":"여섯 자리가 모두 찼어요.","end":"{time}에 함께 종료","tooLate":"종료까지 15분도 남지 않아 더 이상 참여할 수 없어요.","cutoff":"종료 15분 전인 {time}까지 참여할 수 있어요.","solo":"현재 1명 참여 중","group":"현재 {n}명 참여 중","copied":"링크를 복사했어요","manual":"이 링크를 선택해 복사해 주세요","copy":"초대 링크 복사"}, el=id=>document.getElementById(id)
 const id=location.hash.slice(1), go=el('go'), copy=el('copy'), clock=el('clock')

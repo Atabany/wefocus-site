@@ -50,10 +50,10 @@ footer{color:#615c55;margin-top:22px}footer a{display:inline-block;padding:8px}
 <button hidden id="retry">重试</button>
 </section>
 <aside><h2>第一次使用 WeFocus？</h2>
-<p>目前需要 TestFlight 邀请和 WeFocus 2.2 才能加入，App Store 版本暂不支持。</p>
+<p>在 iPhone 或 iPad 上获取 WeFocus，无需注册账号。</p>
 <p id="return" hidden>请先保存此链接，安装完成后在 iPhone 或 iPad 上重新打开。</p>
-</aside>
-<footer><a href="https://apps.apple.com/app/id6748588045">App Store 页面 ↗</a> · <a href="https://wefocusapp.com/">WeFocus</a> · <a href="https://wefocusapp.com/privacy.html#together">隐私政策</a></footer>
+<a class="store" rel="noopener" target="_blank" href="https://apps.apple.com/app/id6748588045">前往 App Store 下载 ↗</a></aside>
+<footer><a href="https://wefocusapp.com/">WeFocus</a> · <a href="https://wefocusapp.com/privacy.html#together">隐私政策</a></footer>
 </main><script>
 const text={"invalid":"请打开好友发给你的完整邀请链接。","offline":"暂时无法核对此邀请。","closed":"加入已关闭，请让好友发起新的专注。","full":"六个名额已满。","end":"将于 {time} 一起结束","tooLate":"距离结束已不足 15 分钟，无法再加入。","cutoff":"加入截止时间为 {time}，也就是结束前 15 分钟。","solo":"当前 1 人参与","group":"当前 {n} 人参与","copied":"链接已复制","manual":"请选中并复制此链接","copy":"复制邀请链接"}, el=id=>document.getElementById(id)
 const id=location.hash.slice(1), go=el('go'), copy=el('copy'), clock=el('clock')
