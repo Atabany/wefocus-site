@@ -33,7 +33,7 @@
 <link rel="alternate" type="text/plain" title="WeFocus LLM summary" href="https://wefocusapp.com/llms.txt">
 <link rel="alternate" type="application/json" title="WeFocus verified facts" href="https://wefocusapp.com/facts.json">
 <link rel="alternate" type="application/atom+xml" title="WeFocus guides and tools" href="https://wefocusapp.com/feed.xml">
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=5">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -62,7 +62,7 @@
     "WeFocus: Apps sperren & Fokus"
    ],
    "description": "App and website blocker for iPhone and iPad built on Apple's Screen Time: timed focus blocks, Focus Together shared anonymous timers with up to six friends (no account), breaks planned in advance, eight chosen ways to end early, saved modes, weekly schedules and daily limits. No account, no ads; data stays on your device.",
-   "softwareVersion": "2.2.0",
+   "softwareVersion": "2.3.0",
    "operatingSystem": "iOS 17.0 or later",
    "softwareRequirements": "iOS 17.0 or later",
    "availableOnDevice": [
@@ -81,7 +81,7 @@
     "Eight ending-early rules: any time, 60-second wait, minute of breathing, type a sentence, solve three sums, hold for 10 seconds, write why, or not possible",
     "One-tap saved modes (Study, Deep work, Evening; 3 free, up to 20 with Pro)",
     "Weekly schedules with a 24-hour draggable Bedtime dial and Work hours templates, plus shared daily limits across multiple apps that hold until midnight",
-    "On-device Screen Time usage analytics (day, week, month, pickups, notifications) and finished block history",
+    "On-device Usage reports for today and yesterday. Pro adds older days, weeks and months.",
     "42 short essays on attention, deep work, dopamine, habits, and sleep",
     "Lock Screen Live Activity, Dynamic Island countdown, and Home Screen and Lock Screen widgets",
     "No account required, no ads, on-device Screen Time tokens, and an optional one-time Pro purchase"
@@ -151,7 +151,15 @@
      "name": "Is WeFocus free?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. WeFocus is free to download, and the free version blocks apps, categories and websites with one planned break per block, two ways to end early, three modes, one schedule and one daily limit. WeFocus Pro is optional and is a monthly or yearly subscription or a one-time purchase."
+      "text": "Yes. WeFocus is free to download, and the free version blocks apps, categories and websites with one planned break per block, two ways to end early, three modes, one schedule and one daily limit. Usage is free for today and yesterday. Pro adds older days and weekly and monthly reports. You can pay monthly, yearly or once."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do Daily Passes work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Turn on Daily Passes to give yourself up to three exceptions a day for free. One pass lets you end a session early or ease one rule. Strict blocking still applies. With Pro, you can set a different allowance for each day of the week."
      }
     },
     {
@@ -502,10 +510,10 @@
     <div class="pricing">
       <div><h3>Free</h3><ul>
         <li>Focus blocks for apps, categories and websites</li><li>Focus Together with up to 6 people by link or QR</li><li>One planned break per block</li><li>Two ways to end early</li>
-        <li>Three modes, one schedule, one daily limit</li><li>Usage, the Library and 7 days of History</li></ul></div>
+        <li>Three modes, one schedule, one daily limit</li><li>Up to three Daily Passes a day</li><li>Usage for today and yesterday</li><li>The Library and 7 days of History</li></ul></div>
       <div><h3>WeFocus Pro</h3><ul>
         <li>Blocks you can’t end early, plus five more ways to end</li><li>Up to three breaks per block</li>
-        <li>Up to 20 modes and 12 schedules and limits</li><li>Your full history</li>
+        <li>Up to 20 modes and 12 schedules and limits</li><li>A pass allowance for each day of the week</li><li>Older days, weekly and monthly Usage reports, and full History</li>
         <li>Monthly, yearly, or one purchase that never renews</li></ul></div>
     </div>
     <p class="note">Prices are shown in the app in your currency. Subscriptions are managed in your Apple Account settings.</p>
@@ -535,7 +543,8 @@
 <section class="band band-alt">
   <div class="wrap">
     <h2 id="questions">Questions</h2>
-    <details><summary>Is WeFocus free?</summary><p>Yes. WeFocus is free to download, and the free version blocks apps, categories and websites with one planned break per block, two ways to end early, three modes, one schedule and one daily limit. WeFocus Pro is optional and is a monthly or yearly subscription or a one-time purchase.</p></details>
+    <details><summary>Is WeFocus free?</summary><p>Yes. WeFocus is free to download, and the free version blocks apps, categories and websites with one planned break per block, two ways to end early, three modes, one schedule and one daily limit. Usage is free for today and yesterday. Pro adds older days and weekly and monthly reports. You can pay monthly, yearly or once.</p></details>
+    <details><summary>How do Daily Passes work?</summary><p>Turn on Daily Passes to give yourself up to three exceptions a day for free. One pass lets you end a session early or ease one rule. Strict blocking still applies. With Pro, you can set a different allowance for each day of the week.</p></details>
     <details><summary>How does WeFocus block apps on iPhone?</summary><p>It uses Apple’s Screen Time API (Family Controls), the same system Screen Time uses. You allow access once, pick the apps, categories or websites, and iOS shows a shield over them until the block ends.</p></details>
     <details><summary>What is a planned break?</summary><p>Before a block starts you pick a time, a length of 2 to 15 minutes and which apps open. At that time only those apps open; when the break ends they lock again by themselves, and the block keeps running.</p></details>
     <details><summary>How does Focus Together work?</summary><p>Start a focus block, tap Invite friends, and share a link or QR code with up to six people. Everyone joins the same countdown while blocking their own chosen apps on their own device — with no account and no names or app lists shared. See the <a href="guides/focus-together-study-with-friends-iphone.html">Focus Together guide</a>.</p></details>

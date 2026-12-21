@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "name": "WeFocus",
   "appStoreName": {
     "en": "WeFocus: App & Website Blocker",
@@ -9,7 +9,7 @@
   "appStoreId": "6748588045",
   "appStoreUrl": "https://apps.apple.com/app/id6748588045",
   "website": "https://wefocusapp.com/",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "developer": {
     "name": "Mohamed Elatabany",
     "role": "Independent iOS developer",
@@ -62,7 +62,8 @@
     "modes": "3 saved modes",
     "schedules": "1 weekly schedule",
     "dailyLimits": "1 daily limit",
-    "usageAndLibrary": "Full Usage analytics and 42-essay Library",
+    "dailyPasses": "Up to 3 per day when enabled. Strict blocking still applies.",
+    "usageAndLibrary": "Usage for today and yesterday and the 42-essay Library",
     "history": "Last 7 days"
   },
   "proTier": {
@@ -75,6 +76,8 @@
     "endingRules": "All 8 rules (including Not possible)",
     "modes": "Up to 20 saved modes",
     "schedulesAndLimits": "Up to 12 schedules and 12 daily limits",
+    "dailyPasses": "Set a different allowance for each day of the week",
+    "usage": "Older days and weekly and monthly reports",
     "history": "Full history"
   },
   "privacy": {
@@ -167,12 +170,12 @@
     {
       "url": "https://wefocusapp.com/",
       "title": "WeFocus: App Blocker for iPhone with Planned Breaks",
-      "updated": "2026-12-14"
+      "updated": "2026-12-21"
     },
     {
       "url": "https://wefocusapp.com/de/",
       "title": "WeFocus: App-Blocker fürs iPhone mit geplanten Pausen",
-      "updated": "2026-12-14"
+      "updated": "2026-12-21"
     },
     {
       "url": "https://wefocusapp.com/about.html",
@@ -182,7 +185,7 @@
     {
       "url": "https://wefocusapp.com/compare/appblock-alternative.html",
       "title": "AppBlock Alternative for iPhone: Planned Breaks & Privacy",
-      "updated": "2026-12-13"
+      "updated": "2026-12-21"
     },
     {
       "url": "https://wefocusapp.com/compare/best-app-blockers-iphone.html",
@@ -197,7 +200,7 @@
     {
       "url": "https://wefocusapp.com/compare/best-free-app-blocker-iphone.html",
       "title": "Best Free App Blocker for iPhone (2026 Comparison)",
-      "updated": "2026-12-13"
+      "updated": "2026-12-21"
     },
     {
       "url": "https://wefocusapp.com/compare/brick-alternative.html",
@@ -247,7 +250,7 @@
     {
       "url": "https://wefocusapp.com/compare/screenzen-alternative.html",
       "title": "ScreenZen Alternative for iPhone: Timed Blocks & Breaks",
-      "updated": "2026-12-14"
+      "updated": "2026-12-21"
     },
     {
       "url": "https://wefocusapp.com/de/compare/beste-app-blocker-iphone.html",
@@ -427,7 +430,7 @@
     {
       "url": "https://wefocusapp.com/guides/screen-time-weekly-report-guide.html",
       "title": "iPhone Screen Time Report: Pickups, Averages & Trends",
-      "updated": "2026-12-14"
+      "updated": "2026-12-21"
     },
     {
       "url": "https://wefocusapp.com/guides/stop-doomscrolling-at-night.html",
@@ -472,7 +475,7 @@
     {
       "url": "https://wefocusapp.com/press.html",
       "title": "WeFocus Fact Sheet for Press and Reviewers",
-      "updated": "2026-12-13"
+      "updated": "2026-12-21"
     },
     {
       "url": "https://wefocusapp.com/privacy.html",
@@ -507,7 +510,7 @@
     {
       "url": "https://wefocusapp.com/tools/screen-time-calculator.html",
       "title": "Screen Time Calculator: Your Phone Hours per Year",
-      "updated": "2026-12-13"
+      "updated": "2026-12-21"
     }
   ]
 }

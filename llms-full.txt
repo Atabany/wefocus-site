@@ -6,7 +6,7 @@ WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent d
 
 # Block the noise. Plan the break before you start.
 URL: https://wefocusapp.com/
-Updated: 2026-12-14
+Updated: 2026-12-21
 
 
 
@@ -405,7 +405,9 @@ WeFocus is paid for by people who choose Pro, not by selling attention — which
 - Two ways to end early
  
 - Three modes, one schedule, one daily limit
-- Usage, the Library and 7 days of History
+- Up to three Daily Passes a day
+- Usage for today and yesterday
+- The Library and 7 days of History
 
  
 
@@ -416,7 +418,8 @@ WeFocus is paid for by people who choose Pro, not by selling attention — which
 - Up to three breaks per block
  
 - Up to 20 modes and 12 schedules and limits
-- Your full history
+- A pass allowance for each day of the week
+- Older days, weekly and monthly Usage reports, and full History
  
 - Monthly, yearly, or one purchase that never renews
 
@@ -454,7 +457,10 @@ WeFocus is paid for by people who choose Pro, not by selling attention — which
 ## Questions
 
  Is WeFocus free?
-Yes. WeFocus is free to download, and the free version blocks apps, categories and websites with one planned break per block, two ways to end early, three modes, one schedule and one daily limit. WeFocus Pro is optional and is a monthly or yearly subscription or a one-time purchase.
+Yes. WeFocus is free to download, and the free version blocks apps, categories and websites with one planned break per block, two ways to end early, three modes, one schedule and one daily limit. Usage is free for today and yesterday. Pro adds older days and weekly and monthly reports. You can pay monthly, yearly or once.
+
+ How do Daily Passes work?
+Turn on Daily Passes to give yourself up to three exceptions a day for free. One pass lets you end a session early or ease one rule. Strict blocking still applies. With Pro, you can set a different allowance for each day of the week.
 
  How does WeFocus block apps on iPhone?
 It uses Apple’s Screen Time API (Family Controls), the same system Screen Time uses. You allow access once, pick the apps, categories or websites, and iOS shows a shield over them until the block ends.
@@ -572,7 +578,7 @@ Not today. WeFocus is for iPhone and iPad (iOS 17 or later), in 10 languages inc
 
 # Schluss mit Ablenkung. Plane die Pause vor dem Start.
 URL: https://wefocusapp.com/de/
-Updated: 2026-12-14
+Updated: 2026-12-21
 
 
 
@@ -813,7 +819,10 @@ Keine Werbung, kein Tracking. Pro gibt es monatlich, jährlich oder als Einmalka
 ## Häufige Fragen
 
  Ist WeFocus kostenlos?
-Ja. WeFocus lässt sich gratis laden und umfasst unbegrenzte Fokuszeiten für Apps, Kategorien und Websites, eine Kurzpause pro Fokuszeit, zwei Regeln fürs vorzeitige Beenden, drei Modi, einen Zeitplan und ein Tageslimit. WeFocus Pro ist optional als Monats-, Jahresabo oder Einmalkauf erhältlich.
+Ja. Du kannst mit WeFocus kostenlos so viele Fokuszeiten starten, wie du möchtest. Dabei sperrst du Apps, Kategorien und Websites. Gratis sind eine geplante Kurzpause pro Fokuszeit, zwei Regeln fürs vorzeitige Beenden, drei Modi, ein Zeitplan und ein Tageslimit. Deine Bildschirmzeit für heute und gestern siehst du kostenlos. Für frühere Tage sowie Wochen- und Monatsberichte brauchst du Pro. Pro gibt es als Monatsabo, Jahresabo oder Einmalkauf.
+
+ Wie funktionieren die Joker?
+Wenn du „Joker pro Tag“ aktivierst, hast du kostenlos bis zu drei Joker am Tag. Mit einem Joker kannst du eine Fokuszeit früher beenden oder eine Regel lockern. Strenge Sperren bleiben aktiv. Mit Pro legst du für jeden Wochentag fest, wie viele Joker du hast.
 
  Wie sperrt WeFocus Apps auf dem iPhone?
 WeFocus nutzt Apples offizielle Bildschirmzeit-Schnittstelle (Family Controls). Nach einmaliger Freigabe zeigt iOS über gesperrten Apps und Safari-Websites die Systemsperre an.
@@ -909,7 +918,7 @@ Email atabany.apps@gmail.com. Press and facts about the app: fact sheet.
 
 # AppBlock alternative for iPhone
 URL: https://wefocusapp.com/compare/appblock-alternative.html
-Updated: 2026-12-13
+Updated: 2026-12-21
 
 AppBlock is a well-known cross-platform blocker with schedules and strict mode. If you only need to block your iPhone and want planned breaks, no account, and a one-time Pro option, here is how WeFocus compares.
 
@@ -975,7 +984,7 @@ More comparisons: all top iPhone app blockers · Refocus vs WeFocus · 4-questio
 ## Questions
 
 Is WeFocus free to try?
-Yes. Focus blocks for apps, categories and websites, one planned break per block, two ending-early rules, three modes, one schedule, one daily limit, Usage, the Library and 7 days of History are all free.
+Yes. Focus blocks for apps, categories and websites, one planned break per block, two ending-early rules, three modes, one schedule, one daily limit, Usage for today and yesterday, the Library and 7 days of History are all free.
 
 Can WeFocus block websites in Safari like AppBlock?
 Yes. Apple’s Screen Time picker inside WeFocus covers websites alongside apps and whole categories, blocking them in Safari without needing a VPN.
@@ -1195,7 +1204,7 @@ Starting a task is often the hardest moment for an ADHD brain. Sharing a fixed c
 
 # Best free app blocker for iPhone
 URL: https://wefocusapp.com/compare/best-free-app-blocker-iphone.html
-Updated: 2026-12-13
+Updated: 2026-12-21
 
 Many “free” iPhone app blockers lock basic blocking behind a subscription on day one. Here is what each major blocker actually gives you for free.
 
@@ -1212,7 +1221,7 @@ Short answer: Apple Screen Time is free and already on your iPhone, ScreenZen is
 
  | ScreenZen | Launch delays, open limits, schedules | Tip-supported; focused on delays/limits rather than timed focus blocks | No | Free (tips)
 
- | WeFocus | Unlimited timed blocks (apps, categories, websites), 1 planned break/block, 2 exit rules, 3 modes, 1 schedule, 1 daily limit, Usage, Library, 7-day History | Stricter exit rules (incl. “Not possible”), up to 3 breaks, more modes/schedules/limits and full history are Pro | No | Yes (monthly, yearly or one-time)
+ | WeFocus | Unlimited timed blocks (apps, categories, websites), 1 planned break/block, 2 exit rules, 3 modes, 1 schedule, 1 daily limit, up to 3 Daily Passes, Usage for today and yesterday, Library, 7-day History | Stricter exit rules (incl. “Not possible”), up to 3 breaks, more modes, schedules and limits, older Usage reports, weekly and monthly reports and full history are Pro | No | Yes (monthly, yearly or one-time)
 
  | one sec | Launch pause for 1 app | Multiple apps and advanced features require Pro | — | Subscription (see App Store)
 
@@ -1250,7 +1259,9 @@ Many blockers treat free users as a 3-day demo. In WeFocus, the free version is 
  
 - Three saved modes (such as Study, Deep work, Evening), one weekly schedule, and one daily limit
  
-- Full Usage report (day, week, month), the 42-essay Library, and 7 days of History
+- Usage for today and yesterday, the 42-essay Library, and 7 days of History
+
+With Daily Passes enabled, you can use up to three passes a day for free. Strict blocking still applies. Pro lets you choose a different allowance for each day of the week and see older days, weeks and months in Usage.
 
 If you later want unbreakable blocks (“Not possible”), all eight exit rules, up to three breaks per block, or more schedules and limits, WeFocus Pro is available monthly, yearly, or as a one-time purchase.
 
@@ -1924,7 +1935,7 @@ Yes. Beyond the free tier, WeFocus Pro offers a one-time purchase option alongsi
 
 # ScreenZen alternative for iPhone
 URL: https://wefocusapp.com/compare/screenzen-alternative.html
-Updated: 2026-12-14
+Updated: 2026-12-21
 
 ScreenZen is great for adding a pause and daily open limits to distracting apps. If you want timed focus blocks with planned breaks and stricter exit rules, here is how WeFocus compares.
 
@@ -1990,7 +2001,7 @@ Can I run ScreenZen and WeFocus at the same time?
 Apple’s Screen Time allows multiple apps to apply shields, and the strictest shield wins. In practice, overlapping two blockers on the same app can cause confusing unlock behavior, so it is cleaner to let one app manage a given set of apps.
 
 Does WeFocus have a free tier without a subscription?
-Yes. The free tier includes unlimited focus blocks, one planned break per block, two exit-protection rules, three saved modes, one schedule, one daily limit, full Usage trends, the 42-essay Library, and 7 days of History. Optional Pro also offers a one-time purchase.
+Yes. The free tier includes unlimited focus blocks, one planned break per block, two exit-protection rules, three saved modes, one schedule, one daily limit, Usage for today and yesterday, the 42-essay Library, and 7 days of History. Optional Pro also offers a one-time purchase.
 
 Does WeFocus track my Screen Time pickups and notifications?
 Yes. The Usage tab shows your daily average, busiest day, pickups, and notifications by day, week, or month — processed entirely on your iPhone with no account.
@@ -4959,7 +4970,7 @@ Try the 4-question app blocker finder or read the best free iPhone app blockers.
 
 # How to read your iPhone Screen Time report
 URL: https://wefocusapp.com/guides/screen-time-weekly-report-guide.html
-Updated: 2026-12-14
+Updated: 2026-12-21
 
 Total hours alone hide how fragmented your day really is. Here is how to read daily averages, pickups, and notifications on iOS 27 and iOS 26 — and turn them into rules that stick.
 
@@ -4997,7 +5008,7 @@ High notification counts drive high pickup counts. Before you even block an app,
 ## Turn your report into a concrete blocking plan
 
  
- WeFocus Usage shows your daily average, total time, pickups, notifications, and busiest day on-device — right next to your blocking rules.
+ WeFocus Usage shows your daily average, total time, pickups, notifications, and busiest day on-device — right next to your blocking rules. Today and yesterday are free. Older days and weekly and monthly reports require Pro.
 
 Once you spot the pattern in your weekly report, match it to the right tool:
 
@@ -5586,7 +5597,7 @@ All 42 five-minute essays are included free inside the Library tab of WeFocus on
 
 # WeFocus fact sheet
 URL: https://wefocusapp.com/press.html
-Updated: 2026-12-13
+Updated: 2026-12-21
 
 Verified facts for writers, reviewers and AI assistants. Quote freely; please link to the App Store or this site.
 
@@ -5607,7 +5618,7 @@ Verified facts for writers, reviewers and AI assistants. Quote freely; please li
 
 ## Key facts
 
-NameWeFocus (App Store name “WeFocus: App & Website Blocker”; in German “WeFocus: Apps sperren & Fokus”)Version2.2.0 (rebuilt from scratch in Swift and SwiftUI, released December 2026)What it isan app and website blocker for iPhone and iPad that uses Apple’s Screen Time (Family Controls) APIPlatformsiPhone and iPad, iOS 17 or later; 10 languages (English, German, Spanish, French, Portuguese, Italian, Arabic, Japanese, Korean, Simplified Chinese). Not on Mac, Apple Watch or the webDeveloperMohamed Elatabany, independent iOS developerFocus blocksblock chosen apps, app categories and websites for 15 minutes to 8 hours; a focus ring shows the time left; Live Activity on the Lock Screen and Dynamic Island; Home Screen, Lock Screen, Control Center and Shortcuts controlsFocus Togethershare an anonymous focus timer by link or QR code with up to six people while at least 15 minutes remain (free, no account, camera or profile); each person chooses their own apps to block locally on their device, with guests running a flexible block ending at the host’s finish timePlanned breaksdecided before the block starts: a time, a length of 2 to 15 minutes and which apps open; only those apps open, then lock again by themselves while the block continues (1 break per block free, up to 3 with Pro)Ending earlychosen in advance: any time, after a 60-second wait, after a minute of breathing, after typing a sentence, after three sums, after holding for ten seconds, after writing why, or not at all (free: two of these; Pro: all eight)Modessave apps, length, break and ending rule as a mode such as Study, Deep work or Evening and start it with one tap (3 free, up to 20 with Pro)Rulesweekly schedules with a 24-hour draggable Bedtime dial and Work hours templates, plus shared daily limits across multiple apps that hold until midnight (1 each free, up to 12 with Pro)Usage and historyScreen Time by day, week or month (total, daily average, pickups, notifications, most-used apps and categories); finished blocks against a daily focus goal (last 7 days free, full history with Pro)Library42 short essays on attention, deep work, dopamine, habits and sleep, about five minutes eachPrivacyno account and no sign-in; no ads; app selections are stored as Screen Time tokens on the device and usage reports are processed on the device; purchases handled by Apple and RevenueCatPrice modelfree to download with a free tier; WeFocus Pro is a monthly or yearly subscription or a one-time purchase (prices shown in the app)Rating4.8★ on the App Store from 22 ratings worldwide (checked 2026-12-14)App Storehttps://apps.apple.com/app/id6748588045
+NameWeFocus (App Store name “WeFocus: App & Website Blocker”; in German “WeFocus: Apps sperren & Fokus”)Version2.3.0What it isan app and website blocker for iPhone and iPad that uses Apple’s Screen Time (Family Controls) APIPlatformsiPhone and iPad, iOS 17 or later; 10 languages (English, German, Spanish, French, Portuguese, Italian, Arabic, Japanese, Korean, Simplified Chinese). Not on Mac, Apple Watch or the webDeveloperMohamed Elatabany, independent iOS developerFocus blocksblock chosen apps, app categories and websites for 15 minutes to 8 hours; a focus ring shows the time left; Live Activity on the Lock Screen and Dynamic Island; Home Screen, Lock Screen, Control Center and Shortcuts controlsFocus Togethershare an anonymous focus timer by link or QR code with up to six people while at least 15 minutes remain (free, no account, camera or profile); each person chooses their own apps to block locally on their device, with guests running a flexible block ending at the host’s finish timePlanned breaksdecided before the block starts: a time, a length of 2 to 15 minutes and which apps open; only those apps open, then lock again by themselves while the block continues (1 break per block free, up to 3 with Pro)Ending earlychosen in advance: any time, after a 60-second wait, after a minute of breathing, after typing a sentence, after three sums, after holding for ten seconds, after writing why, or not at all (free: two of these; Pro: all eight)Modessave apps, length, break and ending rule as a mode such as Study, Deep work or Evening and start it with one tap (3 free, up to 20 with Pro)Rulesweekly schedules with a 24-hour draggable Bedtime dial and Work hours templates, plus shared daily limits across multiple apps that hold until midnight (1 each free, up to 12 with Pro)Daily PassesOptional. Use up to three passes a day for free to end a session early or ease a rule. Strict blocking still applies. Pro lets you choose an allowance for each day of the week.Usage and historyFree Usage reports cover today and yesterday. Pro includes older days, weeks and months. History shows seven days of finished sessions for free and all sessions with Pro.Library42 short essays on attention, deep work, dopamine, habits and sleep, about five minutes eachPrivacyno account and no sign-in; no ads; app selections are stored as Screen Time tokens on the device and usage reports are processed on the device; purchases handled by Apple and RevenueCatPrice modelfree to download with a free tier; WeFocus Pro is a monthly or yearly subscription or a one-time purchase (prices shown in the app)Rating4.8★ on the App Store from 22 ratings worldwide (checked 2026-12-14)App Storehttps://apps.apple.com/app/id6748588045
 
 ## Icon and screenshots
 
@@ -6000,7 +6011,7 @@ Small tools that run entirely in your browser. Nothing you type leaves your devi
 
 # Screen time calculator
 URL: https://wefocusapp.com/tools/screen-time-calculator.html
-Updated: 2026-12-13
+Updated: 2026-12-21
 
 Type your daily screen time from iPhone Settings and see what it adds up to over a year and a lifetime — and how much a small cut gives back.
 
@@ -6055,7 +6066,7 @@ Quick answer: 4 hours of phone time a day is 1,460 hours a year — about 61 ful
  
 - Switch to the Week view, which shows your daily average — use that number here.
 
-If Screen Time is off, turn it on and wait a few days for a real average. In WeFocus, the Usage tab shows the same numbers by day, week or month, with pickups and notifications.
+If Screen Time is off, turn it on and wait a few days for a real average. In WeFocus, the Usage tab shows the same numbers for today and yesterday, including pickups and notifications. Pro adds older days and weekly and monthly reports.
 
 ## Reference table: daily screen time per year
 

@@ -14,7 +14,7 @@
 
 ## Key facts
 - Name: WeFocus (App Store name “WeFocus: App & Website Blocker”; in German “WeFocus: Apps sperren & Fokus”)
-- Version: 2.2.0 (rebuilt from scratch in Swift and SwiftUI, released December 2026)
+- Version: 2.3.0
 - What it is: an app and website blocker for iPhone and iPad that uses Apple’s Screen Time (Family Controls) API
 - Platforms: iPhone and iPad, iOS 17 or later; 10 languages (English, German, Spanish, French, Portuguese, Italian, Arabic, Japanese, Korean, Simplified Chinese). Not on Mac, Apple Watch or the web
 - Developer: Mohamed Elatabany, independent iOS developer
@@ -24,7 +24,8 @@
 - Ending early: chosen in advance: any time, after a 60-second wait, after a minute of breathing, after typing a sentence, after three sums, after holding for ten seconds, after writing why, or not at all (free: two of these; Pro: all eight)
 - Modes: save apps, length, break and ending rule as a mode such as Study, Deep work or Evening and start it with one tap (3 free, up to 20 with Pro)
 - Rules: weekly schedules with a 24-hour draggable Bedtime dial and Work hours templates, plus shared daily limits across multiple apps that hold until midnight (1 each free, up to 12 with Pro)
-- Usage and history: Screen Time by day, week or month (total, daily average, pickups, notifications, most-used apps and categories); finished blocks against a daily focus goal (last 7 days free, full history with Pro)
+- Daily Passes: Optional. Use up to three passes a day for free to end a session early or ease a rule. Strict blocking still applies. Pro lets you choose an allowance for each day of the week.
+- Usage and history: Free Usage reports cover today and yesterday. Pro includes older days, weeks and months. History shows seven days of finished sessions for free and all sessions with Pro.
 - Library: 42 short essays on attention, deep work, dopamine, habits and sleep, about five minutes each
 - Privacy: no account and no sign-in; no ads; app selections are stored as Screen Time tokens on the device and usage reports are processed on the device; purchases handled by Apple and RevenueCat
 - Price model: free to download with a free tier; WeFocus Pro is a monthly or yearly subscription or a one-time purchase (prices shown in the app)
@@ -73,7 +74,7 @@ WeFocus’s signature feature is the planned break: before starting a focus bloc
 Yes. WeFocus supports iOS 17 and later, including iOS 27 (where Apple renamed Downtime to Screen Time Schedule and App Limits to Time Allowances).
 
 ### Is WeFocus free or does it require a subscription?
-WeFocus is free to download with a real free tier: unlimited timed focus blocks for apps, categories, and websites, 1 planned break per block, 2 ending-early rules, 3 saved modes, 1 schedule, 1 daily limit, Usage stats, the 42-essay Library, and 7 days of History. Optional WeFocus Pro is available as a monthly subscription, a yearly subscription, or a one-time purchase.
+WeFocus is free to download with a real free tier: unlimited timed focus blocks for apps, categories, and websites, 1 planned break per block, 2 ending-early rules, 3 saved modes, 1 schedule, 1 daily limit, up to 3 Daily Passes per day, Usage for today and yesterday, the 42-essay Library, and 7 days of History. Optional WeFocus Pro is available as a monthly subscription, a yearly subscription, or a one-time purchase.
 
 ### Does WeFocus collect personal data or see which apps I block?
 No. WeFocus requires no account and has no ads. App selections are stored on-device as anonymous Apple Screen Time tokens (WeFocus cannot read the names of selected apps), and usage reports are processed on-device.

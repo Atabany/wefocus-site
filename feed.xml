@@ -5,14 +5,42 @@
   <link href="https://wefocusapp.com/feed.xml" rel="self"/>
   <link href="https://wefocusapp.com/"/>
   <id>https://wefocusapp.com/</id>
-  <updated>2026-12-14T09:00:00Z</updated>
+  <updated>2026-12-21T09:00:00Z</updated>
   <author><name>Mohamed Elatabany</name><uri>https://wefocusapp.com/about.html</uri></author>
+  <entry>
+    <title>Screen Time Calculator: Your Phone Hours per Year</title>
+    <link href="https://wefocusapp.com/tools/screen-time-calculator.html"/>
+    <id>https://wefocusapp.com/tools/screen-time-calculator.html</id>
+    <updated>2026-12-21T09:00:00Z</updated>
+    <summary>Enter your daily screen time and see it per week, month, year and lifetime, as a share of your waking hours, and what cutting 30 or 60 minutes gives back.</summary>
+  </entry>
   <entry>
     <title>iPhone Screen Time Report: Pickups, Averages &amp; Trends</title>
     <link href="https://wefocusapp.com/guides/screen-time-weekly-report-guide.html"/>
     <id>https://wefocusapp.com/guides/screen-time-weekly-report-guide.html</id>
-    <updated>2026-12-14T09:00:00Z</updated>
+    <updated>2026-12-21T09:00:00Z</updated>
     <summary>How to read your iPhone Screen Time weekly report (iOS 27 &amp; iOS 26) — daily averages, pickups, notifications, and how to turn those numbers into limits.</summary>
+  </entry>
+  <entry>
+    <title>ScreenZen Alternative for iPhone: Timed Blocks &amp; Breaks</title>
+    <link href="https://wefocusapp.com/compare/screenzen-alternative.html"/>
+    <id>https://wefocusapp.com/compare/screenzen-alternative.html</id>
+    <updated>2026-12-21T09:00:00Z</updated>
+    <summary>Comparing ScreenZen and WeFocus on iPhone: open-count delays vs timed focus blocks, planned breaks, shared daily limits, and strict mode.</summary>
+  </entry>
+  <entry>
+    <title>Best Free App Blocker for iPhone (2026 Comparison)</title>
+    <link href="https://wefocusapp.com/compare/best-free-app-blocker-iphone.html"/>
+    <id>https://wefocusapp.com/compare/best-free-app-blocker-iphone.html</id>
+    <updated>2026-12-21T09:00:00Z</updated>
+    <summary>What is actually free in Apple Screen Time, ScreenZen, WeFocus, Opal, one sec, and Refocus — exact free limits without surprises.</summary>
+  </entry>
+  <entry>
+    <title>AppBlock Alternative for iPhone: Planned Breaks &amp; Privacy</title>
+    <link href="https://wefocusapp.com/compare/appblock-alternative.html"/>
+    <id>https://wefocusapp.com/compare/appblock-alternative.html</id>
+    <updated>2026-12-21T09:00:00Z</updated>
+    <summary>Looking for an AppBlock alternative on iPhone? Compare AppBlock and WeFocus on planned breaks, strict mode, privacy, no account, and one-time Pro pricing.</summary>
   </entry>
   <entry>
     <title>Focus Together on iPhone: Study With Friends, No Account</title>
@@ -64,13 +92,6 @@
     <summary>Auf der Suche nach einer Opal-Alternative fürs iPhone? Vergleiche Opal und WeFocus bei geplanten Kurzpausen, Datenschutz ohne Konto und Einmalkauf.</summary>
   </entry>
   <entry>
-    <title>ScreenZen Alternative for iPhone: Timed Blocks &amp; Breaks</title>
-    <link href="https://wefocusapp.com/compare/screenzen-alternative.html"/>
-    <id>https://wefocusapp.com/compare/screenzen-alternative.html</id>
-    <updated>2026-12-14T09:00:00Z</updated>
-    <summary>Comparing ScreenZen and WeFocus on iPhone: open-count delays vs timed focus blocks, planned breaks, shared daily limits, and strict mode.</summary>
-  </entry>
-  <entry>
     <title>Jomo Alternative for iPhone: Calm Blocker, No Account</title>
     <link href="https://wefocusapp.com/compare/jomo-alternative.html"/>
     <id>https://wefocusapp.com/compare/jomo-alternative.html</id>
@@ -97,13 +118,6 @@
     <id>https://wefocusapp.com/compare/best-body-doubling-apps-iphone.html</id>
     <updated>2026-12-14T09:00:00Z</updated>
     <summary>Compare the best iPhone body doubling and study-with-friends apps: WeFocus, Focusmate, Dubbii, Forest, Flora and YPT — camera, privacy, and app blocking.</summary>
-  </entry>
-  <entry>
-    <title>Screen Time Calculator: Your Phone Hours per Year</title>
-    <link href="https://wefocusapp.com/tools/screen-time-calculator.html"/>
-    <id>https://wefocusapp.com/tools/screen-time-calculator.html</id>
-    <updated>2026-12-13T09:00:00Z</updated>
-    <summary>Enter your daily screen time and see it per week, month, year and lifetime, as a share of your waking hours, and what cutting 30 or 60 minutes gives back.</summary>
   </entry>
   <entry>
     <title>Focus Session Planner: Plan Breaks Before You Start</title>
@@ -288,25 +302,11 @@
     <summary>Looking for a Brick alternative on iPhone without buying or carrying an NFC puck? Compare Brick and WeFocus honestly — strictness, schedules and breaks.</summary>
   </entry>
   <entry>
-    <title>Best Free App Blocker for iPhone (2026 Comparison)</title>
-    <link href="https://wefocusapp.com/compare/best-free-app-blocker-iphone.html"/>
-    <id>https://wefocusapp.com/compare/best-free-app-blocker-iphone.html</id>
-    <updated>2026-12-13T09:00:00Z</updated>
-    <summary>What is actually free in Apple Screen Time, ScreenZen, WeFocus, Opal, one sec, and Refocus — exact free limits without surprises.</summary>
-  </entry>
-  <entry>
     <title>Best App Blockers for iPhone (2026): An Honest Guide</title>
     <link href="https://wefocusapp.com/compare/best-app-blockers-iphone.html"/>
     <id>https://wefocusapp.com/compare/best-app-blockers-iphone.html</id>
     <updated>2026-12-13T09:00:00Z</updated>
     <summary>The main iPhone app blockers compared by how they block, what’s free and who each suits — Opal, one sec, ScreenZen, Brick, Freedom and WeFocus.</summary>
-  </entry>
-  <entry>
-    <title>AppBlock Alternative for iPhone: Planned Breaks &amp; Privacy</title>
-    <link href="https://wefocusapp.com/compare/appblock-alternative.html"/>
-    <id>https://wefocusapp.com/compare/appblock-alternative.html</id>
-    <updated>2026-12-13T09:00:00Z</updated>
-    <summary>Looking for an AppBlock alternative on iPhone? Compare AppBlock and WeFocus on planned breaks, strict mode, privacy, no account, and one-time Pro pricing.</summary>
   </entry>
   <entry>
     <title>How to Block YouTube on iPhone (App, Safari, Shorts)</title>
