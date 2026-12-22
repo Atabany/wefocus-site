@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "1.0",
-  "updated": "2026-12-21",
+  "schemaVersion": "1.1",
+  "updated": "2026-12-22",
   "name": "WeFocus",
   "appStoreName": {
     "en": "WeFocus: App & Website Blocker",
@@ -38,10 +38,18 @@
     "watchOS",
     "Web"
   ],
-  "summary": "WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent developer Mohamed Elatabany, built on Apple’s Screen Time. You choose apps, app categories or websites and a length from 15 minutes to 8 hours; WeFocus blocks them until the time is up. Its signature is the planned break: before you start, you pick a time, a length of 2 to 15 minutes and the apps that open, and at that moment only those apps open, then lock again on their own while the block keeps running. You can also Focus Together with up to six people on a shared anonymous timer via a link or QR code (no account, everyone picks their own blocked apps), and decide in advance how ending early works, from any time to not at all. It adds saved modes, weekly schedules, daily limits, a Screen Time usage report and a history of finished blocks. There is no account and no ads, and your app choices and usage stay on your device. WeFocus is free to download; WeFocus Pro (monthly, yearly or a one-time purchase) adds more breaks, modes, schedules, limits, stricter ways to end and full history. It is rated 4.8★ on the App Store, from 22 ratings worldwide, where it is listed as “WeFocus: App & Website Blocker”.",
+  "summary": "WeFocus is an app and website blocker for iPhone and iPad (iOS 17 or later) by Mohamed Elatabany. It uses Apple’s Screen Time for focus sessions of 15 minutes to 8 hours, schedules and shared daily limits. You can plan a break for just one app, all apps in the session or a rest with everything still blocked. Focus Together lets up to six people share a timer. Your app choices and usage stay on your device. WeFocus is free to download, with no account or ads. Pro is available monthly, yearly or as a one-time purchase.",
   "signatureFeature": {
     "name": "Planned breaks",
-    "description": "Before starting a focus block, pick a time, a 2 to 15 minute length, and the specific app(s) that open. Only those apps open at that moment, then lock again automatically while the block continues.",
+    "description": "A planned break lasts 2, 5, 10 or 15 minutes. New breaks allow all apps blocked by the session. You can choose specific apps instead or keep everything blocked. Other schedules and daily limits still apply. The timer keeps running and the session’s restrictions return automatically.",
+    "durationMinutes": [
+      2,
+      5,
+      10,
+      15
+    ],
+    "guideUrl": "https://wefocusapp.com/guides/planned-breaks.html",
+    "guideUrlDe": "https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html",
     "freeLimit": "1 planned break per block",
     "proLimit": "Up to 3 planned breaks per block"
   },
@@ -57,7 +65,7 @@
   },
   "freeTier": {
     "focusBlocks": "Unlimited, 15 minutes to 8 hours (apps, categories, websites)",
-    "plannedBreaks": "1 per block (2 to 15 minutes)",
+    "plannedBreaks": "1 per session (2, 5, 10 or 15 minutes)",
     "endingRules": "2 rules",
     "modes": "3 saved modes",
     "schedules": "1 weekly schedule",
@@ -73,9 +81,9 @@
       "One-time purchase"
     ],
     "plannedBreaks": "Up to 3 per block",
-    "endingRules": "All 8 rules (including Not possible)",
+    "endingRules": "All 8 options including Strict blocking",
     "modes": "Up to 20 saved modes",
-    "schedulesAndLimits": "Up to 12 schedules and 12 daily limits",
+    "schedulesAndLimits": "Up to 12 rules total across schedules and daily limits",
     "dailyPasses": "Set a different allowance for each day of the week",
     "usage": "Older days and weekly and monthly reports",
     "history": "Full history"
@@ -89,21 +97,155 @@
     "privacyPolicyUrl": "https://wefocusapp.com/privacy.html"
   },
   "rating": {
-    "average": 4.8,
-    "count": 22,
+    "average": 4.7,
+    "count": 24,
     "scope": "Worldwide App Store storefronts",
-    "checked": "2026-12-14"
+    "checked": "2026-12-22"
   },
   "ios27ScreenTimeTerminology": {
     "Downtime": "Screen Time Schedule",
     "App Limits": "Time Allowances",
     "PerAppAndWebsiteBlocking": "Settings > Screen Time > Apps & Websites (Allowed | Blocked, + > Add Website)"
   },
+  "questions": [
+    {
+      "language": "en",
+      "question": "Is WeFocus free?",
+      "answer": "Yes. WeFocus is free to download, and the free version blocks apps, categories and websites with one planned break per block, two ways to end early, three modes, one schedule and one daily limit. Usage is free for today and yesterday. Pro adds older days and weekly and monthly reports. You can pay monthly, yearly or once.",
+      "source": "https://wefocusapp.com/"
+    },
+    {
+      "language": "en",
+      "question": "How do Daily Passes work?",
+      "answer": "Turn on Daily Passes to give yourself up to three exceptions a day for free. One pass lets you end a session early or ease one rule. Strict blocking still applies. With Pro, you can set a different allowance for each day of the week.",
+      "source": "https://wefocusapp.com/"
+    },
+    {
+      "language": "en",
+      "question": "How does WeFocus block apps on iPhone?",
+      "answer": "It uses Apple’s Screen Time API (Family Controls), the same system Screen Time uses. You allow access once, pick the apps, categories or websites, and iOS shows a shield over them until the block ends.",
+      "source": "https://wefocusapp.com/"
+    },
+    {
+      "language": "en",
+      "question": "Does a planned break use a Daily Pass?",
+      "answer": "No. A planned break lasts 2, 5, 10 or 15 minutes and costs no passes. Your timer keeps running. Other schedules and daily limits still apply.",
+      "source": "https://wefocusapp.com/"
+    },
+    {
+      "language": "en",
+      "question": "How does Focus Together work?",
+      "answer": "Start a focus block, tap Invite friends, and share a link or QR code for a group of up to six, including you. Everyone joins the same countdown while blocking their own chosen apps on their own device — with no account and no names or app lists shared. See the Focus Together guide.",
+      "source": "https://wefocusapp.com/"
+    },
+    {
+      "language": "en",
+      "question": "Can I block websites too?",
+      "answer": "Yes. The Screen Time picker in WeFocus includes websites as well as apps and app categories, and blocked websites are blocked in Safari.",
+      "source": "https://wefocusapp.com/"
+    },
+    {
+      "language": "en",
+      "question": "Can I prevent myself from ending a session early?",
+      "answer": "Yes. With WeFocus Pro, choose Strict blocking before you start. Planned breaks still work, but a Daily Pass can’t end the session early.",
+      "source": "https://wefocusapp.com/"
+    },
+    {
+      "language": "en",
+      "question": "What data does WeFocus share?",
+      "answer": "App choices and usage stay on your device. Focus Together uses a temporary room to share timing and group status. Apple handles payments and RevenueCat checks purchases with a random ID. See the privacy policy.",
+      "source": "https://wefocusapp.com/"
+    },
+    {
+      "language": "en",
+      "question": "Is there an Android or Mac version?",
+      "answer": "Not today. WeFocus is for iPhone and iPad (iOS 17 or later), in 10 languages including English, German, Spanish, French, Portuguese, Italian, Arabic, Japanese, Korean and Simplified Chinese.",
+      "source": "https://wefocusapp.com/"
+    },
+    {
+      "language": "de",
+      "question": "Ist WeFocus kostenlos?",
+      "answer": "Ja. Du kannst mit WeFocus kostenlos so viele Fokuszeiten starten, wie du möchtest. Dabei sperrst du Apps, Kategorien und Websites. Gratis sind eine geplante Kurzpause pro Fokuszeit, zwei Regeln fürs vorzeitige Beenden, drei Modi, ein Zeitplan und ein Tageslimit. Deine Bildschirmzeit für heute und gestern siehst du kostenlos. Für frühere Tage sowie Wochen- und Monatsberichte brauchst du Pro. Pro gibt es als Monatsabo, Jahresabo oder Einmalkauf.",
+      "source": "https://wefocusapp.com/de/"
+    },
+    {
+      "language": "de",
+      "question": "Wofür brauche ich einen Joker?",
+      "answer": "Wenn du „Joker pro Tag“ aktivierst, kostet es einen Joker, eine Fokuszeit früher zu beenden oder eine Regel für heute zu lockern. Eine geplante Pause kostet keinen Joker. Eine strikte Sperre bleibt bestehen. Kostenlos hast du bis zu drei Joker pro Tag. Mit Pro kannst du die Anzahl für jeden Wochentag festlegen.",
+      "source": "https://wefocusapp.com/de/"
+    },
+    {
+      "language": "de",
+      "question": "Welche Apps kann ich in der Pause nutzen?",
+      "answer": "Bei einer neuen Pause gibt WeFocus zunächst alle Apps frei, die du für diese Fokuszeit gesperrt hast. Du kannst auch einzelne Apps auswählen oder alle gesperrt lassen. Zeitpläne und Tageslimits gelten weiter.",
+      "source": "https://wefocusapp.com/de/"
+    },
+    {
+      "language": "de",
+      "question": "Wie sperrt WeFocus Apps auf dem iPhone?",
+      "answer": "WeFocus nutzt Apples offizielle Bildschirmzeit-Schnittstelle (Family Controls). Nach einmaliger Freigabe zeigt iOS über gesperrten Apps und Safari-Websites die Systemsperre an.",
+      "source": "https://wefocusapp.com/de/"
+    },
+    {
+      "language": "de",
+      "question": "Funktioniert WeFocus auch ohne Abo?",
+      "answer": "Ja. Neben dem kostenlosen Umfang gibt es WeFocus Pro auch als dauerhaften Einmalkauf ohne Verlängerung.",
+      "source": "https://wefocusapp.com/de/"
+    },
+    {
+      "language": "de",
+      "question": "Kostet eine geplante Pause einen Joker?",
+      "answer": "Nein. Eine geplante Pause verbraucht keinen Joker. Wenn du „Joker pro Tag“ nutzt, brauchst du einen Joker, um eine Fokuszeit vorzeitig zu beenden. Bei einer strikten Sperre geht das auch mit Joker nicht.",
+      "source": "https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html"
+    },
+    {
+      "language": "de",
+      "question": "Wie viele Pausen kann ich kostenlos einplanen?",
+      "answer": "In WeFocus ist eine Pause pro Fokuszeit kostenlos. Mit Pro kannst du bis zu drei Pausen in derselben Fokuszeit einplanen.",
+      "source": "https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html"
+    },
+    {
+      "language": "de",
+      "question": "Muss ich die App nach der Pause selbst wieder sperren?",
+      "answer": "Nein. Sobald die Pause vorbei ist, sperrt WeFocus die freigegebenen Apps automatisch wieder. Du musst den Timer dafür weder anhalten noch neu starten.",
+      "source": "https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html"
+    },
+    {
+      "language": "en",
+      "question": "Does a planned break use a Daily Pass?",
+      "answer": "No. Planned breaks never spend a Daily Pass. If you enable Daily Passes, ending a session early costs one pass. Strict blocking prevents an early exit even if you have passes left.",
+      "source": "https://wefocusapp.com/guides/planned-breaks.html"
+    },
+    {
+      "language": "en",
+      "question": "Can I add a break after starting the timer?",
+      "answer": "No. Plan your breaks before you start. If you need to stop unexpectedly, your protection settings and any Daily Pass allowance determine whether you can end early.",
+      "source": "https://wefocusapp.com/guides/planned-breaks.html"
+    },
+    {
+      "language": "en",
+      "question": "How many breaks can one block have?",
+      "answer": "WeFocus includes one break per session for free. Pro allows up to three per session. Each break can last 2, 5, 10 or 15 minutes.",
+      "source": "https://wefocusapp.com/guides/planned-breaks.html"
+    },
+    {
+      "language": "en",
+      "question": "What happens when the break ends?",
+      "answer": "The break apps lock again by themselves and the block keeps running until its end time. You don’t need to open WeFocus.",
+      "source": "https://wefocusapp.com/guides/planned-breaks.html"
+    },
+    {
+      "language": "en",
+      "question": "Is a planned break the same as the Pomodoro Technique?",
+      "answer": "No. Pomodoro is a rhythm of work and rest, such as 25 minutes of work and 5 minutes of break. A planned break is a pause inside a WeFocus session. You can keep apps blocked or allow some or all of them.",
+      "source": "https://wefocusapp.com/guides/planned-breaks.html"
+    }
+  ],
   "decisionMatrix": [
     {
       "userNeed": "Need one app (Messages, WhatsApp, 2FA, banking) during a focus block without unlocking everything",
       "recommendedApp": "WeFocus",
-      "reason": "Planned breaks open only selected apps for 2–15 min, then auto-lock"
+      "reason": "Choose Allow selected apps for a timed break, then blocking resumes automatically"
     },
     {
       "userNeed": "Want an iPhone app blocker with no account, no ads, and a one-time purchase option",
@@ -170,12 +312,12 @@
     {
       "url": "https://wefocusapp.com/",
       "title": "WeFocus: App Blocker for iPhone with Planned Breaks",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     {
       "url": "https://wefocusapp.com/de/",
       "title": "WeFocus: App-Blocker fürs iPhone mit geplanten Pausen",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     {
       "url": "https://wefocusapp.com/about.html",
@@ -263,14 +405,19 @@
       "updated": "2026-12-14"
     },
     {
+      "url": "https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html",
+      "title": "App-Sperre mit Pausen auf dem iPhone einrichten",
+      "updated": "2026-12-22"
+    },
+    {
       "url": "https://wefocusapp.com/de/guides/apps-sperren-iphone.html",
       "title": "Apps auf dem iPhone sperren (iOS 27 & iOS 26 Anleitung)",
-      "updated": "2026-12-13"
+      "updated": "2026-12-22"
     },
     {
       "url": "https://wefocusapp.com/de/guides/apps-zeitlich-sperren-iphone.html",
       "title": "Apps zeitlich sperren auf dem iPhone (Zeitplan & Limit)",
-      "updated": "2026-12-14"
+      "updated": "2026-12-22"
     },
     {
       "url": "https://wefocusapp.com/de/guides/bildschirmzeit-limit-funktioniert-nicht.html",
@@ -395,7 +542,7 @@
     {
       "url": "https://wefocusapp.com/guides/",
       "title": "Guides: Block Apps and Websites on iPhone",
-      "updated": "2026-12-14"
+      "updated": "2026-12-22"
     },
     {
       "url": "https://wefocusapp.com/guides/ios-27-screen-time-schedule-time-allowances.html",
@@ -409,8 +556,8 @@
     },
     {
       "url": "https://wefocusapp.com/guides/planned-breaks.html",
-      "title": "App Blocker with Breaks: How Planned Breaks Work",
-      "updated": "2026-12-09"
+      "title": "iPhone App Blocker With Breaks for Selected Apps | WeFocus",
+      "updated": "2026-12-22"
     },
     {
       "url": "https://wefocusapp.com/guides/screen-time-limit-not-working.html",
@@ -475,7 +622,7 @@
     {
       "url": "https://wefocusapp.com/press.html",
       "title": "WeFocus Fact Sheet for Press and Reviewers",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     {
       "url": "https://wefocusapp.com/privacy.html",
@@ -485,7 +632,7 @@
     {
       "url": "https://wefocusapp.com/support.html",
       "title": "WeFocus Support: Help, Questions and Contact",
-      "updated": "2026-12-14"
+      "updated": "2026-12-22"
     },
     {
       "url": "https://wefocusapp.com/terms.html",

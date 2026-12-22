@@ -5,8 +5,36 @@
   <link href="https://wefocusapp.com/feed.xml" rel="self"/>
   <link href="https://wefocusapp.com/"/>
   <id>https://wefocusapp.com/</id>
-  <updated>2026-12-21T09:00:00Z</updated>
+  <updated>2026-12-22T09:00:00Z</updated>
   <author><name>Mohamed Elatabany</name><uri>https://wefocusapp.com/about.html</uri></author>
+  <entry>
+    <title>iPhone App Blocker With Breaks for Selected Apps | WeFocus</title>
+    <link href="https://wefocusapp.com/guides/planned-breaks.html"/>
+    <id>https://wefocusapp.com/guides/planned-breaks.html</id>
+    <updated>2026-12-22T09:00:00Z</updated>
+    <summary>Check Messages for five minutes while Instagram stays blocked. See how to plan an iPhone focus break, choose which apps open and have them lock again.</summary>
+  </entry>
+  <entry>
+    <title>Apps zeitlich sperren auf dem iPhone (Zeitplan &amp; Limit)</title>
+    <link href="https://wefocusapp.com/de/guides/apps-zeitlich-sperren-iphone.html"/>
+    <id>https://wefocusapp.com/de/guides/apps-zeitlich-sperren-iphone.html</id>
+    <updated>2026-12-22T09:00:00Z</updated>
+    <summary>Apps auf dem iPhone zu festen Uhrzeiten sperren — für Arbeit, Lernen oder Schlafenszeit unter iOS 27 &amp; iOS 26 mit Bildschirmzeit und WeFocus.</summary>
+  </entry>
+  <entry>
+    <title>Apps auf dem iPhone sperren (iOS 27 &amp; iOS 26 Anleitung)</title>
+    <link href="https://wefocusapp.com/de/guides/apps-sperren-iphone.html"/>
+    <id>https://wefocusapp.com/de/guides/apps-sperren-iphone.html</id>
+    <updated>2026-12-22T09:00:00Z</updated>
+    <summary>So sperrst du ablenkende Apps auf dem iPhone kostenlos mit Bildschirmzeit (Bildschirmzeitplan &amp; Nutzungszeiten unter iOS 27) oder zeitlich mit WeFocus.</summary>
+  </entry>
+  <entry>
+    <title>App-Sperre mit Pausen auf dem iPhone einrichten</title>
+    <link href="https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html"/>
+    <id>https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html</id>
+    <updated>2026-12-22T09:00:00Z</updated>
+    <summary>WhatsApp kurz öffnen, während Instagram gesperrt bleibt? So planst du in WeFocus eine Pause für einzelne Apps und lässt sie danach wieder sperren.</summary>
+  </entry>
   <entry>
     <title>Screen Time Calculator: Your Phone Hours per Year</title>
     <link href="https://wefocusapp.com/tools/screen-time-calculator.html"/>
@@ -76,13 +104,6 @@
     <id>https://wefocusapp.com/de/guides/body-doubling-adhs-iphone.html</id>
     <updated>2026-12-14T09:00:00Z</updated>
     <summary>Stilles Body Doubling auf dem iPhone bei ADHS und zum Lernen — gemeinsamer Fokus-Timer ohne Kamera und Konto, mit echter Bildschirmzeit-App-Sperre.</summary>
-  </entry>
-  <entry>
-    <title>Apps zeitlich sperren auf dem iPhone (Zeitplan &amp; Limit)</title>
-    <link href="https://wefocusapp.com/de/guides/apps-zeitlich-sperren-iphone.html"/>
-    <id>https://wefocusapp.com/de/guides/apps-zeitlich-sperren-iphone.html</id>
-    <updated>2026-12-14T09:00:00Z</updated>
-    <summary>Apps auf dem iPhone zu festen Uhrzeiten sperren — für Arbeit, Lernen oder Schlafenszeit unter iOS 27 &amp; iOS 26 mit Bildschirmzeit und WeFocus.</summary>
   </entry>
   <entry>
     <title>Opal Alternative fürs iPhone: Geplante Pausen &amp; Einmalkauf</title>
@@ -267,13 +288,6 @@
     <summary>iPhone Bildschirmzeit-Limit greift nicht oder lässt sich zu leicht ignorieren? Die 7 häufigsten Ursachen unter iOS 27 &amp; iOS 26 und wie du sie löst.</summary>
   </entry>
   <entry>
-    <title>Apps auf dem iPhone sperren (iOS 27 &amp; iOS 26 Anleitung)</title>
-    <link href="https://wefocusapp.com/de/guides/apps-sperren-iphone.html"/>
-    <id>https://wefocusapp.com/de/guides/apps-sperren-iphone.html</id>
-    <updated>2026-12-13T09:00:00Z</updated>
-    <summary>So sperrst du ablenkende Apps auf dem iPhone kostenlos mit Bildschirmzeit (Bildschirmzeitplan &amp; Nutzungszeiten unter iOS 27) oder zeitlich mit WeFocus.</summary>
-  </entry>
-  <entry>
     <title>Die besten App-Blocker fürs iPhone (2026 Vergleich)</title>
     <link href="https://wefocusapp.com/de/compare/beste-app-blocker-iphone.html"/>
     <id>https://wefocusapp.com/de/compare/beste-app-blocker-iphone.html</id>
@@ -342,13 +356,6 @@
     <id>https://wefocusapp.com/guides/screen-time-limit-not-working.html</id>
     <updated>2026-12-09T09:00:00Z</updated>
     <summary>Why an iPhone Screen Time limit doesn’t block an app, is too easy to ignore or doesn’t reset at midnight, with checks for iOS 27 and iOS 26.</summary>
-  </entry>
-  <entry>
-    <title>App Blocker with Breaks: How Planned Breaks Work</title>
-    <link href="https://wefocusapp.com/guides/planned-breaks.html"/>
-    <id>https://wefocusapp.com/guides/planned-breaks.html</id>
-    <updated>2026-12-09T09:00:00Z</updated>
-    <summary>A planned break opens one or two apps for a few minutes in the middle of a long block, then locks them again. When to plan one, how long, and which apps.</summary>
   </entry>
   <entry>
     <title>Where Did Downtime Go in iOS 27? Screen Time Explained</title>

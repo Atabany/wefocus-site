@@ -82,7 +82,7 @@ h3 { font-size: 1.2rem; margin: 1.5em 0 .4em; }
   .app-bar-icon { border-radius: 10px; }
   .app-bar-text { margin: 0; line-height: 1.25; min-width: 0; }
   .app-bar-text strong { display: block; font-size: .98rem; }
-  .app-bar-text > span { display: block; font-size: .8rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .app-bar-text > span { display: block; font-size: .8rem; color: var(--muted); text-wrap: balance; }
   .app-bar-text .stars { display: inline; font-size: .78rem; letter-spacing: 0; }
 }
 @media (max-width: 389px) { .app-bar-free { display: none; } }
