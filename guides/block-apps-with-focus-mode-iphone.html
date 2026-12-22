@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Block Apps When iPhone Focus Turns On With Shortcuts</title>
+<meta name="description" content="Start a timed app block when Work Focus turns on. Set up a Shortcuts automation, test it with one app and learn what happens when you turn Focus off.">
+<link rel="canonical" href="https://wefocusapp.com/guides/block-apps-with-focus-mode-iphone.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6748588045">
+<meta name="theme-color" content="#F1EDE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E0E0D" media="(prefers-color-scheme: dark)">
+<meta name="author" content="Mohamed Elatabany">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="WeFocus">
+<meta property="og:title" content="Block Apps When iPhone Focus Turns On With Shortcuts">
+<meta property="og:description" content="Start a timed app block when Work Focus turns on. Set up a Shortcuts automation, test it with one app and learn what happens when you turn Focus off.">
+<meta property="og:url" content="https://wefocusapp.com/guides/block-apps-with-focus-mode-iphone.html">
+<meta property="og:image" content="https://wefocusapp.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="WeFocus: the focus ring with a planned break, beside the app icon">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Block Apps When iPhone Focus Turns On With Shortcuts">
+<meta name="twitter:description" content="Start a timed app block when Work Focus turns on. Set up a Shortcuts automation, test it with one app and learn what happens when you turn Focus off.">
+<meta name="twitter:image" content="https://wefocusapp.com/assets/og.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" type="text/plain" title="WeFocus LLM summary" href="https://wefocusapp.com/llms.txt">
+<link rel="alternate" type="application/json" title="WeFocus verified facts" href="https://wefocusapp.com/facts.json">
+<link rel="alternate" type="application/atom+xml" title="WeFocus guides and tools" href="https://wefocusapp.com/feed.xml">
+<link rel="stylesheet" href="../assets/style.css?v=7">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://wefocusapp.com/about.html#author",
+   "name": "Mohamed Elatabany",
+   "url": "https://wefocusapp.com/about.html",
+   "jobTitle": "Independent iOS developer",
+   "knowsAbout": [
+    "iOS development",
+    "Apple Screen Time API",
+    "Family Controls",
+    "Digital wellbeing"
+   ],
+   "sameAs": [
+    "https://github.com/Atabany"
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "How to block apps when you turn on Work Focus",
+   "description": "Start a timed app block when Work Focus turns on. Set up a Shortcuts automation, test it with one app and learn what happens when you turn Focus off.",
+   "url": "https://wefocusapp.com/guides/block-apps-with-focus-mode-iphone.html",
+   "image": "https://wefocusapp.com/assets/og.png",
+   "datePublished": "2026-12-23",
+   "dateModified": "2026-12-23",
+   "inLanguage": "en",
+   "author": {
+    "@id": "https://wefocusapp.com/about.html#author"
+   },
+   "publisher": {
+    "@id": "https://wefocusapp.com/about.html#author"
+   },
+   "mainEntityOfPage": "https://wefocusapp.com/guides/block-apps-with-focus-mode-iphone.html",
+   "about": {
+    "@type": "Thing",
+    "name": "Blocking distracting apps on iPhone"
+   },
+   "mentions": {
+    "@id": "https://wefocusapp.com/#app"
+   },
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     "h1",
+     ".answer"
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "url": "https://wefocusapp.com/guides/block-apps-with-focus-mode-iphone.html",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does switching off Work Focus end a WeFocus session?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. A shortcut that starts a timer leaves it running for the selected duration. The early ending rules you chose in WeFocus still apply."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if a WeFocus timer is already running when the automation fires?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "WeFocus keeps the current session and its finish time. The start action won’t restart the timer or stack a second session on top."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I start a specific set of blocked apps from Shortcuts?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Save the plan as a mode in WeFocus, then choose that mode in the Start Focus Mode action. Start Focus uses your current plan instead."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://wefocusapp.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://wefocusapp.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to block apps when you turn on Work Focus",
+     "item": "https://wefocusapp.com/guides/block-apps-with-focus-mode-iphone.html"
+    }
+   ]
+  }
+ ]
+}</script>
+<script src="../assets/app-bar.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="../"><img src="../assets/icon-96.png" width="32" height="32" alt=""><span>WeFocus</span></a>
+    <nav class="main-nav" aria-label="Main"><a href="../guides/">Guides</a><a href="../library/">Library</a><a href="../tools/">Tools</a><a href="../compare/">Compare</a><a href="../about.html">About</a></nav>
+    <a class="lang-switch" href="../de/" hreflang="de" lang="de">DE</a>
+    <details class="nav-menu"><summary>Menu</summary><nav aria-label="Menu"><a href="../guides/">Guides</a><a href="../library/">Library</a><a href="../tools/">Tools</a><a href="../compare/">Compare</a><a href="../about.html">About</a><a href="../press.html">Fact sheet</a><a href="../support.html">Support</a><a href="../de/" hreflang="de" lang="de">Deutsch</a></nav></details>
+    <a class="badge-link header-badge" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-g-block-apps-with-focus-mode-iphone&amp;mt=8"><img src="../assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
+  </div>
+</header>
+<main id="main" class="wrap article">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a> <span aria-hidden="true">/</span> <a href="../guides/">Guides</a> <span aria-hidden="true">/</span> <span aria-current="page">How to block apps when you turn on Work Focus</span></nav>
+  <article>
+    <h1>How to block apps when you turn on Work Focus</h1>
+    <p class="lead">You turn on Work Focus, the notifications go quiet, and a minute later you open Instagram out of habit. You can make that same switch start a timed app block.</p>
+    <p class="byline">By <a href="../about.html" rel="author">Mohamed Elatabany</a>, maker of WeFocus · Updated <time datetime="2026-12-23">December 2026</time></p>
+    <nav class="toc" aria-label="On this page"><p class="toc-title">On this page</p><ol><li><a href="#do-you-need-an-automation">Do you need an automation?</a></li><li><a href="#first-try-a-15-minute-block-with-one-app">First, try a 15-minute block with one app</a></li><li><a href="#connect-the-shortcut-to-work-focus">Connect the shortcut to Work Focus</a></li><li><a href="#which-shortcuts-action-should-i-choose">Which Shortcuts action should I choose?</a></li><li><a href="#what-if-i-finish-work-early">What if I finish work early?</a></li><li><a href="#why-did-the-shortcut-open-wefocus-without-blocking-anything">Why did the shortcut open WeFocus without blocking anything?</a></li><li><a href="#questions">Questions</a></li><li><a href="#sources">Sources</a></li></ol></nav>
+    <div class="answer"><p>In <strong>Shortcuts → Automation</strong>, choose your Work Focus and select <strong>When Turning On</strong>. Add the <strong>Start Focus</strong> action from WeFocus and choose a duration. Apple Focus handles interruptions. WeFocus uses Screen Time to block the apps you chose for that many minutes.</p></div>
+
+<h2 id="do-you-need-an-automation">Do you need an automation?</h2>
+<p>If you want calls from your team to come through while social notifications stay quiet, Apple’s own <strong>Settings → Focus → Work</strong> may be enough. You can also pick a Home Screen page with just your work apps. The other apps are still available in the App Library. Here’s <a href="focus-mode-vs-app-blocker.html">what Focus can do on its own</a>.</p>
+<p>If work always starts at nine and ends at noon, a <a href="block-apps-at-certain-times-iphone.html">recurring schedule</a> is simpler. On iOS 27, open Settings → Screen Time → Screen Time Schedule and choose when categories are available. On iOS 26 and earlier, look for Downtime and Always Allowed.</p>
+<p>The shortcut is useful when the start time changes. Maybe your first meeting ends at 9:20 on Monday and 10:45 on Tuesday. Each time you choose Work, you want the next 45 minutes free of the same three apps.</p>
+
+<h2 id="first-try-a-15-minute-block-with-one-app">First, try a 15-minute block with one app</h2>
+<p>I make WeFocus. Before connecting it to a trigger that could run every day, I recommend one small test. Leave calls, messaging, authentication and anything else you might need for work outside the selection.</p>
+<ol class="steps">
+  <li>Open WeFocus and allow Screen Time access. On the <strong>Focus</strong> tab, tap <strong>Apps to block</strong> and pick one distracting app.</li>
+  <li>Set the length to 15 minutes. Under <strong>Protect your focus</strong>, choose <strong>Flexible</strong> for the test. Check your Daily Passes setting too. If a confirmation says you’ll be unable to end early, cancel and review the plan first.</li>
+  <li>In Apple’s <strong>Shortcuts</strong> app, create a shortcut. Search the actions for <strong>WeFocus</strong>, add <strong>Start Focus</strong> and set <strong>Minutes</strong> to 15. Give the shortcut a distinctive name such as Work block.</li>
+  <li>Run Work block once. Open the selected app and check that the blocking screen appears. Open an app you left out as well. Wait for the test to finish before trying the automation.</li>
+</ol>
+
+<h2 id="connect-the-shortcut-to-work-focus">Connect the shortcut to Work Focus</h2>
+<ol class="steps">
+  <li>Open <strong>Shortcuts → Automation</strong>. Tap <strong>+</strong> or create your first automation.</li>
+  <li>Find <strong>Work</strong> among the Focus choices. If it’s missing, first set up Work in <strong>Settings → Focus</strong>.</li>
+  <li>Select <strong>When Turning On</strong> only. Leave <strong>When Turning Off</strong> unselected so you don’t start another block on the way out.</li>
+  <li>Choose <strong>Run Immediately</strong> if you want the shortcut to run without approving each trigger. Continue and select the Work block shortcut you created. Save the automation if prompted.</li>
+  <li>With no WeFocus timer running, turn on Work from Control Center. Check the countdown in WeFocus. Once you’re happy with the test, edit Work block in Shortcuts and change the duration to 45 minutes.</li>
+</ol>
+<p class="note">If Work also turns on by schedule or when you arrive somewhere, check those settings before leaving the automation enabled. A block may start when you weren’t planning to sit down.</p>
+
+<h2 id="which-shortcuts-action-should-i-choose">Which Shortcuts action should I choose?</h2>
+<table class="stack">
+  <thead><tr><th>WeFocus action</th><th>What happens</th><th>Good for</th></tr></thead>
+  <tbody>
+    <tr><td data-label="WeFocus action">Start Focus</td><td data-label="What happens">Uses your current plan. You can specify 15 to 480 minutes or leave the length blank.</td><td data-label="Good for">A simple timer with the apps you last picked</td></tr>
+    <tr><td data-label="WeFocus action">Start Focus Mode</td><td data-label="What happens">Starts a saved WeFocus mode you select.</td><td data-label="Good for">A consistent Work setup even after you change your evening plan</td></tr>
+    <tr><td data-label="WeFocus action">Check Focus Status</td><td data-label="What happens">Reports whether a session is running and how much time remains.</td><td data-label="Good for">Checking the timer without starting a new one</td></tr>
+  </tbody>
+</table>
+<figure class="shot"><div class="phone"><img src="../assets/screen-plan.webp" width="600" height="1304" loading="lazy" alt="WeFocus plan with a 45-minute timer, four blocked apps and a five-minute break for one app"></div><figcaption>For the same 45-minute plan every time, save it as a mode and select it in Start Focus Mode.</figcaption></figure>
+<p>“Work” in Apple’s Focus settings and a mode named “Work” in WeFocus are two separate choices. Matching the names doesn’t connect them. The automation makes the connection.</p>
+
+<h2 id="what-if-i-finish-work-early">What if I finish work early?</h2>
+<p>Say you turn on Work at 2 p.m. and start a 45-minute block. At 2:20 you turn off Work to hear notifications again. Your WeFocus timer still has 25 minutes left. The automation sent a start command, and the timer now has its own finish time.</p>
+<p>If you regularly need Messages halfway through, leave it out of the selection or <a href="planned-breaks.html">plan a break for Messages</a>. If the finish time must always be noon, use a schedule instead.</p>
+
+<h2 id="why-did-the-shortcut-open-wefocus-without-blocking-anything">Why did the shortcut open WeFocus without blocking anything?</h2>
+<p>Check the action. <strong>Open App</strong> brings WeFocus to the screen. <strong>Start Focus</strong> requests a block. If the right action is already there, run the shortcut manually and look for a missing selection, a Screen Time permission request or a confirmation. A plan that locks you in can still require confirmation even with Run Immediately enabled.</p>
+
+<h2 id="questions">Questions</h2>
+<details><summary>Does switching off Work Focus end a WeFocus session?</summary><p>No. A shortcut that starts a timer leaves it running for the selected duration. The early ending rules you chose in WeFocus still apply.</p></details>
+<details><summary>What if a WeFocus timer is already running when the automation fires?</summary><p>WeFocus keeps the current session and its finish time. The start action won’t restart the timer or stack a second session on top.</p></details>
+<details><summary>Can I start a specific set of blocked apps from Shortcuts?</summary><p>Yes. Save the plan as a mode in WeFocus, then choose that mode in the Start Focus Mode action. Start Focus uses your current plan instead.</p></details>
+
+<h2 id="sources">Sources</h2>
+<ul class="sources">
+  <li>Apple’s Shortcuts guides to <a href="https://support.apple.com/guide/shortcuts/apde31e9638b/ios">Focus triggers</a> and <a href="https://support.apple.com/guide/shortcuts/add-automations-apdfbdbd7123/ios">adding automations</a>.</li>
+  <li>WeFocus 2.3 for iPhone, Shortcuts actions and session settings. <a href="../support.html">WeFocus support</a>.</li>
+</ul>
+
+    <aside class="cta" aria-label="Download WeFocus">
+  <img src="../assets/icon-96.png" width="64" height="64" alt="" class="cta-icon">
+  <div class="cta-body">
+    <p class="cta-title">Block it with WeFocus</p>
+    <p class="cta-text">Free to download. No account — your app choices and usage stay on your iPhone.</p>
+    <p class="rating"><span class="stars" style="--fill:94%" aria-hidden="true">★★★★★</span> <strong>4.7</strong> on the App Store · from 24 ratings</p>
+  </div>
+  <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-g-block-apps-with-focus-mode-iphone&amp;mt=8"><img src="../assets/app-store-badge.svg" width="150" height="50" alt="Download on the App Store"></a>
+</aside>
+    <section class="facts" aria-labelledby="facts-h">
+  <h2 id="facts-h">About WeFocus</h2>
+  <p>WeFocus is an app and website blocker for iPhone and iPad (iOS 17 or later) by Mohamed Elatabany. It uses Apple’s Screen Time for focus sessions of 15 minutes to 8 hours, schedules and shared daily limits. You can plan a break for just one app, all apps in the session or a rest with everything still blocked. Focus Together lets up to six people share a timer. Your app choices and usage stay on your device. WeFocus is free to download, with no account or ads. Pro is available monthly, yearly or as a one-time purchase.</p>
+</section>
+    <p class="correction">Spotted something out of date or wrong? <a href="../support.html">Tell me</a> and I’ll fix it.</p>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cta">
+      <img src="../assets/icon-96.png" width="48" height="48" alt="">
+      <p><strong>WeFocus</strong> — block the noise, plan the break, finish the work.</p>
+      <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-g-block-apps-with-focus-mode-iphone&amp;mt=8"><img src="../assets/app-store-badge.svg" width="135" height="45" alt="Download on the App Store"></a>
+    </div>
+    <nav class="footer-links" aria-label="Footer"><a href="../guides/">Guides</a><a href="../library/">Library</a><a href="../tools/">Tools</a><a href="../compare/">Compare</a><a href="../about.html">About</a><a href="../press.html">Fact sheet</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../de/" hreflang="de">Deutsch</a></nav>
+    <p class="fine">© 2026 Mohamed Elatabany. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+  </div>
+</footer>
+<div class="app-bar" data-app-bar hidden>
+  <img class="app-bar-icon" src="../assets/icon-96.png" width="40" height="40" alt="">
+  <p class="app-bar-text"><strong>WeFocus</strong><span><span class="stars" aria-hidden="true">★</span> 4.7 from 24 ratings<span class="app-bar-free"> · Free</span></span></p>
+  <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-g-block-apps-with-focus-mode-iph-bar&amp;mt=8"><img src="../assets/app-store-badge.svg" width="120" height="40" alt="Download WeFocus on the App Store"></a>
+</div>
+</body>
+</html>

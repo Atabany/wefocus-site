@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "name": "WeFocus",
   "appStoreName": {
     "en": "WeFocus: App & Website Blocker",
@@ -212,6 +212,24 @@
     },
     {
       "language": "en",
+      "question": "Does switching off Work Focus end a WeFocus session?",
+      "answer": "No. A shortcut that starts a timer leaves it running for the selected duration. The early ending rules you chose in WeFocus still apply.",
+      "source": "https://wefocusapp.com/guides/block-apps-with-focus-mode-iphone.html"
+    },
+    {
+      "language": "en",
+      "question": "What if a WeFocus timer is already running when the automation fires?",
+      "answer": "WeFocus keeps the current session and its finish time. The start action won’t restart the timer or stack a second session on top.",
+      "source": "https://wefocusapp.com/guides/block-apps-with-focus-mode-iphone.html"
+    },
+    {
+      "language": "en",
+      "question": "Can I start a specific set of blocked apps from Shortcuts?",
+      "answer": "Yes. Save the plan as a mode in WeFocus, then choose that mode in the Start Focus Mode action. Start Focus uses your current plan instead.",
+      "source": "https://wefocusapp.com/guides/block-apps-with-focus-mode-iphone.html"
+    },
+    {
+      "language": "en",
       "question": "Does a planned break use a Daily Pass?",
       "answer": "No. Planned breaks never spend a Daily Pass. If you enable Daily Passes, ending a session early costs one pass. Strict blocking prevents an early exit even if you have passes left.",
       "source": "https://wefocusapp.com/guides/planned-breaks.html"
@@ -239,6 +257,24 @@
       "question": "Is a planned break the same as the Pomodoro Technique?",
       "answer": "No. Pomodoro is a rhythm of work and rest, such as 25 minutes of work and 5 minutes of break. A planned break is a pause inside a WeFocus session. You can keep apps blocked or allow some or all of them.",
       "source": "https://wefocusapp.com/guides/planned-breaks.html"
+    },
+    {
+      "language": "en",
+      "question": "Can I give three apps 30 minutes total on iPhone?",
+      "answer": "Yes. Use one Time Allowance category on iOS 27, one App Limit containing all three apps on earlier versions, or one WeFocus daily limit with all three selected. Twenty minutes in one leaves ten minutes for the whole group.",
+      "source": "https://wefocusapp.com/guides/shared-app-limit-iphone.html"
+    },
+    {
+      "language": "en",
+      "question": "Can an app I never opened be blocked by a shared limit?",
+      "answer": "Yes. Once the other apps have used the full allowance, the limit applies to every app in that group, including apps you haven’t opened today.",
+      "source": "https://wefocusapp.com/guides/shared-app-limit-iphone.html"
+    },
+    {
+      "language": "en",
+      "question": "Does WeFocus count time from before I created a daily limit?",
+      "answer": "On iOS 17.4 and later, earlier use of the selected apps that day counts toward the new limit. You can check Today’s usage in the rule.",
+      "source": "https://wefocusapp.com/guides/shared-app-limit-iphone.html"
     }
   ],
   "decisionMatrix": [
@@ -332,7 +368,7 @@
     {
       "url": "https://wefocusapp.com/compare/best-app-blockers-iphone.html",
       "title": "Best App Blockers for iPhone (2026): An Honest Guide",
-      "updated": "2026-12-13"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/compare/best-body-doubling-apps-iphone.html",
@@ -342,7 +378,7 @@
     {
       "url": "https://wefocusapp.com/compare/best-free-app-blocker-iphone.html",
       "title": "Best Free App Blocker for iPhone (2026 Comparison)",
-      "updated": "2026-12-21"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/compare/brick-alternative.html",
@@ -377,7 +413,7 @@
     {
       "url": "https://wefocusapp.com/compare/one-sec-alternative.html",
       "title": "one sec Alternative: Pause vs Planned Break (iPhone)",
-      "updated": "2026-12-09"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/compare/opal-alternative.html",
@@ -392,12 +428,12 @@
     {
       "url": "https://wefocusapp.com/compare/screenzen-alternative.html",
       "title": "ScreenZen Alternative for iPhone: Timed Blocks & Breaks",
-      "updated": "2026-12-21"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/de/compare/beste-app-blocker-iphone.html",
       "title": "Die besten App-Blocker fürs iPhone (2026 Vergleich)",
-      "updated": "2026-12-13"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/de/compare/opal-alternative.html",
@@ -407,22 +443,22 @@
     {
       "url": "https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html",
       "title": "App-Sperre mit Pausen auf dem iPhone einrichten",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/de/guides/apps-sperren-iphone.html",
       "title": "Apps auf dem iPhone sperren (iOS 27 & iOS 26 Anleitung)",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/de/guides/apps-zeitlich-sperren-iphone.html",
       "title": "Apps zeitlich sperren auf dem iPhone (Zeitplan & Limit)",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/de/guides/bildschirmzeit-limit-funktioniert-nicht.html",
       "title": "Bildschirmzeit-Limit funktioniert nicht? Lösungen (iPhone)",
-      "updated": "2026-12-13"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/de/guides/body-doubling-adhs-iphone.html",
@@ -487,12 +523,17 @@
     {
       "url": "https://wefocusapp.com/guides/block-apps-at-certain-times-iphone.html",
       "title": "How to Block Apps on iPhone at Certain Times",
-      "updated": "2026-12-09"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/guides/block-apps-while-studying.html",
       "title": "How to Block Apps While Studying on iPhone",
       "updated": "2026-12-10"
+    },
+    {
+      "url": "https://wefocusapp.com/guides/block-apps-with-focus-mode-iphone.html",
+      "title": "Block Apps When iPhone Focus Turns On With Shortcuts",
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/guides/block-instagram-on-iphone.html",
@@ -527,7 +568,7 @@
     {
       "url": "https://wefocusapp.com/guides/focus-mode-vs-app-blocker.html",
       "title": "Does Focus Mode Block Apps on iPhone? Focus vs Blocker",
-      "updated": "2026-12-09"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/guides/focus-together-study-with-friends-iphone.html",
@@ -542,7 +583,7 @@
     {
       "url": "https://wefocusapp.com/guides/",
       "title": "Guides: Block Apps and Websites on iPhone",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/guides/ios-27-screen-time-schedule-time-allowances.html",
@@ -552,7 +593,7 @@
     {
       "url": "https://wefocusapp.com/guides/phone-free-morning-iphone.html",
       "title": "How to Have a Phone-Free Morning on iPhone (iOS 27 & 26)",
-      "updated": "2026-12-13"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/guides/planned-breaks.html",
@@ -562,7 +603,7 @@
     {
       "url": "https://wefocusapp.com/guides/screen-time-limit-not-working.html",
       "title": "Screen Time Limit Not Working on iPhone? What to Check",
-      "updated": "2026-12-09"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/guides/screen-time-passcode-for-yourself.html",
@@ -577,7 +618,12 @@
     {
       "url": "https://wefocusapp.com/guides/screen-time-weekly-report-guide.html",
       "title": "iPhone Screen Time Report: Pickups, Averages & Trends",
-      "updated": "2026-12-21"
+      "updated": "2026-12-23"
+    },
+    {
+      "url": "https://wefocusapp.com/guides/shared-app-limit-iphone.html",
+      "title": "How to Set One Screen Time Limit for Multiple iPhone Apps",
+      "updated": "2026-12-23"
     },
     {
       "url": "https://wefocusapp.com/guides/stop-doomscrolling-at-night.html",
