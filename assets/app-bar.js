@@ -16,8 +16,10 @@
   document.querySelectorAll('.hero-cta, main .cta, .footer-cta').forEach(function (el) { io.observe(el); });
   window.addEventListener('scroll', update, { passive: true });
   if (phone.addEventListener) phone.addEventListener('change', update);
+  // Let the first observation decide visibility. Showing the bar immediately
+  // flashes a second download button over the homepage rating on first paint.
   bar.hidden = false;
-  update();
+  if (!document.querySelector('.hero-cta')) update();
   // close the phone menu after choosing a link or tapping elsewhere
   var menu = document.querySelector('.nav-menu');
   if (menu) document.addEventListener('click', function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });

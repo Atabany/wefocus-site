@@ -4,7 +4,7 @@ WeFocus is an app blocker for iPhone and iPad (iOS 17 or later) by independent d
 
 ---
 
-# Block the noise. Plan the break before you start.
+# Send a reply. Skip the scroll.
 URL: https://wefocusapp.com/
 Updated: 2026-12-21
 
@@ -12,8 +12,8 @@ Updated: 2026-12-21
 
 App and website blocker for iPhone and iPad
 
- Block the noise. Plan the break before you start.
- WeFocus blocks the apps and websites that pull you away, for as long as you choose, using Apple’s Screen Time. Need one app halfway through? Plan it now: at that moment only that app opens, for a few minutes, then it locks again by itself.
+ Send a reply. Skip the scroll.
+ Plan a five-minute break for Messages. WeFocus blocks it again when time’s up.
 
  
  
@@ -43,6 +43,17 @@ App and website blocker for iPhone and iPad
  
  
  
+ 
+ Messages Open for 5 min
+ 
+ 
+ 
+ Instagram Blocked
+ 
+ 
+ 
+ 
+ 
  Planned break at 5:11 PM: one app opens for five minutes. Everything else stays blocked, and the block keeps running.
 
  
@@ -56,7 +67,7 @@ App and website blocker for iPhone and iPad
 
 ## See how a planned break works
 
- Scrub the focus ring or run a quick simulation. Notice how only the app you picked opens during the red break gap — then locks again on its own.
+ WeFocus uses Apple’s Screen Time to block the apps and websites you choose. Plan a break before you start. Move the slider or run the demo to see which apps stay blocked.
 
  
  
@@ -576,7 +587,7 @@ Not today. WeFocus is for iPhone and iPad (iOS 17 or later), in 10 languages inc
 
 ---
 
-# Schluss mit Ablenkung. Plane die Pause vor dem Start.
+# Kurz antworten. Im Fokus bleiben.
 URL: https://wefocusapp.com/de/
 Updated: 2026-12-21
 
@@ -584,8 +595,8 @@ Updated: 2026-12-21
 
 App- und Website-Blocker für iPhone und iPad
 
- Schluss mit Ablenkung. Plane die Pause vor dem Start.
- WeFocus sperrt Apps und Websites, die dich rausziehen — so lange du willst, über Apples Bildschirmzeit. Du brauchst zwischendurch eine App? Plane die Kurzpause vorab: Genau dann öffnet sich nur diese App und sperrt sich danach von selbst wieder.
+ Kurz antworten. Im Fokus bleiben.
+ Plane fünf Minuten für Nachrichten ein. Danach sperrt WeFocus die App wieder.
 
  
  
@@ -593,7 +604,7 @@ App- und Website-Blocker für iPhone und iPad
  
  
  
- ★★★★★ 4.8 im App Store · aus 22 weltweiten Bewertungen
+ ★★★★★ 4,8 im App Store · 22 Bewertungen weltweit
 
  
  
@@ -615,6 +626,17 @@ App- und Website-Blocker für iPhone und iPad
  
  
  
+ 
+ Nachrichten 5 Min. frei
+ 
+ 
+ 
+ Instagram Gesperrt
+ 
+ 
+ 
+ 
+ 
  Geplante Kurzpause: Eine App ist fünf Minuten offen. Alles andere bleibt gesperrt und die Fokuszeit läuft weiter.
 
  
@@ -628,7 +650,7 @@ App- und Website-Blocker für iPhone und iPad
 
 ## So funktioniert eine geplante Kurzpause
 
- Ziehe den Regler oder starte die Simulation. Nur die gewählte App öffnet sich im roten Pausenfenster — danach sperrt sie sich automatisch wieder.
+ Mit Apples Bildschirmzeit sperrt WeFocus die Apps und Websites, die du auswählst. Deine Kurzpause planst du vor dem Start. Zieh am Regler oder starte die Simulation und schau, welche Apps gesperrt bleiben.
 
  
  
@@ -803,7 +825,7 @@ Keine Werbung, kein Tracking. Pro gibt es monatlich, jährlich oder als Einmalka
  
  
  
- ★★★★★ 4.8 im App Store · aus 22 weltweiten Bewertungen
+ ★★★★★ 4,8 im App Store · 22 Bewertungen weltweit
 
  
  
