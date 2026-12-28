@@ -5,14 +5,42 @@
   <link href="https://wefocusapp.com/feed.xml" rel="self"/>
   <link href="https://wefocusapp.com/"/>
   <id>https://wefocusapp.com/</id>
-  <updated>2026-12-23T00:00:00+04:00</updated>
+  <updated>2026-12-28T00:00:00+04:00</updated>
   <author><name>Mohamed Elatabany</name><uri>https://wefocusapp.com/about.html</uri></author>
+  <entry>
+    <title>How to Stop Doomscrolling at Night (iPhone Guide)</title>
+    <link href="https://wefocusapp.com/guides/stop-doomscrolling-at-night.html"/>
+    <id>https://wefocusapp.com/guides/stop-doomscrolling-at-night.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>How to stop scrolling in bed: a Screen Time Schedule (iOS 27) or Downtime (iOS 26), a bedtime block, the phone out of the bedroom, and the research.</summary>
+  </entry>
   <entry>
     <title>How to Set One Screen Time Limit for Multiple iPhone Apps</title>
     <link href="https://wefocusapp.com/guides/shared-app-limit-iphone.html"/>
     <id>https://wefocusapp.com/guides/shared-app-limit-iphone.html</id>
-    <updated>2026-12-23T00:00:00+04:00</updated>
+    <updated>2026-12-28T00:00:00+04:00</updated>
     <summary>Give Instagram, Reddit and YouTube 30 minutes total per day. Set up one shared limit in iPhone Screen Time or WeFocus and check what counts.</summary>
+  </entry>
+  <entry>
+    <title>How to Block YouTube on iPhone (App, Safari, Shorts)</title>
+    <link href="https://wefocusapp.com/guides/block-youtube-on-iphone.html"/>
+    <id>https://wefocusapp.com/guides/block-youtube-on-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Block the YouTube app and youtube.com on iPhone with Screen Time on iOS 27 or iOS 26, limit Shorts with YouTube’s own timer, and keep lectures you need.</summary>
+  </entry>
+  <entry>
+    <title>Block Social Media on iPhone Without Deleting the Apps</title>
+    <link href="https://wefocusapp.com/guides/block-social-media-iphone.html"/>
+    <id>https://wefocusapp.com/guides/block-social-media-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Keep your social apps installed. Compare a 30-minute daily limit with a morning block, check Safari and keep the messaging apps you need available.</summary>
+  </entry>
+  <entry>
+    <title>How to Block Apps on iPhone at Certain Times</title>
+    <link href="https://wefocusapp.com/guides/block-apps-at-certain-times-iphone.html"/>
+    <id>https://wefocusapp.com/guides/block-apps-at-certain-times-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Block apps on iPhone during set hours: Screen Time Schedule on iOS 27, Downtime on iOS 26 and earlier, plus how to lock apps for a period starting now.</summary>
   </entry>
   <entry>
     <title>iPhone Screen Time Report: Pickups, Averages &amp; Trends</title>
@@ -48,13 +76,6 @@
     <id>https://wefocusapp.com/guides/block-apps-with-focus-mode-iphone.html</id>
     <updated>2026-12-23T00:00:00+04:00</updated>
     <summary>Start a timed app block when Work Focus turns on. Set up a Shortcuts automation, test it with one app and learn what happens when you turn Focus off.</summary>
-  </entry>
-  <entry>
-    <title>How to Block Apps on iPhone at Certain Times</title>
-    <link href="https://wefocusapp.com/guides/block-apps-at-certain-times-iphone.html"/>
-    <id>https://wefocusapp.com/guides/block-apps-at-certain-times-iphone.html</id>
-    <updated>2026-12-23T00:00:00+04:00</updated>
-    <summary>Block apps on iPhone during set hours: Screen Time Schedule on iOS 27, Downtime on iOS 26 and earlier, plus how to lock apps for a period starting now.</summary>
   </entry>
   <entry>
     <title>Bildschirmzeit-Limit funktioniert nicht? Lösungen (iPhone)</title>
@@ -365,13 +386,6 @@
     <summary>Looking for a Brick alternative on iPhone without buying or carrying an NFC puck? Compare Brick and WeFocus honestly — strictness, schedules and breaks.</summary>
   </entry>
   <entry>
-    <title>How to Block YouTube on iPhone (App, Safari, Shorts)</title>
-    <link href="https://wefocusapp.com/guides/block-youtube-on-iphone.html"/>
-    <id>https://wefocusapp.com/guides/block-youtube-on-iphone.html</id>
-    <updated>2026-12-10T00:00:00+04:00</updated>
-    <summary>Block the YouTube app and youtube.com on iPhone with Screen Time on iOS 27 or iOS 26, limit Shorts with YouTube’s own timer, and keep lectures you need.</summary>
-  </entry>
-  <entry>
     <title>How to Block Apps While Studying on iPhone</title>
     <link href="https://wefocusapp.com/guides/block-apps-while-studying.html"/>
     <id>https://wefocusapp.com/guides/block-apps-while-studying.html</id>
@@ -384,13 +398,6 @@
     <id>https://wefocusapp.com/guides/app-blocker-strict-mode-iphone.html</id>
     <updated>2026-12-10T00:00:00+04:00</updated>
     <summary>Strict mode in an iPhone app blocker means you can’t end a block early. Choose how strict, from a 60-second wait to no way out, and when each fits.</summary>
-  </entry>
-  <entry>
-    <title>How to Stop Doomscrolling at Night (iPhone Guide)</title>
-    <link href="https://wefocusapp.com/guides/stop-doomscrolling-at-night.html"/>
-    <id>https://wefocusapp.com/guides/stop-doomscrolling-at-night.html</id>
-    <updated>2026-12-09T00:00:00+04:00</updated>
-    <summary>How to stop scrolling in bed: a Screen Time Schedule (iOS 27) or Downtime (iOS 26), a bedtime block, the phone out of the bedroom, and the research.</summary>
   </entry>
   <entry>
     <title>Where Did Downtime Go in iOS 27? Screen Time Explained</title>

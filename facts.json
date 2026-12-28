@@ -218,6 +218,24 @@
     },
     {
       "language": "en",
+      "question": "Do I need to delete my social media accounts?",
+      "answer": "No. A Screen Time restriction controls when you can open an app on your iPhone. Your apps stay installed and your accounts stay intact.",
+      "source": "https://wefocusapp.com/guides/block-social-media-iphone.html"
+    },
+    {
+      "language": "en",
+      "question": "Can I keep WhatsApp available while blocking other social apps?",
+      "answer": "Yes. Add WhatsApp to Always Allowed in Apple Screen Time. In WeFocus, select the individual apps you want to block and leave WhatsApp out of both rules.",
+      "source": "https://wefocusapp.com/guides/block-social-media-iphone.html"
+    },
+    {
+      "language": "en",
+      "question": "Does a WeFocus work schedule reset my daily limit when it ends?",
+      "answer": "No. When the schedule ends, you can use whatever time remains. If you’ve used all your time, the daily limit still applies until midnight.",
+      "source": "https://wefocusapp.com/guides/block-social-media-iphone.html"
+    },
+    {
+      "language": "en",
       "question": "Does a planned break use a Daily Pass?",
       "answer": "No. Planned breaks never spend a Daily Pass. If you enable Daily Passes, ending a session early costs one pass. Strict blocking prevents an early exit even if you have passes left.",
       "source": "https://wefocusapp.com/guides/planned-breaks.html"
@@ -511,7 +529,7 @@
     {
       "url": "https://wefocusapp.com/guides/block-apps-at-certain-times-iphone.html",
       "title": "How to Block Apps on iPhone at Certain Times",
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/guides/block-apps-while-studying.html",
@@ -534,6 +552,11 @@
       "updated": "2026-12-14"
     },
     {
+      "url": "https://wefocusapp.com/guides/block-social-media-iphone.html",
+      "title": "Block Social Media on iPhone Without Deleting the Apps",
+      "updated": "2026-12-28"
+    },
+    {
       "url": "https://wefocusapp.com/guides/block-tiktok-on-iphone.html",
       "title": "How to Block TikTok on iPhone (App and Safari Website)",
       "updated": "2026-12-13"
@@ -546,7 +569,7 @@
     {
       "url": "https://wefocusapp.com/guides/block-youtube-on-iphone.html",
       "title": "How to Block YouTube on iPhone (App, Safari, Shorts)",
-      "updated": "2026-12-10"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/guides/body-doubling-iphone-adhd.html",
@@ -571,7 +594,7 @@
     {
       "url": "https://wefocusapp.com/guides/",
       "title": "Guides: Block Apps and Websites on iPhone",
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/guides/ios-27-screen-time-schedule-time-allowances.html",
@@ -611,12 +634,12 @@
     {
       "url": "https://wefocusapp.com/guides/shared-app-limit-iphone.html",
       "title": "How to Set One Screen Time Limit for Multiple iPhone Apps",
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/guides/stop-doomscrolling-at-night.html",
       "title": "How to Stop Doomscrolling at Night (iPhone Guide)",
-      "updated": "2026-12-09"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/library/cost-of-a-quick-check.html",

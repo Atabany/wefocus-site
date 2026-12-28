@@ -2566,7 +2566,7 @@ The free version includes ending any time and ending after a 60-second wait. The
 
 # How to block apps on iPhone at certain times
 URL: https://wefocusapp.com/guides/block-apps-at-certain-times-iphone.html
-Updated: 2026-12-23
+Updated: 2026-12-28
 
 To block apps on iPhone during certain hours, use Screen Time’s schedule: on iOS 27 it’s called Screen Time Schedule, and on iOS 26 and earlier it’s Downtime. Both are in Settings → Screen Time and repeat on the days you choose.
 
@@ -2640,12 +2640,12 @@ WeFocus runs on Apple’s Screen Time, so the block itself is the same system-le
 
 - You choose how ending early works, from any time to after a 60-second wait to not at all.
 
-Rules in WeFocus: two schedules and a daily limit.
+The Work hours schedule ends at noon. The Social limit lasts all day.
 The free version includes one schedule and one daily limit, plus timed blocks with one planned break each. WeFocus Pro allows up to 12 schedules and limits and up to three breaks per block. No account is needed.
 
 If evenings are the hard part, my guide on stopping late-night scrolling goes further than the settings.
 
-If the start time changes each day, start a timed block when Work Focus turns on. For 30 minutes of scrolling spread across the whole day, give several apps one shared limit.
+If the start time changes each day, start a timed block when Work Focus turns on. For 30 minutes of scrolling spread across the whole day, give several apps one shared limit. If you use both rules, check which social apps and websites will open at lunch.
 
 
 
@@ -3107,6 +3107,87 @@ Without a passcode held by someone else, Apple Screen Time shows “Ignore Limit
 
 ---
 
+# How to block social media on iPhone without deleting the apps
+URL: https://wefocusapp.com/guides/block-social-media-iphone.html
+Updated: 2026-12-28
+
+Use a Screen Time schedule to keep social media closed during work. Choose a daily limit instead if you’re happy to scroll whenever you like but want to stop after 30 minutes.
+
+Would you mind spending all 30 minutes at 9 a.m.? If you would, start with a schedule. A daily limit on its own lets you spend the entire allowance before your first meeting.
+
+## What needs to stay open?
+
+Say you want to keep Instagram and Reddit off your screen until lunch, but your family uses WhatsApp to coordinate school pickup. Before you limit a whole social category, check which apps it includes. Leave WhatsApp out of the block.
+
+It’s trickier if the messages you need are inside Instagram. Screen Time can block the whole app, including your inbox. It can’t separate Reels from direct messages. If someone needs to reach you before lunch, agree on another way to get in touch first.
+
+## Set up Screen Time for weekday mornings
+
+Open Settings → Screen Time and turn on App & Website Activity if prompted. For this example, work runs from 9 a.m. to noon, Monday through Friday.
+
+### iOS 27
+
+
+- Open Time Allowances → Manage Categories. Check where your social apps are grouped. Under Screen Time → Always Allowed, add any separate messaging app you need throughout the day.
+
+- Open Screen Time Schedule, turn on Schedule and tap Add Schedule. Choose the weekdays and tap Done.
+
+- Set a window from 9 a.m. to noon. The category icons show what you can use. Include the categories you need for work and leave social media out. Include it in the windows before work and after noon if you want access then.
+
+Apple requires compatible software on all your Apple devices for the new schedules and allowances. If you still see Downtime, use the steps below.
+
+### iOS 26 and earlier
+
+Start in Always Allowed and add the apps you’ll need, including anything you use to sign in at work. Downtime affects every app outside that list. Open Downtime → Scheduled → Customize Days and set the weekday hours. With a Screen Time passcode set, turn on Block at Downtime if you want the apps to stay closed when the reminder appears.
+
+## Prefer 30 minutes whenever you want?
+
+On iOS 27, open Settings → Screen Time → Time Allowances. Leave Match Screen Time Schedule off for one allowance across the day. Set your social category to 30 minutes and check the daily total, which can run out first.
+
+On iOS 26 and earlier, open Settings → Screen Time → App Limits → Add Limit. Expand the categories, pick the apps together, tap Next and save a 30-minute limit. Here’s how to check that the apps share those minutes.
+
+## Check the same feeds in Safari
+
+On iOS 27, a Time Allowance also covers a website if the app tells Apple that the site belongs to it. Check each site you actually use. While the restriction is active, type instagram.com or reddit.com into Safari. If the link opens the app, you’ve only tested the app.
+
+If the feed still loads and you never need the web version, block that website separately. If you want it back at lunch, a permanent website block would keep it closed then too. Put the site on the same schedule as the app instead.
+
+## What happens at noon if you use both rules?
+
+I make WeFocus. I’d use it here if you want to pick individual apps and websites for the same hours while leaving the rest of your phone alone. One schedule and one daily limit are free.
+
+
+- In Rules, tap New schedule or the plus beside Schedules. Choose Work hours. Change the end time to noon. Check the weekdays and the 9 a.m. start.
+
+- Tap Apps. Select the social apps and their websites in the picker. Check that Enable schedule is on and save.
+
+- For a daily cap as well, tap New daily limit or the plus beside Daily limits. Name it Social. Tap Apps and choose the apps and sites again. Set Shared daily limit to 30 minutes, check that Enable daily limit is on and tap Save.
+
+The two rules can cover different apps. Here, the schedule covers four apps and the daily limit covers three. Open each rule to check which ones they have in common.
+Suppose Instagram and Reddit are in both rules. You spend 20 minutes on Reddit at breakfast. At 9 a.m., the schedule blocks both apps. If you haven’t used any more of your allowance by noon, all three apps in Social share the remaining 10 minutes. If you’d used all 30 minutes at breakfast, both would still be blocked at lunch because the daily limit runs until midnight.
+
+If you want to be sure you can check messages at lunch, use a schedule on its own and make sure it leaves lunch open.
+
+## Questions
+
+Do I need to delete my social media accounts?
+No. A Screen Time restriction controls when you can open an app on your iPhone. Your apps stay installed and your accounts stay intact.
+
+Can I keep WhatsApp available while blocking other social apps?
+Yes. Add WhatsApp to Always Allowed in Apple Screen Time. In WeFocus, select the individual apps you want to block and leave WhatsApp out of both rules.
+
+Does a WeFocus work schedule reset my daily limit when it ends?
+No. When the schedule ends, you can use whatever time remains. If you’ve used all your time, the daily limit still applies until midnight.
+
+## Sources
+
+
+- Apple’s iPhone User Guide for Screen Time Schedule, Time Allowances and associated websites on iOS 27 and Downtime, App Limits and Always Allowed on iOS 26.
+
+- WeFocus 2.3 for iPhone, Rules. WeFocus support.
+
+---
+
 # How to block TikTok on iPhone (app and website)
 URL: https://wefocusapp.com/guides/block-tiktok-on-iphone.html
 Updated: 2026-12-13
@@ -3303,7 +3384,7 @@ Apple’s website list applies all the time. To block sites only during work hou
 
 # How to block YouTube on iPhone (app, Safari and Shorts)
 URL: https://wefocusapp.com/guides/block-youtube-on-iphone.html
-Updated: 2026-12-10
+Updated: 2026-12-28
 
 To block YouTube you have to block the app and youtube.com in the browser. Screen Time does both. Shorts are different: nothing on iPhone can block them alone, but YouTube now has its own Shorts timer, and that’s the closest you’ll get.
 
@@ -3846,7 +3927,7 @@ Without a Screen Time passcode, the limit screen lets you ignore the limit. Othe
 
 # Guides
 URL: https://wefocusapp.com/guides/
-Updated: 2026-12-23
+Updated: 2026-12-28
 
 Practical answers about blocking distractions on iPhone. Apple’s built-in method comes first; WeFocus is mentioned where it genuinely helps.
 
@@ -3861,6 +3942,8 @@ Practical answers about blocking distractions on iPhone. Apple’s built-in meth
 - GuideHow to block Instagram on iPhone (app, Safari and Reels)Block the Instagram app and instagram.com in Safari with Screen Time on iOS 27 or iOS 26, then add a daily limit, a schedule or a break for DMs.
 
 - GuideHow to block Reddit on iPhone (app and website)Block the Reddit app, reddit.com, and old.reddit.com on iPhone using iOS 27 and iOS 26 Screen Time, or lock Reddit on a shared daily limit with WeFocus.
+
+- GuideHow to block social media on iPhone without deleting the appsKeep your social apps installed. Compare a 30-minute daily limit with a morning block, check Safari and keep the messaging apps you need available.
 
 - GuideHow to block TikTok on iPhone (app and website)Block the TikTok app and tiktok.com on iPhone using iOS 27 and iOS 26 Screen Time, or lock TikTok on a schedule and daily limit with WeFocus.
 
@@ -4588,7 +4671,7 @@ No. WeFocus renders Usage reports using Apple’s DeviceActivityReport extension
 
 # How to share one daily limit across several iPhone apps
 URL: https://wefocusapp.com/guides/shared-app-limit-iphone.html
-Updated: 2026-12-23
+Updated: 2026-12-28
 
 Spend 20 minutes on Instagram and you’ll have 10 left for Reddit and YouTube together. Here’s how to set that up.
 
@@ -4657,6 +4740,8 @@ Suppose you create the rule at 4 p.m. after spending 25 minutes in the selected 
 
 If the apps are blocked each morning even when your usage is low, check for an overlapping work or bedtime schedule. If Apple’s own limit behaves unexpectedly, check the selected apps, day and reset time.
 
+Need your feeds to stay closed until lunch even when you have time left? See how to combine a morning block with a daily social media limit.
+
 ## Questions
 
 Can I give three apps 30 minutes total on iPhone?
@@ -4679,7 +4764,7 @@ On iOS 17.4 and later, earlier use of the selected apps that day counts toward t
 
 # How to stop doomscrolling at night
 URL: https://wefocusapp.com/guides/stop-doomscrolling-at-night.html
-Updated: 2026-12-09
+Updated: 2026-12-28
 
 The most reliable way to stop scrolling in bed is to decide before evening, not in bed: block the apps you scroll from a set time, and charge the phone outside the bedroom. Health services such as the NHS suggest putting screens away for the hour before bed.
 
@@ -4751,7 +4836,7 @@ WeFocus is the app blocker I make, built on Apple’s Screen Time. For nights, I
 
 - Optionally, add a daily limit for your worst app. Once you’ve used your time, it stays blocked until midnight, so the evening can’t start with a fresh hour of it.
 
-A Bedtime schedule every night from 10:30 PM to 7 AM, next to a 45-minute daily limit for social apps.
+Blocking starts at 10:30 p.m. and ends at 7 a.m. the next day.
 
 The free version includes one schedule and one daily limit, which covers a bedtime setup; Pro allows up to 12 in total. The Library in the app also has short essays on sleep and attention, which are a better last read than a feed.
 

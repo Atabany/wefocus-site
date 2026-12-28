@@ -139,6 +139,18 @@ https://wefocusapp.com/guides/block-apps-with-focus-mode-iphone.html
 Yes. Save the plan as a mode in WeFocus, then choose that mode in the Start Focus Mode action. Start Focus uses your current plan instead.
 https://wefocusapp.com/guides/block-apps-with-focus-mode-iphone.html
 
+### Do I need to delete my social media accounts?
+No. A Screen Time restriction controls when you can open an app on your iPhone. Your apps stay installed and your accounts stay intact.
+https://wefocusapp.com/guides/block-social-media-iphone.html
+
+### Can I keep WhatsApp available while blocking other social apps?
+Yes. Add WhatsApp to Always Allowed in Apple Screen Time. In WeFocus, select the individual apps you want to block and leave WhatsApp out of both rules.
+https://wefocusapp.com/guides/block-social-media-iphone.html
+
+### Does a WeFocus work schedule reset my daily limit when it ends?
+No. When the schedule ends, you can use whatever time remains. If you’ve used all your time, the daily limit still applies until midnight.
+https://wefocusapp.com/guides/block-social-media-iphone.html
+
 ### Does a planned break use a Daily Pass?
 No. Planned breaks never spend a Daily Pass. If you enable Daily Passes, ending a session early costs one pass. Strict blocking prevents an early exit even if you have passes left.
 https://wefocusapp.com/guides/planned-breaks.html
@@ -178,6 +190,7 @@ https://wefocusapp.com/guides/shared-app-limit-iphone.html
 - [Block Apps When iPhone Focus Turns On With Shortcuts](https://wefocusapp.com/guides/block-apps-with-focus-mode-iphone.html): Start a timed app block when Work Focus turns on. Set up a Shortcuts automation, test it with one app and learn what happens when you turn Focus off.
 - [How to Block Instagram on iPhone (App, Safari, Reels)](https://wefocusapp.com/guides/block-instagram-on-iphone.html): Block the Instagram app and instagram.com in Safari with Screen Time on iOS 27 or iOS 26, then add a daily limit, a schedule or a break for DMs.
 - [How to Block Reddit on iPhone (App and Safari Website)](https://wefocusapp.com/guides/block-reddit-on-iphone.html): Block the Reddit app, reddit.com, and old.reddit.com on iPhone using iOS 27 and iOS 26 Screen Time, or lock Reddit on a shared daily limit with WeFocus.
+- [Block Social Media on iPhone Without Deleting the Apps](https://wefocusapp.com/guides/block-social-media-iphone.html): Keep your social apps installed. Compare a 30-minute daily limit with a morning block, check Safari and keep the messaging apps you need available.
 - [How to Block TikTok on iPhone (App and Safari Website)](https://wefocusapp.com/guides/block-tiktok-on-iphone.html): Block the TikTok app and tiktok.com on iPhone using iOS 27 and iOS 26 Screen Time, or lock TikTok on a schedule and daily limit with WeFocus.
 - [How to Block Websites on iPhone (Safari and Chrome)](https://wefocusapp.com/guides/block-websites-on-iphone.html): Block a website on iPhone with Screen Time: Apps & Websites on iOS 27, Web Content on iOS 26 and earlier, plus Chrome and keeping the block in place.
 - [How to Block YouTube on iPhone (App, Safari, Shorts)](https://wefocusapp.com/guides/block-youtube-on-iphone.html): Block the YouTube app and youtube.com on iPhone with Screen Time on iOS 27 or iOS 26, limit Shorts with YouTube’s own timer, and keep lectures you need.
