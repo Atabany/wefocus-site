@@ -3,7 +3,7 @@
 (function () {
   var bar = document.querySelector('[data-app-bar]');
   if (!bar || !('IntersectionObserver' in window)) return;
-  var phone = window.matchMedia('(max-width: 760px)');
+  var phone = window.matchMedia('(max-width: 820px)');
   var onScreen = new Set();
   function update() {
     document.body.classList.toggle('has-app-bar', phone.matches);
@@ -14,7 +14,7 @@
     update();
   });
   document.querySelectorAll('.hero-cta, main .cta, .footer-cta').forEach(function (el) { io.observe(el); });
-  window.addEventListener('scroll', update, { passive: true });
+
   if (phone.addEventListener) phone.addEventListener('change', update);
   // Let the first observation decide visibility. Showing the bar immediately
   // flashes a second download button over the homepage rating on first paint.
