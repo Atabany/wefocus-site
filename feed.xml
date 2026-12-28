@@ -8,6 +8,41 @@
   <updated>2026-12-28T00:00:00+04:00</updated>
   <author><name>Mohamed Elatabany</name><uri>https://wefocusapp.com/about.html</uri></author>
   <entry>
+    <title>iPhone 怎么限制 App 使用时间、屏蔽 App（iOS 27 / 26）</title>
+    <link href="https://wefocusapp.com/zh-hans/guides/iphone-app-block.html"/>
+    <id>https://wefocusapp.com/zh-hans/guides/iphone-app-block.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>不用卸载，也能让抖音、小红书打不开。iOS 27 和 iOS 26 的“屏幕时间”设置步骤，限额为什么总被自己忽略，以及怎么只屏蔽几个小时。</summary>
+  </entry>
+  <entry>
+    <title>Como bloquear aplicativos no iPhone: iOS 27 e anteriores</title>
+    <link href="https://wefocusapp.com/pt-br/guides/bloquear-aplicativos-iphone.html"/>
+    <id>https://wefocusapp.com/pt-br/guides/bloquear-aplicativos-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Como bloquear aplicativos no iPhone sem apagar nada: o passo a passo do Tempo de Uso no iOS 27 e no iOS 26, por tempo, por horário ou de vez.</summary>
+  </entry>
+  <entry>
+    <title>아이폰 앱 차단 방법: 시간 제한 설정부터 차단 어플까지</title>
+    <link href="https://wefocusapp.com/ko/guides/iphone-app-block.html"/>
+    <id>https://wefocusapp.com/ko/guides/iphone-app-block.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>아이폰 앱을 삭제하지 않고 차단하는 방법. iOS 27과 iOS 26 이하의 스크린 타임 설정 순서, 앱 잠금과의 차이, 공부할 때 앱을 막는 방법을 정리했어요.</summary>
+  </entry>
+  <entry>
+    <title>iPhoneでアプリを制限・ブロックする方法（iOS 27・iOS 26対応）</title>
+    <link href="https://wefocusapp.com/ja/guides/iphone-app-block.html"/>
+    <id>https://wefocusapp.com/ja/guides/iphone-app-block.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>iPhoneのアプリを制限する方法を、iOS 27とiOS 26以前に分けて解説。完全なブロック、1日の使用時間、時間帯での制限と、制限を無視してしまうときの対策まで。</summary>
+  </entry>
+  <entry>
+    <title>Come bloccare app su iPhone con iOS 27 e iOS 26</title>
+    <link href="https://wefocusapp.com/it/guides/bloccare-app-iphone.html"/>
+    <id>https://wefocusapp.com/it/guides/bloccare-app-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Come bloccare app su iPhone del tutto, a certi orari o dopo un tot di minuti al giorno: i passaggi esatti per iOS 27, iOS 26 e versioni precedenti.</summary>
+  </entry>
+  <entry>
     <title>How to Stop Doomscrolling at Night (iPhone Guide)</title>
     <link href="https://wefocusapp.com/guides/stop-doomscrolling-at-night.html"/>
     <id>https://wefocusapp.com/guides/stop-doomscrolling-at-night.html</id>
@@ -20,6 +55,20 @@
     <id>https://wefocusapp.com/guides/shared-app-limit-iphone.html</id>
     <updated>2026-12-28T00:00:00+04:00</updated>
     <summary>Give Instagram, Reddit and YouTube 30 minutes total per day. Set up one shared limit in iPhone Screen Time or WeFocus and check what counts.</summary>
+  </entry>
+  <entry>
+    <title>Apple Screen Time vs App Blocker for Adults on iPhone</title>
+    <link href="https://wefocusapp.com/guides/screen-time-vs-app-blocker.html"/>
+    <id>https://wefocusapp.com/guides/screen-time-vs-app-blocker.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Built-in Apple Screen Time vs a dedicated iPhone app blocker: what iOS 27 Screen Time Schedule and Time Allowances do well, and where blockers help.</summary>
+  </entry>
+  <entry>
+    <title>Screen Time Limit Not Working on iPhone? What to Check</title>
+    <link href="https://wefocusapp.com/guides/screen-time-limit-not-working.html"/>
+    <id>https://wefocusapp.com/guides/screen-time-limit-not-working.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Why an iPhone Screen Time limit doesn’t block an app, is too easy to ignore or doesn’t reset at midnight, with checks for iOS 27 and iOS 26.</summary>
   </entry>
   <entry>
     <title>How to Block YouTube on iPhone (App, Safari, Shorts)</title>
@@ -43,18 +92,151 @@
     <summary>Block apps on iPhone during set hours: Screen Time Schedule on iOS 27, Downtime on iOS 26 and earlier, plus how to lock apps for a period starting now.</summary>
   </entry>
   <entry>
+    <title>App Blocker Strict Mode on iPhone: How Strict Is Right?</title>
+    <link href="https://wefocusapp.com/guides/app-blocker-strict-mode-iphone.html"/>
+    <id>https://wefocusapp.com/guides/app-blocker-strict-mode-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Strict mode in an iPhone app blocker means you can’t end a block early. Choose how strict, from a 60-second wait to no way out, and when each fits.</summary>
+  </entry>
+  <entry>
+    <title>Bloquer des applications sur iPhone (iOS 27 et iOS 26)</title>
+    <link href="https://wefocusapp.com/fr/guides/bloquer-applications-iphone.html"/>
+    <id>https://wefocusapp.com/fr/guides/bloquer-applications-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Comment bloquer une application sur iPhone, tout le temps, à certaines heures ou quelques heures seulement : les menus d’iOS 27 et d’iOS 26, pas à pas.</summary>
+  </entry>
+  <entry>
+    <title>Cómo bloquear apps en iPhone por tiempo o del todo</title>
+    <link href="https://wefocusapp.com/es/guides/bloquear-apps-iphone.html"/>
+    <id>https://wefocusapp.com/es/guides/bloquear-apps-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Bloquea aplicaciones en el iPhone sin eliminarlas: pasos para iOS 27 y para iOS 26 o anterior, por tiempo, por horario o solo mientras estudias.</summary>
+  </entry>
+  <entry>
+    <title>Die Stunde vor dem Schlaf: Warum Scrollen wachhält</title>
+    <link href="https://wefocusapp.com/de/library/stunde-vor-dem-schlaf.html"/>
+    <id>https://wefocusapp.com/de/library/stunde-vor-dem-schlaf.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Nicht nur blaues Licht stört die Nacht — emotionale Feeds im Bett verzögern den Tiefschlaf und kosten am nächsten Tag Konzentration.</summary>
+  </entry>
+  <entry>
+    <title>Websites auf dem iPhone sperren (Safari, iOS 27 &amp; iOS 26)</title>
+    <link href="https://wefocusapp.com/de/guides/websites-sperren-safari-iphone.html"/>
+    <id>https://wefocusapp.com/de/guides/websites-sperren-safari-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Einzelne Websites auf dem iPhone in Safari sperren — mit iOS 27 Apps &amp; Websites, iOS 26 Beschränkungen oder zeitlich begrenzt mit WeFocus.</summary>
+  </entry>
+  <entry>
+    <title>Bildschirmzeit-Limit funktioniert nicht? Lösungen (iPhone)</title>
+    <link href="https://wefocusapp.com/de/guides/bildschirmzeit-limit-funktioniert-nicht.html"/>
+    <id>https://wefocusapp.com/de/guides/bildschirmzeit-limit-funktioniert-nicht.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>iPhone Bildschirmzeit-Limit greift nicht oder lässt sich zu leicht ignorieren? Die 7 häufigsten Ursachen unter iOS 27 &amp; iOS 26 und wie du sie löst.</summary>
+  </entry>
+  <entry>
+    <title>Apps zeitlich sperren auf dem iPhone (Zeitplan &amp; Limit)</title>
+    <link href="https://wefocusapp.com/de/guides/apps-zeitlich-sperren-iphone.html"/>
+    <id>https://wefocusapp.com/de/guides/apps-zeitlich-sperren-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Apps auf dem iPhone zu festen Uhrzeiten sperren — für Arbeit, Lernen oder Schlafenszeit unter iOS 27 &amp; iOS 26 mit Bildschirmzeit und WeFocus.</summary>
+  </entry>
+  <entry>
+    <title>Apps auf dem iPhone sperren (iOS 27 &amp; iOS 26 Anleitung)</title>
+    <link href="https://wefocusapp.com/de/guides/apps-sperren-iphone.html"/>
+    <id>https://wefocusapp.com/de/guides/apps-sperren-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>So sperrst du ablenkende Apps auf dem iPhone kostenlos mit Bildschirmzeit (Zeitplan &amp; Nutzungszeiten unter iOS 27) oder zeitlich mit WeFocus.</summary>
+  </entry>
+  <entry>
+    <title>App-Sperre mit Pausen auf dem iPhone einrichten</title>
+    <link href="https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html"/>
+    <id>https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>WhatsApp kurz öffnen, während Instagram gesperrt bleibt? So planst du in WeFocus eine Pause für einzelne Apps und lässt sie danach wieder sperren.</summary>
+  </entry>
+  <entry>
+    <title>Opal Alternative fürs iPhone: Geplante Pausen &amp; Einmalkauf</title>
+    <link href="https://wefocusapp.com/de/compare/opal-alternative.html"/>
+    <id>https://wefocusapp.com/de/compare/opal-alternative.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Auf der Suche nach einer Opal-Alternative fürs iPhone? Vergleiche Opal und WeFocus bei geplanten Kurzpausen, Datenschutz ohne Konto und Einmalkauf.</summary>
+  </entry>
+  <entry>
+    <title>Die besten App-Blocker fürs iPhone (2026 Vergleich)</title>
+    <link href="https://wefocusapp.com/de/compare/beste-app-blocker-iphone.html"/>
+    <id>https://wefocusapp.com/de/compare/beste-app-blocker-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Ehrlicher Vergleich der besten iPhone App-Blocker: WeFocus, Opal, one sec, ScreenZen, Brick und Freedom — Stärken, Gratis-Umfang und Datenschutz.</summary>
+  </entry>
+  <entry>
+    <title>ScreenZen Alternative for iPhone: Timed Blocks &amp; Breaks</title>
+    <link href="https://wefocusapp.com/compare/screenzen-alternative.html"/>
+    <id>https://wefocusapp.com/compare/screenzen-alternative.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Comparing ScreenZen and WeFocus on iPhone: open-count delays vs timed focus blocks, planned breaks, shared daily limits, and strict mode.</summary>
+  </entry>
+  <entry>
+    <title>Refocus Alternative for iPhone: Planned Breaks &amp; Privacy</title>
+    <link href="https://wefocusapp.com/compare/refocus-alternative.html"/>
+    <id>https://wefocusapp.com/compare/refocus-alternative.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Looking for a Refocus alternative on iPhone? Compare Refocus and WeFocus on per-app planned breaks, strict mode, privacy, and one-time pricing.</summary>
+  </entry>
+  <entry>
+    <title>Opal Alternative for iPhone: WeFocus Compared</title>
+    <link href="https://wefocusapp.com/compare/opal-alternative.html"/>
+    <id>https://wefocusapp.com/compare/opal-alternative.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Looking for an Opal alternative? How WeFocus differs: planned breaks, nine ways to end early, no account, and a one-time purchase option.</summary>
+  </entry>
+  <entry>
+    <title>Jomo Alternative for iPhone: Calm Blocker, No Account</title>
+    <link href="https://wefocusapp.com/compare/jomo-alternative.html"/>
+    <id>https://wefocusapp.com/compare/jomo-alternative.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Looking for a Jomo alternative on iPhone? Compare Jomo and WeFocus on planned breaks, strict mode, privacy without an account, and one-time Pro.</summary>
+  </entry>
+  <entry>
+    <title>Freedom Alternative for iPhone: No Account or Subscription</title>
+    <link href="https://wefocusapp.com/compare/freedom-alternative.html"/>
+    <id>https://wefocusapp.com/compare/freedom-alternative.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Looking for a Freedom alternative just for iPhone and iPad? Compare Freedom and WeFocus — cross-device sync vs planned breaks, privacy and one-time Pro.</summary>
+  </entry>
+  <entry>
+    <title>Best Free App Blocker for iPhone (2026 Comparison)</title>
+    <link href="https://wefocusapp.com/compare/best-free-app-blocker-iphone.html"/>
+    <id>https://wefocusapp.com/compare/best-free-app-blocker-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>What is actually free in Apple Screen Time, ScreenZen, WeFocus, Opal, one sec, and Refocus — exact free limits without surprises.</summary>
+  </entry>
+  <entry>
+    <title>Best App Blockers for iPhone (2026): An Honest Guide</title>
+    <link href="https://wefocusapp.com/compare/best-app-blockers-iphone.html"/>
+    <id>https://wefocusapp.com/compare/best-app-blockers-iphone.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>The main iPhone app blockers compared by how they block, what’s free and who each suits — Opal, one sec, ScreenZen, Brick, Freedom and WeFocus.</summary>
+  </entry>
+  <entry>
+    <title>AppBlock Alternative for iPhone: Planned Breaks &amp; Privacy</title>
+    <link href="https://wefocusapp.com/compare/appblock-alternative.html"/>
+    <id>https://wefocusapp.com/compare/appblock-alternative.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>Looking for an AppBlock alternative on iPhone? Compare AppBlock and WeFocus on planned breaks, strict mode, privacy, no account, and one-time Pro pricing.</summary>
+  </entry>
+  <entry>
+    <title>طريقة قفل التطبيقات للآيفون مجانًا (iOS 27 وiOS 26)</title>
+    <link href="https://wefocusapp.com/ar/guides/iphone-app-block.html"/>
+    <id>https://wefocusapp.com/ar/guides/iphone-app-block.html</id>
+    <updated>2026-12-28T00:00:00+04:00</updated>
+    <summary>خطوات قفل التطبيقات على iPhone وحظرها دون حذفها، في iOS 27 وiOS 26، ولماذا يسهل تجاهل الحد، وكيف تحجب تطبيقًا لساعات محددة.</summary>
+  </entry>
+  <entry>
     <title>iPhone Screen Time Report: Pickups, Averages &amp; Trends</title>
     <link href="https://wefocusapp.com/guides/screen-time-weekly-report-guide.html"/>
     <id>https://wefocusapp.com/guides/screen-time-weekly-report-guide.html</id>
     <updated>2026-12-23T00:00:00+04:00</updated>
     <summary>How to read your iPhone Screen Time weekly report (iOS 27 &amp; iOS 26) — daily averages, pickups, notifications, and how to turn those numbers into limits.</summary>
-  </entry>
-  <entry>
-    <title>Screen Time Limit Not Working on iPhone? What to Check</title>
-    <link href="https://wefocusapp.com/guides/screen-time-limit-not-working.html"/>
-    <id>https://wefocusapp.com/guides/screen-time-limit-not-working.html</id>
-    <updated>2026-12-23T00:00:00+04:00</updated>
-    <summary>Why an iPhone Screen Time limit doesn’t block an app, is too easy to ignore or doesn’t reset at midnight, with checks for iOS 27 and iOS 26.</summary>
   </entry>
   <entry>
     <title>How to Have a Phone-Free Morning on iPhone (iOS 27 &amp; 26)</title>
@@ -78,67 +260,11 @@
     <summary>Start a timed app block when Work Focus turns on. Set up a Shortcuts automation, test it with one app and learn what happens when you turn Focus off.</summary>
   </entry>
   <entry>
-    <title>Bildschirmzeit-Limit funktioniert nicht? Lösungen (iPhone)</title>
-    <link href="https://wefocusapp.com/de/guides/bildschirmzeit-limit-funktioniert-nicht.html"/>
-    <id>https://wefocusapp.com/de/guides/bildschirmzeit-limit-funktioniert-nicht.html</id>
-    <updated>2026-12-23T00:00:00+04:00</updated>
-    <summary>iPhone Bildschirmzeit-Limit greift nicht oder lässt sich zu leicht ignorieren? Die 7 häufigsten Ursachen unter iOS 27 &amp; iOS 26 und wie du sie löst.</summary>
-  </entry>
-  <entry>
-    <title>Apps zeitlich sperren auf dem iPhone (Zeitplan &amp; Limit)</title>
-    <link href="https://wefocusapp.com/de/guides/apps-zeitlich-sperren-iphone.html"/>
-    <id>https://wefocusapp.com/de/guides/apps-zeitlich-sperren-iphone.html</id>
-    <updated>2026-12-23T00:00:00+04:00</updated>
-    <summary>Apps auf dem iPhone zu festen Uhrzeiten sperren — für Arbeit, Lernen oder Schlafenszeit unter iOS 27 &amp; iOS 26 mit Bildschirmzeit und WeFocus.</summary>
-  </entry>
-  <entry>
-    <title>Apps auf dem iPhone sperren (iOS 27 &amp; iOS 26 Anleitung)</title>
-    <link href="https://wefocusapp.com/de/guides/apps-sperren-iphone.html"/>
-    <id>https://wefocusapp.com/de/guides/apps-sperren-iphone.html</id>
-    <updated>2026-12-23T00:00:00+04:00</updated>
-    <summary>So sperrst du ablenkende Apps auf dem iPhone kostenlos mit Bildschirmzeit (Bildschirmzeitplan &amp; Nutzungszeiten unter iOS 27) oder zeitlich mit WeFocus.</summary>
-  </entry>
-  <entry>
-    <title>App-Sperre mit Pausen auf dem iPhone einrichten</title>
-    <link href="https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html"/>
-    <id>https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html</id>
-    <updated>2026-12-23T00:00:00+04:00</updated>
-    <summary>WhatsApp kurz öffnen, während Instagram gesperrt bleibt? So planst du in WeFocus eine Pause für einzelne Apps und lässt sie danach wieder sperren.</summary>
-  </entry>
-  <entry>
-    <title>Die besten App-Blocker fürs iPhone (2026 Vergleich)</title>
-    <link href="https://wefocusapp.com/de/compare/beste-app-blocker-iphone.html"/>
-    <id>https://wefocusapp.com/de/compare/beste-app-blocker-iphone.html</id>
-    <updated>2026-12-23T00:00:00+04:00</updated>
-    <summary>Ehrlicher Vergleich der besten iPhone App-Blocker: WeFocus, Opal, one sec, ScreenZen, Brick und Freedom — Stärken, Gratis-Umfang und Datenschutz.</summary>
-  </entry>
-  <entry>
-    <title>ScreenZen Alternative for iPhone: Timed Blocks &amp; Breaks</title>
-    <link href="https://wefocusapp.com/compare/screenzen-alternative.html"/>
-    <id>https://wefocusapp.com/compare/screenzen-alternative.html</id>
-    <updated>2026-12-23T00:00:00+04:00</updated>
-    <summary>Comparing ScreenZen and WeFocus on iPhone: open-count delays vs timed focus blocks, planned breaks, shared daily limits, and strict mode.</summary>
-  </entry>
-  <entry>
     <title>one sec Alternative: Pause vs Planned Break (iPhone)</title>
     <link href="https://wefocusapp.com/compare/one-sec-alternative.html"/>
     <id>https://wefocusapp.com/compare/one-sec-alternative.html</id>
     <updated>2026-12-23T00:00:00+04:00</updated>
     <summary>one sec pauses you before an app opens; WeFocus blocks apps for a set time with a break you plan. How they differ, and when to use each or both.</summary>
-  </entry>
-  <entry>
-    <title>Best Free App Blocker for iPhone (2026 Comparison)</title>
-    <link href="https://wefocusapp.com/compare/best-free-app-blocker-iphone.html"/>
-    <id>https://wefocusapp.com/compare/best-free-app-blocker-iphone.html</id>
-    <updated>2026-12-23T00:00:00+04:00</updated>
-    <summary>What is actually free in Apple Screen Time, ScreenZen, WeFocus, Opal, one sec, and Refocus — exact free limits without surprises.</summary>
-  </entry>
-  <entry>
-    <title>Best App Blockers for iPhone (2026): An Honest Guide</title>
-    <link href="https://wefocusapp.com/compare/best-app-blockers-iphone.html"/>
-    <id>https://wefocusapp.com/compare/best-app-blockers-iphone.html</id>
-    <updated>2026-12-23T00:00:00+04:00</updated>
-    <summary>The main iPhone app blockers compared by how they block, what’s free and who each suits — Opal, one sec, ScreenZen, Brick, Freedom and WeFocus.</summary>
   </entry>
   <entry>
     <title>iPhone App Blocker With Breaks for Selected Apps | WeFocus</title>
@@ -153,13 +279,6 @@
     <id>https://wefocusapp.com/tools/screen-time-calculator.html</id>
     <updated>2026-12-21T00:00:00+04:00</updated>
     <summary>Enter your daily screen time and see it per week, month, year and lifetime, as a share of your waking hours, and what cutting 30 or 60 minutes gives back.</summary>
-  </entry>
-  <entry>
-    <title>AppBlock Alternative for iPhone: Planned Breaks &amp; Privacy</title>
-    <link href="https://wefocusapp.com/compare/appblock-alternative.html"/>
-    <id>https://wefocusapp.com/compare/appblock-alternative.html</id>
-    <updated>2026-12-21T00:00:00+04:00</updated>
-    <summary>Looking for an AppBlock alternative on iPhone? Compare AppBlock and WeFocus on planned breaks, strict mode, privacy, no account, and one-time Pro pricing.</summary>
   </entry>
   <entry>
     <title>Focus Together on iPhone: Study With Friends, No Account</title>
@@ -195,20 +314,6 @@
     <id>https://wefocusapp.com/de/guides/body-doubling-adhs-iphone.html</id>
     <updated>2026-12-14T00:00:00+04:00</updated>
     <summary>Stilles Body Doubling auf dem iPhone bei ADHS und zum Lernen — gemeinsamer Fokus-Timer ohne Kamera und Konto, mit echter Bildschirmzeit-App-Sperre.</summary>
-  </entry>
-  <entry>
-    <title>Opal Alternative fürs iPhone: Geplante Pausen &amp; Einmalkauf</title>
-    <link href="https://wefocusapp.com/de/compare/opal-alternative.html"/>
-    <id>https://wefocusapp.com/de/compare/opal-alternative.html</id>
-    <updated>2026-12-14T00:00:00+04:00</updated>
-    <summary>Auf der Suche nach einer Opal-Alternative fürs iPhone? Vergleiche Opal und WeFocus bei geplanten Kurzpausen, Datenschutz ohne Konto und Einmalkauf.</summary>
-  </entry>
-  <entry>
-    <title>Jomo Alternative for iPhone: Calm Blocker, No Account</title>
-    <link href="https://wefocusapp.com/compare/jomo-alternative.html"/>
-    <id>https://wefocusapp.com/compare/jomo-alternative.html</id>
-    <updated>2026-12-14T00:00:00+04:00</updated>
-    <summary>Looking for a Jomo alternative on iPhone? Compare Jomo and WeFocus on planned breaks, strict mode, privacy without an account, and one-time Pro.</summary>
   </entry>
   <entry>
     <title>Forest &amp; Flora Alternative: Study Together + Block Apps</title>
@@ -288,13 +393,6 @@
     <summary>A ten-second phone glance costs an average of 23 minutes to refocus. What Gloria Mark’s research and attention residue mean for your day.</summary>
   </entry>
   <entry>
-    <title>Apple Screen Time vs App Blocker for Adults on iPhone</title>
-    <link href="https://wefocusapp.com/guides/screen-time-vs-app-blocker.html"/>
-    <id>https://wefocusapp.com/guides/screen-time-vs-app-blocker.html</id>
-    <updated>2026-12-13T00:00:00+04:00</updated>
-    <summary>Built-in Apple Screen Time vs a dedicated iPhone app blocker: what iOS 27 Screen Time Schedule and Time Allowances do well, and where blockers help.</summary>
-  </entry>
-  <entry>
     <title>How to Lock Screen Time Settings for Yourself on iPhone</title>
     <link href="https://wefocusapp.com/guides/screen-time-passcode-for-yourself.html"/>
     <id>https://wefocusapp.com/guides/screen-time-passcode-for-yourself.html</id>
@@ -314,13 +412,6 @@
     <id>https://wefocusapp.com/de/tools/bildschirmzeit-rechner.html</id>
     <updated>2026-12-13T00:00:00+04:00</updated>
     <summary>Gib deine tägliche iPhone-Bildschirmzeit ein und sieh sofort Stunden und volle Tage pro Jahr, Anteil deiner wachen Zeit und was 30 Min. weniger bringen.</summary>
-  </entry>
-  <entry>
-    <title>Die Stunde vor dem Schlaf: Warum Scrollen wachhält</title>
-    <link href="https://wefocusapp.com/de/library/stunde-vor-dem-schlaf.html"/>
-    <id>https://wefocusapp.com/de/library/stunde-vor-dem-schlaf.html</id>
-    <updated>2026-12-13T00:00:00+04:00</updated>
-    <summary>Nicht nur blaues Licht stört die Nacht — emotionale Feeds im Bett verzögern den Tiefschlaf und kosten am nächsten Tag Konzentration.</summary>
   </entry>
   <entry>
     <title>Reibung ist der Hebel: Gewohnheiten statt Willenskraft</title>
@@ -358,27 +449,6 @@
     <summary>Selbst ein unbeantwortetes Vibrieren teilt dein Arbeitsgedächtnis. Was Forschung zeigt und wie du Ruhe reinbringst, ohne Wichtiges zu verpassen.</summary>
   </entry>
   <entry>
-    <title>Websites auf dem iPhone sperren (Safari, iOS 27 &amp; iOS 26)</title>
-    <link href="https://wefocusapp.com/de/guides/websites-sperren-safari-iphone.html"/>
-    <id>https://wefocusapp.com/de/guides/websites-sperren-safari-iphone.html</id>
-    <updated>2026-12-13T00:00:00+04:00</updated>
-    <summary>Einzelne Websites auf dem iPhone in Safari sperren — mit iOS 27 Apps &amp; Websites, iOS 26 Beschränkungen oder zeitlich begrenzt mit WeFocus.</summary>
-  </entry>
-  <entry>
-    <title>Refocus Alternative for iPhone: Planned Breaks &amp; Privacy</title>
-    <link href="https://wefocusapp.com/compare/refocus-alternative.html"/>
-    <id>https://wefocusapp.com/compare/refocus-alternative.html</id>
-    <updated>2026-12-13T00:00:00+04:00</updated>
-    <summary>Looking for a Refocus alternative on iPhone? Compare Refocus and WeFocus on per-app planned breaks, strict mode, privacy, and one-time pricing.</summary>
-  </entry>
-  <entry>
-    <title>Freedom Alternative for iPhone: No Account or Subscription</title>
-    <link href="https://wefocusapp.com/compare/freedom-alternative.html"/>
-    <id>https://wefocusapp.com/compare/freedom-alternative.html</id>
-    <updated>2026-12-13T00:00:00+04:00</updated>
-    <summary>Looking for a Freedom alternative just for iPhone and iPad? Compare Freedom and WeFocus — cross-device sync vs planned breaks, privacy and one-time Pro.</summary>
-  </entry>
-  <entry>
     <title>Brick Alternative for iPhone: Focus Without Hardware</title>
     <link href="https://wefocusapp.com/compare/brick-alternative.html"/>
     <id>https://wefocusapp.com/compare/brick-alternative.html</id>
@@ -391,13 +461,6 @@
     <id>https://wefocusapp.com/guides/block-apps-while-studying.html</id>
     <updated>2026-12-10T00:00:00+04:00</updated>
     <summary>Block social apps and games while you study on iPhone: Screen Time basics, then timed focus blocks with a break for messages and rules for exam season.</summary>
-  </entry>
-  <entry>
-    <title>App Blocker Strict Mode on iPhone: How Strict Is Right?</title>
-    <link href="https://wefocusapp.com/guides/app-blocker-strict-mode-iphone.html"/>
-    <id>https://wefocusapp.com/guides/app-blocker-strict-mode-iphone.html</id>
-    <updated>2026-12-10T00:00:00+04:00</updated>
-    <summary>Strict mode in an iPhone app blocker means you can’t end a block early. Choose how strict, from a 60-second wait to no way out, and when each fits.</summary>
   </entry>
   <entry>
     <title>Where Did Downtime Go in iOS 27? Screen Time Explained</title>
@@ -426,12 +489,5 @@
     <id>https://wefocusapp.com/guides/block-instagram-on-iphone.html</id>
     <updated>2026-12-09T00:00:00+04:00</updated>
     <summary>Block the Instagram app and instagram.com in Safari with Screen Time on iOS 27 or iOS 26, then add a daily limit, a schedule or a break for DMs.</summary>
-  </entry>
-  <entry>
-    <title>Opal Alternative for iPhone: WeFocus Compared</title>
-    <link href="https://wefocusapp.com/compare/opal-alternative.html"/>
-    <id>https://wefocusapp.com/compare/opal-alternative.html</id>
-    <updated>2026-12-09T00:00:00+04:00</updated>
-    <summary>Looking for an Opal alternative? How WeFocus differs: planned breaks, eight ways to end early, no account, and a one-time purchase option.</summary>
   </entry>
 </feed>

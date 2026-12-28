@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>iPhoneでアプリを制限・ブロックする方法（iOS 27・iOS 26対応）</title>
+<meta name="description" content="iPhoneのアプリを制限する方法を、iOS 27とiOS 26以前に分けて解説。完全なブロック、1日の使用時間、時間帯での制限と、制限を無視してしまうときの対策まで。">
+<link rel="canonical" href="https://wefocusapp.com/ja/guides/iphone-app-block.html">
+<link rel="alternate" hreflang="en" href="https://wefocusapp.com/guides/how-to-block-apps-on-iphone.html">
+<link rel="alternate" hreflang="de" href="https://wefocusapp.com/de/guides/apps-sperren-iphone.html">
+<link rel="alternate" hreflang="es" href="https://wefocusapp.com/es/guides/bloquear-apps-iphone.html">
+<link rel="alternate" hreflang="fr" href="https://wefocusapp.com/fr/guides/bloquer-applications-iphone.html">
+<link rel="alternate" hreflang="it" href="https://wefocusapp.com/it/guides/bloccare-app-iphone.html">
+<link rel="alternate" hreflang="pt-BR" href="https://wefocusapp.com/pt-br/guides/bloquear-aplicativos-iphone.html">
+<link rel="alternate" hreflang="ja" href="https://wefocusapp.com/ja/guides/iphone-app-block.html">
+<link rel="alternate" hreflang="ko" href="https://wefocusapp.com/ko/guides/iphone-app-block.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://wefocusapp.com/zh-hans/guides/iphone-app-block.html">
+<link rel="alternate" hreflang="ar" href="https://wefocusapp.com/ar/guides/iphone-app-block.html">
+<link rel="alternate" hreflang="x-default" href="https://wefocusapp.com/guides/how-to-block-apps-on-iphone.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6748588045">
+<meta name="theme-color" content="#F1EDE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E0E0D" media="(prefers-color-scheme: dark)">
+<meta name="author" content="Mohamed Elatabany">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="WeFocus">
+<meta property="og:title" content="iPhoneでアプリを制限・ブロックする方法（iOS 27・iOS 26対応）">
+<meta property="og:description" content="iPhoneのアプリを制限する方法を、iOS 27とiOS 26以前に分けて解説。完全なブロック、1日の使用時間、時間帯での制限と、制限を無視してしまうときの対策まで。">
+<meta property="og:url" content="https://wefocusapp.com/ja/guides/iphone-app-block.html">
+<meta property="og:image" content="https://wefocusapp.com/assets/og-ja.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="WeFocus：黄色い背景の前で、アプリがいっぱいのiPhoneを抱える黒猫">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="iPhoneでアプリを制限・ブロックする方法（iOS 27・iOS 26対応）">
+<meta name="twitter:description" content="iPhoneのアプリを制限する方法を、iOS 27とiOS 26以前に分けて解説。完全なブロック、1日の使用時間、時間帯での制限と、制限を無視してしまうときの対策まで。">
+<meta name="twitter:image" content="https://wefocusapp.com/assets/og-ja.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="alternate" type="text/plain" title="WeFocus LLM summary" href="https://wefocusapp.com/llms.txt">
+<link rel="alternate" type="application/json" title="WeFocus verified facts" href="https://wefocusapp.com/facts.json">
+<link rel="alternate" type="application/atom+xml" title="WeFocus guides and tools" href="https://wefocusapp.com/feed.xml">
+<link rel="stylesheet" href="../../assets/style.css?v=11">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://wefocusapp.com/about.html#author",
+   "name": "Mohamed Elatabany",
+   "url": "https://wefocusapp.com/about.html",
+   "jobTitle": "Independent iOS developer",
+   "knowsAbout": [
+    "iOS development",
+    "Apple Screen Time API",
+    "Family Controls",
+    "Digital wellbeing"
+   ],
+   "sameAs": [
+    "https://github.com/Atabany"
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "iPhoneのアプリを制限する方法",
+   "description": "iPhoneのアプリを制限する方法を、iOS 27とiOS 26以前に分けて解説。完全なブロック、1日の使用時間、時間帯での制限と、制限を無視してしまうときの対策まで。",
+   "url": "https://wefocusapp.com/ja/guides/iphone-app-block.html",
+   "image": "https://wefocusapp.com/assets/og-ja.png",
+   "datePublished": "2026-12-28",
+   "dateModified": "2026-12-28",
+   "inLanguage": "ja",
+   "author": {
+    "@id": "https://wefocusapp.com/about.html#author"
+   },
+   "publisher": {
+    "@id": "https://wefocusapp.com/about.html#author"
+   },
+   "mainEntityOfPage": "https://wefocusapp.com/ja/guides/iphone-app-block.html",
+   "about": {
+    "@type": "Thing",
+    "name": "iPhoneのアプリを制限・ブロックする方法"
+   },
+   "mentions": {
+    "@id": "https://wefocusapp.com/#app"
+   },
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     "h1",
+     ".answer"
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "url": "https://wefocusapp.com/ja/guides/iphone-app-block.html",
+   "inLanguage": "ja",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "アプリを消さずに制限できますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "できます。スクリーンタイムやWeFocusで制限しても、アプリ本体、アカウント、トーク履歴などのデータはそのまま残ります。制限を外せば、元どおり使えます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "数時間だけブロックできますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "できます。スクリーンタイムは毎日や毎週のくり返しに向いた機能なので、今から数時間だけなら、WeFocusのように長さを決めて始めるアプリのほうが簡単です。15分〜8時間の間で選べます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "スマホ依存の対策に、無料で使えるアプリはありますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "まずは、最初から入っているスクリーンタイムを試してみてください。追加料金なしで使えます。それでもつい開いてしまうなら、WeFocusも無料で始められます。集中セッションは何度でも使えて、広告は出ません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "寝る前のYouTubeだけを止めるには？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "iOS 27ではスクリーンタイムのスケジュール、iOS 26以前では休止時間で夜の時間帯を設定します。WeFocusなら「就寝ブロック」で、YouTubeなど止めたいアプリだけを選べます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "制限しても開けるのはなぜ？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "よくあるのは、「制限を無視」を選んでいて、その日の制限が効いていない場合です。アプリが「常に許可」に入っていないか、その曜日が制限の対象になっているかも確認してください。"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "ホーム",
+     "item": "https://wefocusapp.com/ja/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "iPhoneのアプリを制限する方法",
+     "item": "https://wefocusapp.com/ja/guides/iphone-app-block.html"
+    }
+   ]
+  }
+ ]
+}</script>
+<script src="../../assets/app-bar.js?v=5" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ<wbr>移動</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="../../ja/"><img src="../../assets/icon-96.png" width="32" height="32" alt=""><span>WeFocus</span></a>
+    <nav class="main-nav" aria-label="メインメニュー"><a href="../../ja/guides/iphone-app-block.html">アプリの<wbr>制限方法</a><a href="../../ja/#pro">無料と<wbr>Pro</a><a href="../../ja/#questions">よく<wbr>ある<wbr>質問</a></nav>
+    <details class="nav-menu lang-menu"><summary aria-label="言語: 日本語">JA</summary><nav aria-label="言語"><a href="../../guides/how-to-block-apps-on-iphone.html" hreflang="en" lang="en">English</a><a href="../../de/guides/apps-sperren-iphone.html" hreflang="de" lang="de">Deutsch</a><a href="../../es/guides/bloquear-apps-iphone.html" hreflang="es" lang="es">Español</a><a href="../../fr/guides/bloquer-applications-iphone.html" hreflang="fr" lang="fr">Français</a><a href="../../it/guides/bloccare-app-iphone.html" hreflang="it" lang="it">Italiano</a><a href="../../pt-br/guides/bloquear-aplicativos-iphone.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../../ja/guides/iphone-app-block.html" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="../../ko/guides/iphone-app-block.html" hreflang="ko" lang="ko">한국어</a><a href="../../zh-hans/guides/iphone-app-block.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="../../ar/guides/iphone-app-block.html" hreflang="ar" lang="ar">العربية</a></nav></details>
+    <details class="nav-menu page-menu"><summary>メニュー</summary><nav aria-label="メニュー"><a href="../../ja/guides/iphone-app-block.html">アプリの<wbr>制限方法</a><a href="../../ja/#pro">無料と<wbr>Pro</a><a href="../../ja/#questions">よく<wbr>ある<wbr>質問</a><a href="../../support.html" hreflang="en">サポート</a></nav></details>
+    <a class="badge-link header-badge" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-ja-g-iphone-app-block&amp;mt=8"><img src="../../assets/app-store-badge-ja.svg" width="120" height="40" alt="App Storeからダウンロード"></a>
+  </div>
+</header>
+<main id="main" class="wrap article">
+  <nav class="crumbs" aria-label="現在の位置"><a href="../../ja/">ホーム</a> <span aria-hidden="true">/</span> <span aria-current="page">iPhoneの<wbr>アプリを<wbr>制限する<wbr>方法</span></nav>
+  <article>
+    <h1>iPhoneの<wbr>アプリを<wbr>制限する<wbr>方法</h1>
+    <p class="lead">アプリを<wbr>消さずに<wbr>使用を<wbr>制限する<wbr>手順を、<wbr>iOSの<wbr>バージョン別に<wbr>まとめました。<wbr>設定しても<wbr>つい<wbr>「制限を<wbr>無視」を<wbr>押してしまう<wbr>人の<wbr>ための<wbr>方法も<wbr>紹介します。</p>
+    <p class="byline"><a href="../../about.html" rel="author" hreflang="en">Mohamed Elatabany</a>（WeFocus開発者） <span style="white-space:nowrap"><time datetime="2026-12-28">2026年12月</time>更新</span></p>
+    <nav class="toc" aria-label="目次"><p class="toc-title">目次</p><ol><li><a href="#ios27">iOS 27で<wbr>アプリを<wbr>制限する</a></li><li><a href="#ios26">iOS 26以前の<wbr>制限方法</a></li><li><a href="#focus-mode">集中モードとの<wbr>違い</a></li><li><a href="#ignore">なぜ<wbr>制限が<wbr>続かないのか</a></li><li><a href="#wefocus">WeFocusでの<wbr>制限方法</a></li><li><a href="#faq">よく<wbr>ある<wbr>疑問</a></li><li><a href="#sources">参考資料</a></li></ol></nav>
+    <div class="answer"><p><strong>結論<wbr>：</strong>iPhoneの<wbr>アプリは、<wbr>標準機能の<wbr>「スクリーンタイム」で<wbr>制限できます。<wbr>iOS 27では<span class="path">設定 → スクリーンタイム → アプリと<wbr>ウェブサイト</span>で<wbr>対象の<wbr>アプリを<wbr>タップし、<strong>アプリを<wbr>ブロック</strong>を<wbr>選びます。<wbr>iOS 26以前では<strong>アプリ使用時間の<wbr>制限</strong>を<wbr>1分に<wbr>設定するのが<wbr>近道です。<wbr>どちらの<wbr>方法でも、<wbr>アプリや<wbr>データは<wbr>消えません。</p></div>
+
+<h2 id="ios27">iOS 27で<wbr>アプリを<wbr>制限する</h2>
+<p>スクリーンタイムが<wbr>初めてなら、<wbr>先に<span class="path">設定 → スクリーンタイム</span>で<strong>アプリと<wbr>ウェブサイトの<wbr>アクティビティを<wbr>オンに<wbr>する</strong>を<wbr>タップしておきます。<wbr>その<wbr>あとは、<wbr>どう<wbr>制限したいかで<wbr>開く<wbr>画面が<wbr>変わります。</p>
+<p><strong>まったく<wbr>開けないように<wbr>する</strong></p>
+<ol class="steps">
+  <li><span class="path">設定 → スクリーンタイム → アプリと<wbr>ウェブサイト</span>を<wbr>開きます。</li>
+  <li>一覧から<wbr>アプリを<wbr>探して<wbr>タップします。<wbr>上の<wbr>検索欄に<wbr>TikTokなどと<wbr>入力すると<wbr>早く<wbr>見つかります。</li>
+  <li><strong>アプリを<wbr>ブロック</strong>を<wbr>タップします。<wbr>元に<wbr>戻すには、<wbr>同じ<wbr>画面で<strong>アプリを<wbr>許可</strong>を<wbr>選びます。</li>
+</ol>
+<p><strong>1日の<wbr>使用時間を<wbr>決める</strong></p>
+<p><strong>許容時間</strong>を<wbr>開き、<wbr>「ソーシャルメディア」や<wbr>「ゲーム」などの<wbr>カテゴリごとに<wbr>時間を<wbr>設定します。<wbr>YouTubeだけを<wbr>分けて<wbr>制限したい<wbr>ときは、<strong>アプリと<wbr>ウェブサイト</strong>で<wbr>YouTubeを<wbr>タップし、<strong>新規カテゴリに<wbr>移動</strong>を<wbr>選んでください。</p>
+<p><strong>時間帯で<wbr>制限する</strong></p>
+<p><strong>スクリーンタイムの<wbr>スケジュール</strong>を<wbr>開いて<strong>スケジュール</strong>を<wbr>オンにし、<strong>スケジュールを<wbr>追加</strong>から<wbr>曜日と<wbr>時間枠を<wbr>決めます。<wbr>平日の<wbr>夜だけ、と<wbr>いった<wbr>設定も<wbr>できます。</p>
+
+<h2 id="ios26">iOS 26以前の<wbr>制限方法</h2>
+<p>iOS 26、<wbr>18、<wbr>17には<wbr>「アプリを<wbr>ブロック」の<wbr>ボタンが<wbr>ありません。<wbr>代わりに、<wbr>使用時間を<wbr>ごく<wbr>短くします。</p>
+<ol class="steps">
+  <li><span class="path">設定 → スクリーンタイム → アプリ使用時間の<wbr>制限 → 制限を<wbr>追加</span>を<wbr>開きます。</li>
+  <li>カテゴリを<wbr>タップして<wbr>開き、<wbr>制限したい<wbr>アプリに<wbr>チェックを<wbr>入れます。</li>
+  <li>時間を<wbr>決めます。<wbr>最短は<wbr>1分です。<wbr>週末だけ<wbr>変えたい<wbr>ときは<strong>曜日別に<wbr>設定</strong>を<wbr>使います。</li>
+</ol>
+<p>夜だけ、<wbr>仕事中だけのように<wbr>時間帯で<wbr>制限するなら<strong>休止時間</strong>です。<wbr>Safariや<wbr>カメラなど、<wbr>Apple純正の<wbr>アプリは<span class="path">スクリーンタイム → コンテンツと<wbr>プライバシーの<wbr>制限 → 許可された<wbr>アプリと<wbr>機能</span>で<wbr>オフに<wbr>すると、<wbr>ホーム画面から<wbr>隠せます。</p>
+
+<h2 id="focus-mode">集中モードとの<wbr>違い</h2>
+<p>iPhoneの<wbr>「集中モード」は、<wbr>通知を<wbr>静かに<wbr>する<wbr>ための<wbr>機能です。<wbr>オンに<wbr>していても、<wbr>Instagramは<wbr>普通に<wbr>開けます。<wbr>アプリを<wbr>開けないように<wbr>する<wbr>仕組みは、<wbr>iPhoneでは<wbr>スクリーンタイムだけです。<wbr>App Storeに<wbr>ある<wbr>アプリブロック系の<wbr>アプリも、<wbr>私が<wbr>作っている<wbr>ものを<wbr>含めて、<wbr>すべて<wbr>この<wbr>仕組みを<wbr>使っています。</p>
+
+<h2 id="ignore">なぜ<wbr>制限が<wbr>続かないのか</h2>
+<p>時間を<wbr>使い切ると、<wbr>制限の<wbr>画面が<wbr>出ます。<wbr>ところが<wbr>スクリーンタイム用の<wbr>パスコードを<wbr>設定していないと、<wbr>そこに<wbr>ある<strong>制限を<wbr>無視</strong>を<wbr>タップするだけで<wbr>続きが<wbr>見られます。<wbr>何度か<wbr>押すうちに、<wbr>指が<wbr>覚えてしまいます。</p>
+<p>対策は<wbr>2つあります。<wbr>ひとつは<strong>スクリーンタイム設定を<wbr>ロック</strong>で<wbr>パスコードを<wbr>設定し、<wbr>番号を<wbr>家族など<wbr>信頼できる<wbr>人に<wbr>決めて<wbr>もらう<wbr>こと。<wbr>もう<wbr>ひとつは、<wbr>やめる<wbr>ときの<wbr>条件を<wbr>先に<wbr>決めて<wbr>おける<wbr>アプリを<wbr>使う<wbr>ことです。</p>
+
+<h2 id="wefocus">WeFocusでの<wbr>制限方法</h2>
+<p>私は<wbr>iPhone・iPad用の<wbr>アプリブロック<wbr>「WeFocus」を<wbr>開発しています。<wbr>「今から<wbr>2時間だけ<wbr>SNSを<wbr>見たくない」と<wbr>いう<wbr>ときに、<wbr>すぐ<wbr>使えるように<wbr>作りました。<wbr>アプリ、<wbr>カテゴリ、<wbr>Webサイトを<wbr>選び、<wbr>15分〜8時間の<wbr>長さを<wbr>決めて<wbr>始めるだけです。<wbr>時間が<wbr>来れば<wbr>自動で<wbr>解除されます。</p>
+
+<h3 id="break">ひとつの<wbr>アプリだけ、<wbr>休憩中に<wbr>使う</h3>
+<p>勉強中でも、<wbr>LINEの<wbr>返信だけは<wbr>しておきたいことが<wbr>あります。<wbr>そんな<wbr>日は、<wbr>始める<wbr>前に<wbr>計画休憩を<wbr>入れて<wbr>おきます。<wbr>長さは<wbr>2分・5分・10分・15分から<wbr>選べます。<wbr>休憩の<wbr>時刻に<wbr>なると<wbr>LINEだけが<wbr>使えるようになり、<wbr>終わるとまた<wbr>自動で<wbr>ロックされます。<wbr>その<wbr>間も、<wbr>ほかの<wbr>アプリは<wbr>ブロックされたままです。<wbr>無料版では<wbr>1回の<wbr>セッションに<wbr>1回、<wbr>Proでは<wbr>3回まで<wbr>入れられます。</p>
+
+<h3 id="strict">途中で<wbr>やめる<wbr>ときの<wbr>ひと手間を<wbr>選ぶ</h3>
+<p>無料版では、<wbr>いつでも<wbr>終了できる<wbr>設定と、<wbr>60秒待ってから<wbr>終了する<wbr>設定を<wbr>選べます。<wbr>待っている<wbr>間に<wbr>気が<wbr>変わる<wbr>ことも、<wbr>案外あります。<wbr>Proでは<wbr>次の<wbr>方法も<wbr>選べます。</p>
+<ul class="tight">
+  <li>1分間深呼吸する</li>
+  <li>表示された<wbr>文章を<wbr>入力する</li>
+  <li>計算問題を<wbr>3問解く</li>
+  <li>10秒間長押しする</li>
+  <li>やめる<wbr>理由を<wbr>書く</li>
+  <li>印刷して<wbr>別の<wbr>部屋に<wbr>置いた<wbr>鍵を、<wbr>取りに<wbr>行って<wbr>スキャンする</li>
+</ul>
+<p>Proの<strong>厳格な<wbr>ブロック</strong>を<wbr>選ぶと、<wbr>終了時刻まで<wbr>途中で<wbr>やめる<wbr>ことは<wbr>できません。<wbr>計画休憩は<wbr>予定ど<wbr>おり<wbr>使えます。<wbr>試験前の<wbr>追い込みなど、<wbr>迷いたくない<wbr>日に<wbr>向いています。</p>
+
+<h3 id="schedule">時間帯や<wbr>回数で<wbr>アプリを<wbr>制限する</h3>
+<p>毎日の<wbr>ことなら<wbr>「ルール」<wbr>タブで<wbr>設定しておくと、<wbr>自分で<wbr>始める<wbr>必要が<wbr>ありません。</p>
+<ul class="tight">
+  <li><strong>スケジュール：</strong>平日の<wbr>9:00〜12:00のように、<wbr>曜日と<wbr>時間帯を<wbr>決めてくり返します。<wbr>夜は、<wbr>ダイヤルを<wbr>回して<wbr>時刻を<wbr>合わせる<wbr>「就寝ブロック」が<wbr>便利です。</li>
+  <li><strong>1日の<wbr>利用制限：</strong>複数の<wbr>アプリで<wbr>時間を<wbr>分け合います。<wbr>Instagram、<wbr>TikTok、<wbr>YouTubeを<wbr>合わせて<wbr>30分と<wbr>決めたら、<wbr>使い<wbr>切った<wbr>あとは<wbr>午前0時まで<wbr>3つとも<wbr>ブロックされます。</li>
+  <li><strong>回数制限：</strong>1日に<wbr>アプリを<wbr>開ける<wbr>回数を<wbr>決めます。</li>
+</ul>
+<p>それぞれ1件ずつは<wbr>無料です。<wbr>Proでは<wbr>合わせて<wbr>12件まで<wbr>作れます。</p>
+
+<h3 id="together">友だちと<wbr>同じ<wbr>タイマーで<wbr>集中する</h3>
+<p>ひとりだと<wbr>続かない<wbr>人には<wbr>「みんなで<wbr>集中」が<wbr>あります。<wbr>リンクか<wbr>QRコードを<wbr>送ると、<wbr>最大6人で<wbr>同じ<wbr>タイマーを<wbr>共有できます。<wbr>アカウント登録は<wbr>いりません。<wbr>ブロックする<wbr>アプリは、<wbr>それぞれが<wbr>自分の<wbr>iPhoneで<wbr>選びます。<wbr>残り<wbr>時間が<wbr>15分以上<wbr>あれば、<wbr>途中からでも<wbr>参加できます。</p>
+
+<aside class="cta" aria-label="WeFocusをダウンロード">
+  <img src="../../assets/icon-96.png" width="64" height="64" alt="" class="cta-icon">
+  <div class="cta-body">
+    <p class="cta-title">2時間の<wbr>SNS断ち</p>
+    <p class="cta-text">アプリと<wbr>時間、<wbr>必要なら<wbr>休憩を<wbr>決めて<wbr>始めるだけ。<wbr>ダウンロード無料、<wbr>アカウント登録不要。</p>
+    <p class="rating"><span class="stars" style="--fill:94%" aria-hidden="true">★★★★★</span> <strong>4.7</strong> <span style="white-space:nowrap">（App Storeの<wbr>評価24件）</span></p>
+  </div>
+  <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-ja-g-iphone-app-block&amp;mt=8"><img src="../../assets/app-store-badge-ja.svg" width="150" height="50" alt="App Storeからダウンロード"></a>
+</aside>
+
+<h2 id="faq">よく<wbr>ある<wbr>疑問</h2>
+<details><summary>アプリを<wbr>消さずに<wbr>制限できますか？</summary><p>できます。<wbr>スクリーンタイムや<wbr>WeFocusで<wbr>制限しても、<wbr>アプリ本体、<wbr>アカウント、<wbr>トーク履歴などの<wbr>データは<wbr>そのまま<wbr>残ります。<wbr>制限を<wbr>外せば、<wbr>元ど<wbr>おり<wbr>使えます。</p></details>
+<details><summary>数時間だけ<wbr>ブロックできますか？</summary><p>できます。<wbr>スクリーンタイムは<wbr>毎日や<wbr>毎週のくり返しに<wbr>向いた<wbr>機能なので、<wbr>今から<wbr>数時間だけなら、<wbr>WeFocusのように<wbr>長さを<wbr>決めて<wbr>始める<wbr>アプリの<wbr>ほうが<wbr>簡単です。<wbr>15分〜8時間の<wbr>間で<wbr>選べます。</p></details>
+<details><summary>スマホ依存の<wbr>対策に、<wbr>無料で<wbr>使える<wbr>アプリは<wbr>ありますか？</summary><p>まずは、<wbr>最初から<wbr>入っている<wbr>スクリーンタイムを<wbr>試してみてください。<wbr>追加料金なしで<wbr>使えます。<wbr>それでも<wbr>つい<wbr>開いてしまうなら、<wbr>WeFocusも<wbr>無料で<wbr>始められます。<wbr>集中セッションは<wbr>何度でも<wbr>使えて、<wbr>広告は<wbr>出ません。</p></details>
+<details><summary>寝る<wbr>前の<wbr>YouTubeだけを<wbr>止めるには？</summary><p>iOS 27では<wbr>スクリーンタイムの<wbr>スケジュール、<wbr>iOS 26以前では<wbr>休止時間で<wbr>夜の<wbr>時間帯を<wbr>設定します。<wbr>WeFocusなら<wbr>「就寝ブロック」で、<wbr>YouTubeなど<wbr>止めたい<wbr>アプリだけを<wbr>選べます。</p></details>
+<details><summary>制限しても<wbr>開けるのは<wbr>なぜ？</summary><p>よく<wbr>あるのは、<wbr>「制限を<wbr>無視」を<wbr>選んでいて、<wbr>その<wbr>日の<wbr>制限が<wbr>効いていない<wbr>場合です。<wbr>アプリが<wbr>「常に<wbr>許可」に<wbr>入っていないか、<wbr>その<wbr>曜日が<wbr>制限の<wbr>対象に<wbr>なっているかも<wbr>確認してください。</p></details>
+
+<h2 id="sources">参考資料</h2>
+<ul class="tight">
+  <li>Appleサポート：<a href="https://support.apple.com/ja-jp/guide/iphone/iphb0c7313c9/ios">iPhoneの<wbr>スクリーンタイムに<wbr>スクリーンタイムの<wbr>スケジュールと<wbr>許容時間を<wbr>設定する</a></li>
+  <li>Appleサポート：<a href="https://support.apple.com/ja-jp/guide/iphone/iphbfa595995/ios">iPhoneで<wbr>自分の<wbr>スクリーンタイムを<wbr>設定する</a></li>
+  <li>iOS 27の<wbr>メニュー名は、<wbr>2026年12月28日に<wbr>iOS 27.2で<wbr>確認しました。</li>
+</ul>
+
+    <aside class="cta" aria-label="WeFocusをダウンロード">
+  <img src="../../assets/icon-96.png" width="64" height="64" alt="" class="cta-icon">
+  <div class="cta-body">
+    <p class="cta-title">WeFocusを<wbr>始める</p>
+    <p class="cta-text">ダウンロード無料、<wbr>アカウント登録不要。<wbr>選んだ<wbr>アプリや<wbr>利用状況は、<wbr>iPhoneの<wbr>外に<wbr>出ません。</p>
+    <p class="rating"><span class="stars" style="--fill:94%" aria-hidden="true">★★★★★</span> <strong>4.7</strong> <span style="white-space:nowrap">（App Storeの<wbr>評価24件）</span></p>
+  </div>
+  <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-ja-g-iphone-app-block&amp;mt=8"><img src="../../assets/app-store-badge-ja.svg" width="150" height="50" alt="App Storeからダウンロード"></a>
+</aside>
+    <section class="facts" aria-labelledby="facts-h">
+  <h2 id="facts-h">WeFocusに<wbr>ついて</h2>
+  <p>WeFocusは、<wbr>気が<wbr>散る<wbr>アプリや<wbr>Webサイトを<wbr>ブロックする<wbr>iPhone・iPad用アプリです<wbr>（iOS 17以降）。<wbr>開発者は<wbr>Mohamed Elatabany。<wbr>Appleの<wbr>スクリーンタイムを<wbr>使い、<wbr>15分〜8時間の<wbr>集中セッション、<wbr>曜日ごとの<wbr>スケジュール、<wbr>複数の<wbr>アプリで<wbr>共有する<wbr>1日の<wbr>利用制限、<wbr>アプリを<wbr>開く<wbr>回数の<wbr>制限に<wbr>対応しています。<wbr>計画休憩では、<wbr>使える<wbr>アプリを<wbr>ひとつだけに<wbr>する<wbr>ことも、<wbr>セッション中の<wbr>すべての<wbr>アプリを<wbr>使えるように<wbr>する<wbr>ことも、<wbr>ブロックしたまま<wbr>ひと休みする<wbr>ことも<wbr>できます。<wbr>「みんなで<wbr>集中」を<wbr>使えば、<wbr>最大6人で<wbr>同じ<wbr>タイマーを<wbr>共有できます。<wbr>選んだ<wbr>アプリや<wbr>利用状況は<wbr>端末の<wbr>外に<wbr>出ません。<wbr>ダウンロードは<wbr>無料で、<wbr>アカウント登録も<wbr>広告も<wbr>ありません。<wbr>Proは<wbr>月額、<wbr>年額、<wbr>買い切りの<wbr>3種類です。</p>
+</section>
+    <p class="correction">古くなった<wbr>情報や<wbr>間違いを<wbr>見つけたら、<a href="../../support.html">お知らせ<wbr>ください</a>。<wbr>確認して<wbr>直します。</p>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cta">
+      <img src="../../assets/icon-96.png" width="48" height="48" alt="">
+      <p><strong>WeFocus</strong>（iPhone・iPad用）</p>
+      <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-ja-g-iphone-app-block&amp;mt=8"><img src="../../assets/app-store-badge-ja.svg" width="135" height="45" alt="App Storeからダウンロード"></a>
+    </div>
+    <nav class="footer-links" aria-label="フッター"><a href="../../ja/">ホーム</a><a href="../../ja/guides/iphone-app-block.html">アプリの<wbr>制限方法</a><a href="../../about.html" hreflang="en">開発者に<wbr>ついて</a><a href="../../support.html" hreflang="en">サポート</a><a href="../../privacy.html" hreflang="en">プライバシー</a><a href="../../terms.html" hreflang="en">利用規約</a></nav>
+    <p class="fine">© 2026 Mohamed Elatabany. Apple、<wbr>Appleロゴ、<wbr>iPhone、<wbr>iPadは、<wbr>米国および<wbr>その<wbr>他の<wbr>国や<wbr>地域で<wbr>登録された<wbr>Apple Inc.の<wbr>商標です。<wbr>iPhoneの<wbr>商標は、<wbr>アイホン株式会社の<wbr>ライセンスに<wbr>基づき<wbr>使用されています。<wbr>App Storeは<wbr>Apple Inc.の<wbr>サービスマークです。</p>
+  </div>
+</footer>
+<div class="app-bar" data-app-bar hidden>
+  <img class="app-bar-icon" src="../../assets/icon-96.png" width="40" height="40" alt="">
+  <p class="app-bar-text"><strong>WeFocus</strong><span><span class="stars" aria-hidden="true">★</span> 4.7<wbr>（評価24件）</span></p>
+  <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-ja-g-iphone-app-block-bar&amp;mt=8"><img src="../../assets/app-store-badge-ja.svg" width="120" height="40" alt="App StoreからWeFocusをダウンロード"></a>
+</div>
+</body>
+</html>

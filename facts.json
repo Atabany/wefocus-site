@@ -4,7 +4,15 @@
   "name": "WeFocus",
   "appStoreName": {
     "en": "WeFocus: App & Website Blocker",
-    "de": "WeFocus: Apps sperren & Fokus"
+    "de": "WeFocus: Apps sperren & Fokus",
+    "es": "WeFocus: Bloquear Aplicaciones",
+    "fr": "WeFocus: Bloquer Apps & Sites",
+    "it": "WeFocus: Blocca App e Siti",
+    "pt-BR": "WeFocus: Bloquear Apps e Sites",
+    "ja": "WeFocus: アプリブロック・スマホ制限",
+    "ko": "WeFocus: 앱 차단 & 집중 타이머",
+    "zh-Hans": "WeFocus: App 与网站屏蔽",
+    "ar": "WeFocus: حجب التطبيقات ومواقع"
   },
   "appStoreId": "6748588045",
   "appStoreUrl": "https://apps.apple.com/app/id6748588045",
@@ -38,7 +46,19 @@
     "watchOS",
     "Web"
   ],
-  "summary": "WeFocus is an app and website blocker for iPhone and iPad (iOS 17 or later) by Mohamed Elatabany. It uses Apple’s Screen Time for focus sessions of 15 minutes to 8 hours, schedules and shared daily limits. You can plan a break for just one app, all apps in the session or a rest with everything still blocked. Focus Together lets up to six people share a timer. Your app choices and usage stay on your device. WeFocus is free to download, with no account or ads. Pro is available monthly, yearly or as a one-time purchase.",
+  "summary": "WeFocus is an app and website blocker for iPhone and iPad (iOS 17 or later) by Mohamed Elatabany. It uses Apple’s Screen Time for focus sessions of 15 minutes to 8 hours, schedules, shared daily limits and limits on how often an app opens. You can plan a break for just one app, all apps in the session or a rest with everything still blocked. Focus Together lets up to six people share a timer. Your app choices and usage stay on your device. WeFocus is free to download, with no account or ads. Pro is available monthly, yearly or as a one-time purchase.",
+  "summaries": {
+    "en": "WeFocus is an app and website blocker for iPhone and iPad (iOS 17 or later) by Mohamed Elatabany. It uses Apple’s Screen Time for focus sessions of 15 minutes to 8 hours, schedules, shared daily limits and limits on how often an app opens. You can plan a break for just one app, all apps in the session or a rest with everything still blocked. Focus Together lets up to six people share a timer. Your app choices and usage stay on your device. WeFocus is free to download, with no account or ads. Pro is available monthly, yearly or as a one-time purchase.",
+    "de": "Mit WeFocus von Mohamed Elatabany sperrst du auf dem iPhone und iPad ab iOS 17 Apps und Websites über Apples Bildschirmzeit. Du kannst eine Fokuszeit von 15 Minuten bis 8 Stunden starten, feste Zeiten planen, ein Tageslimit für mehrere Apps festlegen oder begrenzen, wie oft du eine App am Tag öffnest. In einer Pause kannst du einzelne Apps oder alle Apps der Fokuszeit freigeben oder alles gesperrt lassen. Mit „Gemeinsam im Fokus“ teilen sich bis zu sechs Personen einen Timer. Deine App-Auswahl und deine Nutzungsdaten bleiben auf deinem Gerät. WeFocus ist kostenlos und kommt ohne Konto und Werbung aus. Pro gibt es als Monatsabo, Jahresabo oder Einmalkauf.",
+    "es": "WeFocus es una app de Mohamed Elatabany para bloquear aplicaciones y sitios web en el iPhone y el iPad con iOS 17 o posterior. Funciona con Tiempo de uso de Apple. Puedes iniciar sesiones de enfoque de 15 minutos a 8 horas, crear horarios, compartir un límite diario entre varias apps o limitar cuántas veces al día abres una. En una pausa programada puedes abrir una sola app, todas las de la sesión o descansar con todo bloqueado. Con Enfocar juntos, hasta seis personas comparten un temporizador. Las apps que eliges y tus datos de uso se quedan en tu dispositivo. WeFocus se descarga gratis, no pide crear una cuenta y no muestra anuncios. Pro está disponible como suscripción mensual o anual, o con un solo pago.",
+    "fr": "WeFocus est un bloqueur d’applications et de sites web pour iPhone et iPad (iOS 17 ou version ultérieure), développé par Mohamed Elatabany. Il s’appuie sur Temps d’écran d’Apple. Vous pouvez lancer une session de concentration de 15 minutes à 8 heures, programmer des horaires, partager une limite quotidienne entre plusieurs apps ou limiter le nombre d’ouvertures d’une app par jour. Une pause planifiée peut débloquer une seule app, toutes les apps de la session ou aucune, si vous voulez simplement souffler. Avec « Se concentrer ensemble », jusqu’à six personnes partagent un même minuteur. Vos choix d’apps et votre temps d’écran restent sur votre appareil. WeFocus se télécharge gratuitement et fonctionne sans compte ni publicité. Pro est proposé en abonnement mensuel, en abonnement annuel ou en achat unique.",
+    "it": "WeFocus, di Mohamed Elatabany, blocca app e siti web su iPhone e iPad con iOS 17 o versioni successive. Usa Tempo di utilizzo di Apple per sessioni di focus da 15 minuti a 8 ore, programmi settimanali, limiti giornalieri condivisi tra più app e limiti al numero di aperture al giorno. Puoi pianificare una pausa per una sola app, per tutte le app della sessione oppure lasciando tutto bloccato. Con Focus insieme, fino a sei persone condividono lo stesso timer. Le app che scegli e i dati di utilizzo restano sul tuo dispositivo. WeFocus si scarica gratis, senza account e senza pubblicità. Pro è disponibile come abbonamento mensile, annuale o acquisto singolo.",
+    "pt-BR": "O WeFocus, criado por Mohamed Elatabany, bloqueia aplicativos e sites no iPhone e no iPad (iOS 17 ou posterior). Com base no Tempo de Uso da Apple, ele tem sessões de foco de 15 minutos a 8 horas, horários semanais, um limite diário compartilhado entre vários apps e um limite de quantas vezes por dia cada app pode ser aberto. Você pode planejar uma pausa que libera só um app, uma que libera todos os apps da sessão ou um descanso com tudo bloqueado. No Foco em grupo, até seis pessoas compartilham o mesmo timer. Os apps que você escolhe e seus dados de uso ficam no aparelho. Baixar o WeFocus é grátis, e ele não tem anúncios nem pede para criar conta. O Pro está disponível em assinatura mensal, anual ou compra única.",
+    "ja": "WeFocusは、気が散るアプリやWebサイトをブロックするiPhone・iPad用アプリです（iOS 17以降）。開発者はMohamed Elatabany。Appleのスクリーンタイムを使い、15分〜8時間の集中セッション、曜日ごとのスケジュール、複数のアプリで共有する1日の利用制限、アプリを開く回数の制限に対応しています。計画休憩では、使えるアプリをひとつだけにすることも、セッション中のすべてのアプリを使えるようにすることも、ブロックしたままひと休みすることもできます。「みんなで集中」を使えば、最大6人で同じタイマーを共有できます。選んだアプリや利用状況は端末の外に出ません。ダウンロードは無料で、アカウント登録も広告もありません。Proは月額、年額、買い切りの3種類です。",
+    "ko": "WeFocus는 Mohamed Elatabany가 만드는 iPhone·iPad용 앱 및 웹사이트 차단 앱이에요. iOS 17 이상에서 쓸 수 있고, Apple의 스크린 타임으로 앱을 차단해요. 15분부터 8시간까지 집중 시간을 정해 바로 시작하거나, 요일별 스케줄, 여러 앱이 함께 쓰는 일일 제한, 하루에 앱을 여는 횟수 제한을 만들 수 있어요. 계획 휴식에는 앱 하나만 열거나, 차단한 앱을 모두 열거나, 모두 차단한 채로 쉴 수 있어요. 함께 집중하기로 최대 6명이 타이머 하나를 같이 쓸 수 있어요. 선택한 앱과 사용 기록은 기기에만 남아요. 무료로 다운로드할 수 있고 회원가입과 광고가 없어요. Pro는 월간·연간 구독이나 일회성 구매로 이용할 수 있어요.",
+    "zh-Hans": "WeFocus 是 Mohamed Elatabany 为 iPhone 和 iPad 开发的 App，用来屏蔽让人分心的 App 和网站，需要 iOS 17 或更高版本。它基于 Apple 的“屏幕时间”，可以开始一次 15 分钟到 8 小时的专注，也可以设置定时计划、多个 App 共用的每日限额，以及每天能打开几次的次数限制。计划休息时，可以只开放一个 App，也可以开放本次屏蔽的全部 App，或者什么都不开放、单纯歇一会儿。“一起专注”最多六人共用一个计时器。你选了哪些 App、用了多久，都只留在自己的设备上。WeFocus 免费下载，没有广告，也不用注册账号。Pro 可以按月、按年订阅，也可以一次性买断。",
+    "ar": "WeFocus تطبيق من تطوير Mohamed Elatabany لحجب التطبيقات والمواقع على iPhone وiPad بنظام iOS 17 أو أحدث، ويعتمد على ميزة «مدة استخدام الجهاز» من Apple. يمكنك بدء جلسة تركيز من 15 دقيقة إلى 8 ساعات، أو ضبط جدول أسبوعي، أو وضع حد يومي مشترك بين عدة تطبيقات، أو تحديد عدد مرات فتح التطبيق في اليوم. وفي الاستراحة تختار أن يُفتح تطبيق واحد، أو كل تطبيقات الجلسة، أو أن يبقى كل شيء محجوبًا. وفي «التركيز معًا» يتشارك حتى ستة أشخاص مؤقتًا واحدًا. تبقى اختيارات التطبيقات وبيانات الاستخدام على جهازك. تنزيل WeFocus مجاني، بدون حساب وبدون إعلانات. ويتوفر Pro باشتراك شهري أو سنوي أو شراء لمرة واحدة."
+  },
   "signatureFeature": {
     "name": "Planned breaks",
     "description": "A planned break lasts 2, 5, 10 or 15 minutes. New breaks allow all apps blocked by the session. You can choose specific apps instead or keep everything blocked. Other schedules and daily limits still apply. The timer keeps running and the session’s restrictions return automatically.",
@@ -50,8 +70,8 @@
     ],
     "guideUrl": "https://wefocusapp.com/guides/planned-breaks.html",
     "guideUrlDe": "https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html",
-    "freeLimit": "1 planned break per block",
-    "proLimit": "Up to 3 planned breaks per block"
+    "freeLimit": "1 planned break per session",
+    "proLimit": "Up to 3 planned breaks per session"
   },
   "focusTogether": {
     "name": "Focus Together",
@@ -66,10 +86,11 @@
   "freeTier": {
     "focusBlocks": "Unlimited, 15 minutes to 8 hours (apps, categories, websites)",
     "plannedBreaks": "1 per session (2, 5, 10 or 15 minutes)",
-    "endingRules": "2 rules",
+    "endingRules": "Any time or after a 60-second wait",
     "modes": "3 saved modes",
     "schedules": "1 weekly schedule",
     "dailyLimits": "1 daily limit",
+    "openLimits": "1 limit on how often an app opens",
     "dailyPasses": "Up to 3 per day when enabled. Strict blocking still applies.",
     "usageAndLibrary": "Usage for today and yesterday and the 42-essay Library",
     "history": "Last 7 days"
@@ -80,10 +101,10 @@
       "Yearly subscription",
       "One-time purchase"
     ],
-    "plannedBreaks": "Up to 3 per block",
-    "endingRules": "All 8 options including Strict blocking",
+    "plannedBreaks": "Up to 3 per session",
+    "endingRules": "All nine options including Strict blocking",
     "modes": "Up to 20 saved modes",
-    "schedulesAndLimits": "Up to 12 rules total across schedules and daily limits",
+    "schedulesAndLimits": "Up to 12 rules in total across schedules, daily limits and open limits",
     "dailyPasses": "Set a different allowance for each day of the week",
     "usage": "Older days and weekly and monthly reports",
     "history": "Full history"
@@ -110,8 +131,8 @@
   "questions": [
     {
       "language": "en",
-      "question": "Do I need a subscription?",
-      "answer": "No. You can use WeFocus for free. Pro is available as a monthly or yearly subscription or a one-time purchase.",
+      "question": "Is WeFocus free?",
+      "answer": "Yes. Focus sessions are unlimited and free, with no ads and no account. Pro is optional and comes as a monthly or yearly subscription or a one-time purchase.",
       "source": "https://wefocusapp.com/"
     },
     {
@@ -123,7 +144,7 @@
     {
       "language": "en",
       "question": "Does a planned break use a Daily Pass?",
-      "answer": "No. A planned break lasts 2, 5, 10 or 15 minutes and costs no passes. Your timer keeps running. Other schedules and daily limits still apply.",
+      "answer": "No. A planned break lasts 2, 5, 10 or 15 minutes and costs no passes. Your timer keeps running. Other schedules and limits still apply.",
       "source": "https://wefocusapp.com/"
     },
     {
@@ -152,33 +173,411 @@
     },
     {
       "language": "de",
-      "question": "Brauche ich ein Abo?",
-      "answer": "Nein. Du kannst WeFocus kostenlos nutzen. Pro bekommst du als Monats- oder Jahresabo oder als Einmalkauf.",
-      "source": "https://wefocusapp.com/de/"
-    },
-    {
-      "language": "de",
-      "question": "Wofür brauche ich einen Joker?",
-      "answer": "Wenn du „Joker pro Tag“ aktivierst, kostet es einen Joker, eine Fokuszeit früher zu beenden oder eine Regel für heute zu lockern. Eine geplante Pause kostet keinen Joker. Eine strikte Sperre bleibt bestehen. Kostenlos hast du bis zu drei Joker pro Tag. Mit Pro kannst du die Anzahl für jeden Wochentag festlegen.",
-      "source": "https://wefocusapp.com/de/"
-    },
-    {
-      "language": "de",
-      "question": "Welche Apps kann ich in der Pause nutzen?",
-      "answer": "Bei einer neuen Pause gibt WeFocus zunächst alle Apps frei, die du für diese Fokuszeit gesperrt hast. Du kannst auch einzelne Apps auswählen oder alle gesperrt lassen. Zeitpläne und Tageslimits gelten weiter.",
+      "question": "Ist WeFocus kostenlos?",
+      "answer": "Ja. Du kannst beliebig viele Fokuszeiten starten, ohne Werbung und ohne Konto. Pro ist freiwillig und kommt als Monatsabo, Jahresabo oder Einmalkauf.",
       "source": "https://wefocusapp.com/de/"
     },
     {
       "language": "de",
       "question": "Wie sperrt WeFocus Apps auf dem iPhone?",
-      "answer": "WeFocus nutzt Apples offizielle Bildschirmzeit-Schnittstelle (Family Controls). Nach einmaliger Freigabe zeigt iOS über gesperrten Apps und Safari-Websites die Systemsperre an.",
+      "answer": "WeFocus nutzt Apples Schnittstelle für die Bildschirmzeit (Family Controls), also dieselbe Technik wie die Bildschirmzeit in den Einstellungen. Du erlaubst den Zugriff einmal und wählst Apps, Kategorien oder Websites aus. Solange die Sperre läuft, zeigt iOS dort nur einen Hinweis.",
       "source": "https://wefocusapp.com/de/"
     },
     {
       "language": "de",
-      "question": "Was bleibt auf meinem Gerät?",
-      "answer": "Deine App-Auswahl und deine Nutzungsdaten bleiben bei dir. Bei einer gemeinsamen Fokuszeit teilt WeFocus nur die Sitzungsdaten mit der Gruppe. Mehr zum Datenschutz.",
+      "question": "Kostet eine geplante Pause einen Joker?",
+      "answer": "Nein. Eine geplante Pause dauert 2, 5, 10 oder 15 Minuten und kostet keinen Joker. Dein Timer läuft weiter. Andere Zeitpläne und Limits gelten auch in der Pause.",
       "source": "https://wefocusapp.com/de/"
+    },
+    {
+      "language": "de",
+      "question": "Wofür brauche ich Joker?",
+      "answer": "Aktivierst du „Joker pro Tag“, hast du kostenlos bis zu drei Ausnahmen am Tag. Mit einem Joker kannst du eine Fokuszeit vorzeitig beenden oder eine Regel für heute lockern. Die strikte Sperre bleibt trotzdem bestehen. Mit Pro kannst du die Anzahl für jeden Wochentag festlegen.",
+      "source": "https://wefocusapp.com/de/"
+    },
+    {
+      "language": "de",
+      "question": "Kann ich verhindern, dass ich zu früh abbreche?",
+      "answer": "Ja. Wähle mit WeFocus Pro vor dem Start die strikte Sperre. Geplante Pausen sind weiterhin möglich, aber auch mit einem Joker kannst du die Fokuszeit nicht vorzeitig beenden.",
+      "source": "https://wefocusapp.com/de/"
+    },
+    {
+      "language": "de",
+      "question": "Welche Daten gibt WeFocus weiter?",
+      "answer": "Deine App-Auswahl und deine Nutzungsdaten bleiben auf deinem Gerät. Wenn ihr gemeinsam im Fokus seid, laufen Zeiten und Gruppenstatus über einen temporären Raum. Zahlungen wickelt Apple ab. RevenueCat prüft Käufe anhand einer zufälligen ID. Mehr dazu steht in der Datenschutzerklärung.",
+      "source": "https://wefocusapp.com/de/"
+    },
+    {
+      "language": "de",
+      "question": "Gibt es WeFocus für Android oder Mac?",
+      "answer": "Derzeit nicht. WeFocus läuft auf iPhone und iPad ab iOS 17 und spricht zehn Sprachen: Deutsch, Englisch, Spanisch, Französisch, Portugiesisch, Italienisch, Arabisch, Japanisch, Koreanisch und vereinfachtes Chinesisch.",
+      "source": "https://wefocusapp.com/de/"
+    },
+    {
+      "language": "es",
+      "question": "¿WeFocus es un bloqueador de apps gratis?",
+      "answer": "Sí. Puedes iniciar todas las sesiones de enfoque que quieras, sin anuncios y sin crear una cuenta. Pro es opcional: hay suscripción mensual, suscripción anual y compra única.",
+      "source": "https://wefocusapp.com/es/"
+    },
+    {
+      "language": "es",
+      "question": "¿Cómo bloquea aplicaciones en el iPhone?",
+      "answer": "Con la misma tecnología de Apple que usa Tiempo de uso (en Latinoamérica, Tiempo en pantalla). Se llama Family Controls. Das acceso una vez y eliges apps, categorías o sitios web. Mientras dura el bloqueo, iOS los cubre con un aviso.",
+      "source": "https://wefocusapp.com/es/"
+    },
+    {
+      "language": "es",
+      "question": "¿Una pausa programada gasta un pase diario?",
+      "answer": "No. La pausa dura 2, 5, 10 o 15 minutos y no gasta pases. El temporizador sigue corriendo y tus demás horarios y límites se mantienen.",
+      "source": "https://wefocusapp.com/es/"
+    },
+    {
+      "language": "es",
+      "question": "¿Para qué sirven los pases diarios?",
+      "answer": "Para darte hasta tres excepciones al día, gratis. Si los activas, cada pase te permite terminar antes una sesión o flexibilizar una regla por hoy. No sirven para saltarse el bloqueo estricto. Con Pro decides cuántos tienes cada día de la semana.",
+      "source": "https://wefocusapp.com/es/"
+    },
+    {
+      "language": "es",
+      "question": "¿Puedo quitarme la opción de terminar antes?",
+      "answer": "Sí, con el bloqueo estricto de WeFocus Pro. Actívalo antes de empezar. Las pausas programadas siguen funcionando, pero ni siquiera un pase diario te deja terminar la sesión antes de tiempo.",
+      "source": "https://wefocusapp.com/es/"
+    },
+    {
+      "language": "es",
+      "question": "¿Qué datos comparte WeFocus?",
+      "answer": "Las apps que eliges y tus datos de uso no salen de tu dispositivo. Enfocar juntos usa una sala temporal para compartir los tiempos y el estado del grupo. Apple gestiona los pagos y RevenueCat verifica las compras con un identificador aleatorio. Tienes los detalles en la política de privacidad (en inglés).",
+      "source": "https://wefocusapp.com/es/"
+    },
+    {
+      "language": "es",
+      "question": "¿Hay versión para Android o Mac?",
+      "answer": "Por ahora no. WeFocus funciona en iPhone y iPad con iOS 17 o posterior. Está en diez idiomas: español, inglés, alemán, francés, portugués, italiano, árabe, japonés, coreano y chino simplificado.",
+      "source": "https://wefocusapp.com/es/"
+    },
+    {
+      "language": "fr",
+      "question": "WeFocus est-il gratuit ?",
+      "answer": "Oui. Les sessions de concentration sont gratuites et illimitées, sans pub ni compte. Pro est facultatif et se prend en abonnement mensuel, en abonnement annuel ou en achat unique.",
+      "source": "https://wefocusapp.com/fr/"
+    },
+    {
+      "language": "fr",
+      "question": "Comment fonctionne le blocage des applications sur iPhone ?",
+      "answer": "WeFocus utilise Temps d’écran, le système d’Apple que vous trouvez déjà dans Réglages, par l’interface prévue pour les développeurs (Family Controls). Vous autorisez l’accès une fois, puis vous choisissez des apps, des catégories ou des sites web. Jusqu’à la fin du blocage, iOS affiche un écran de blocage à leur place.",
+      "source": "https://wefocusapp.com/fr/"
+    },
+    {
+      "language": "fr",
+      "question": "Faut-il un joker pour une pause planifiée ?",
+      "answer": "Non. Une pause planifiée dure 2, 5, 10 ou 15 minutes et ne coûte aucun joker. Le minuteur continue de tourner. Vos autres horaires et limites restent en vigueur.",
+      "source": "https://wefocusapp.com/fr/"
+    },
+    {
+      "language": "fr",
+      "question": "À quoi servent les jokers ?",
+      "answer": "Les jokers sont des exceptions que vous vous accordez, jusqu’à trois par jour gratuitement. Une fois « Jokers par jour » activé, un joker permet d’écourter une session ou d’assouplir une règle. Il ne lève pas le blocage strict. Avec Pro, vous fixez le nombre de jokers pour chaque jour de la semaine.",
+      "source": "https://wefocusapp.com/fr/"
+    },
+    {
+      "language": "fr",
+      "question": "Peut-on s’empêcher d’arrêter une session avant la fin ?",
+      "answer": "Oui. Avec WeFocus Pro, activez le blocage strict avant de commencer. Vos pauses planifiées restent possibles, mais même un joker ne permet pas d’arrêter la session plus tôt.",
+      "source": "https://wefocusapp.com/fr/"
+    },
+    {
+      "language": "fr",
+      "question": "Quelles données partage WeFocus ?",
+      "answer": "Vos choix d’apps et votre temps d’écran ne quittent pas votre appareil. Quand vous vous concentrez à plusieurs, un espace temporaire transmet l’heure de fin et l’état du groupe. Apple gère les paiements, et RevenueCat vérifie les achats avec un identifiant aléatoire. Les détails sont dans la politique de confidentialité (en anglais).",
+      "source": "https://wefocusapp.com/fr/"
+    },
+    {
+      "language": "fr",
+      "question": "Y a-t-il une version Android ou Mac ?",
+      "answer": "Pas pour le moment. WeFocus fonctionne sur iPhone et iPad avec iOS 17 ou une version ultérieure. L’app parle dix langues : français, anglais, allemand, espagnol, portugais, italien, arabe, japonais, coréen et chinois simplifié.",
+      "source": "https://wefocusapp.com/fr/"
+    },
+    {
+      "language": "it",
+      "question": "WeFocus è gratis?",
+      "answer": "Sì. Le sessioni di focus sono gratuite e illimitate, senza pubblicità e senza account. Pro è facoltativo: puoi scegliere l’abbonamento mensile, quello annuale o l’acquisto singolo.",
+      "source": "https://wefocusapp.com/it/"
+    },
+    {
+      "language": "it",
+      "question": "Come fa WeFocus a bloccare le app su iPhone?",
+      "answer": "Usa Tempo di utilizzo di Apple, tramite la tecnologia che Apple mette a disposizione degli sviluppatori (Family Controls). Dai il consenso una volta sola e scegli app, categorie o siti web. Finché il blocco è attivo, al loro posto iOS mostra una schermata di blocco.",
+      "source": "https://wefocusapp.com/it/"
+    },
+    {
+      "language": "it",
+      "question": "Se faccio una pausa pianificata, consumo un jolly?",
+      "answer": "No. Una pausa pianificata dura 2, 5, 10 o 15 minuti e non consuma jolly. Il timer continua a scorrere e gli altri programmi e limiti restano validi.",
+      "source": "https://wefocusapp.com/it/"
+    },
+    {
+      "language": "it",
+      "question": "A cosa servono i jolly giornalieri?",
+      "answer": "A concederti qualche eccezione: gratis ne hai fino a tre al giorno. Con un jolly puoi terminare prima una sessione o allentare una regola per oggi. Il blocco rigoroso, invece, non si può aggirare. Con Pro scegli quanti jolly avere per ogni giorno della settimana.",
+      "source": "https://wefocusapp.com/it/"
+    },
+    {
+      "language": "it",
+      "question": "Posso impedirmi di terminare prima una sessione?",
+      "answer": "Sì. Con WeFocus Pro, scegli il blocco rigoroso prima di iniziare. Le pause pianificate restano disponibili, ma nemmeno con un jolly puoi terminare prima la sessione.",
+      "source": "https://wefocusapp.com/it/"
+    },
+    {
+      "language": "it",
+      "question": "Quali dati condivide WeFocus?",
+      "answer": "Le app che scegli e i dati di utilizzo restano sul tuo dispositivo. Focus insieme usa una stanza temporanea per condividere i tempi e lo stato del gruppo. I pagamenti sono gestiti da Apple e RevenueCat verifica gli acquisti con un ID casuale. Trovi i dettagli nell’informativa sulla privacy (in inglese).",
+      "source": "https://wefocusapp.com/it/"
+    },
+    {
+      "language": "it",
+      "question": "WeFocus c’è anche per Android o Mac?",
+      "answer": "Per ora no. WeFocus funziona su iPhone e iPad con iOS 17 o versioni successive ed è disponibile in dieci lingue: italiano, inglese, tedesco, spagnolo, francese, portoghese, arabo, giapponese, coreano e cinese semplificato.",
+      "source": "https://wefocusapp.com/it/"
+    },
+    {
+      "language": "pt-BR",
+      "question": "O WeFocus é grátis?",
+      "answer": "Sim. As sessões de foco são gratuitas e ilimitadas, sem anúncios e sem precisar criar conta. O Pro é opcional: você escolhe entre assinatura mensal, anual ou compra única.",
+      "source": "https://wefocusapp.com/pt-br/"
+    },
+    {
+      "language": "pt-BR",
+      "question": "Como o WeFocus bloqueia aplicativos no iPhone?",
+      "answer": "Ele usa a API Tempo de Uso da Apple (Family Controls), a mesma tecnologia do Tempo de Uso que já vem no iPhone. Você permite o acesso uma vez e escolhe apps, categorias ou sites. Quem tenta abrir um deles vê um aviso do iOS até o bloqueio terminar.",
+      "source": "https://wefocusapp.com/pt-br/"
+    },
+    {
+      "language": "pt-BR",
+      "question": "A pausa planejada gasta passe?",
+      "answer": "Não. A pausa dura 2, 5, 10 ou 15 minutos e não gasta passes. O timer continua contando, e seus outros horários e limites continuam valendo.",
+      "source": "https://wefocusapp.com/pt-br/"
+    },
+    {
+      "language": "pt-BR",
+      "question": "Como funcionam os passes diários?",
+      "answer": "Com os passes diários ativados, você tem direito a até três exceções por dia, de graça. Cada passe serve para encerrar uma sessão antes da hora ou flexibilizar uma regra. O bloqueio rigoroso continua valendo. Com o Pro, você define uma quantidade para cada dia da semana.",
+      "source": "https://wefocusapp.com/pt-br/"
+    },
+    {
+      "language": "pt-BR",
+      "question": "Dá para travar a sessão até o fim?",
+      "answer": "Dá. Com o WeFocus Pro, escolha o bloqueio rigoroso antes de começar. As pausas planejadas continuam funcionando, mas nem um passe diário encerra a sessão antes do fim.",
+      "source": "https://wefocusapp.com/pt-br/"
+    },
+    {
+      "language": "pt-BR",
+      "question": "Quais dados o WeFocus compartilha?",
+      "answer": "Os apps que você escolhe e seus dados de uso ficam no aparelho. O Foco em grupo usa uma sala temporária para compartilhar o tempo e o status do grupo. A Apple processa os pagamentos, e a RevenueCat verifica as compras com um ID aleatório. Veja a política de privacidade (em inglês).",
+      "source": "https://wefocusapp.com/pt-br/"
+    },
+    {
+      "language": "pt-BR",
+      "question": "Tem WeFocus para Android ou Mac?",
+      "answer": "Por enquanto, não. O WeFocus funciona no iPhone e no iPad (iOS 17 ou posterior) e está disponível em 10 idiomas: português, inglês, espanhol, francês, alemão, italiano, árabe, japonês, coreano e chinês simplificado.",
+      "source": "https://wefocusapp.com/pt-br/"
+    },
+    {
+      "language": "ja",
+      "question": "WeFocusは無料で使えますか？",
+      "answer": "はい。集中セッションは無料で何度でも使えます。広告もアカウント登録もありません。もっと使い込みたい方にはProがあり、月額・年額のサブスクリプションか買い切りを選べます。",
+      "source": "https://wefocusapp.com/ja/"
+    },
+    {
+      "language": "ja",
+      "question": "アプリをブロックする仕組みは？",
+      "answer": "iPhoneに入っているスクリーンタイムと同じ、Appleの仕組み（Family Controls）を使います。最初に一度だけアクセスを許可し、アプリ、カテゴリ、Webサイトを選んでください。ブロックが終わるまで、開こうとするとiOSがブロック画面を表示します。",
+      "source": "https://wefocusapp.com/ja/"
+    },
+    {
+      "language": "ja",
+      "question": "休憩するとパスは減りますか？",
+      "answer": "減りません。計画休憩は2分・5分・10分・15分から選べて、パスは不要です。休憩中もタイマーは進みます。ほかのスケジュールや制限は、休憩中もそのまま有効です。",
+      "source": "https://wefocusapp.com/ja/"
+    },
+    {
+      "language": "ja",
+      "question": "「毎日のパス」とは何ですか？",
+      "answer": "例外を1日に何回まで認めるか、あらかじめ決めておく機能です。無料で1日3枚まで設定でき、集中を途中で終えるときや、ルールをひとつゆるめるときに1枚使います。厳格なブロックは、パスを使っても解除できません。Proなら曜日ごとに枚数を変えられます。",
+      "source": "https://wefocusapp.com/ja/"
+    },
+    {
+      "language": "ja",
+      "question": "途中で解除できないようにできますか？",
+      "answer": "はい。WeFocus Proで、始める前に「厳格なブロック」を選んでください。計画休憩は予定どおり使えますが、集中を途中で終えることはできません。パスを使っても同じです。",
+      "source": "https://wefocusapp.com/ja/"
+    },
+    {
+      "language": "ja",
+      "question": "利用データはどこかに送られますか？",
+      "answer": "いいえ。選んだアプリと利用状況は端末の外に出ません。「みんなで集中」では、タイマーの時刻とグループの状況を一時的なルームで共有します。支払いはAppleが処理し、購入の確認にはRevenueCatがランダムなIDを使います。詳しくはプライバシーポリシー（英語）をご覧ください。",
+      "source": "https://wefocusapp.com/ja/"
+    },
+    {
+      "language": "ja",
+      "question": "AndroidやMacでも使えますか？",
+      "answer": "今のところ使えません。対応しているのはiPhoneとiPad（iOS 17以降）です。アプリは日本語、英語、中国語（簡体字）、韓国語、ドイツ語、フランス語、スペイン語、ポルトガル語、イタリア語、アラビア語の10言語で使えます。",
+      "source": "https://wefocusapp.com/ja/"
+    },
+    {
+      "language": "ko",
+      "question": "WeFocus는 무료인가요?",
+      "answer": "네, 무료로 쓸 수 있어요. 집중은 횟수 제한 없이 할 수 있고, 광고와 회원가입이 없어요. 더 많은 기능이 필요하면 월간·연간 구독이나 일회성 구매로 Pro를 이용할 수 있어요.",
+      "source": "https://wefocusapp.com/ko/"
+    },
+    {
+      "language": "ko",
+      "question": "WeFocus는 아이폰 앱을 어떻게 차단하나요?",
+      "answer": "Apple의 스크린 타임 API(Family Controls)로 차단해요. 설정에 있는 스크린 타임과 같은 시스템이에요. 접근을 한 번 허용한 다음 앱, 카테고리, 웹사이트를 고르면, 집중이 끝날 때까지 iOS가 그 위에 차단 화면을 띄워요.",
+      "source": "https://wefocusapp.com/ko/"
+    },
+    {
+      "language": "ko",
+      "question": "계획 휴식을 쓰면 하루 패스가 줄어드나요?",
+      "answer": "아니요, 패스는 그대로예요. 계획 휴식은 2분, 5분, 10분, 15분 중에서 고를 수 있어요. 쉬는 동안에도 타이머는 계속 가고, 다른 스케줄과 제한도 그대로 적용돼요.",
+      "source": "https://wefocusapp.com/ko/"
+    },
+    {
+      "language": "ko",
+      "question": "하루 패스는 어떻게 쓰나요?",
+      "answer": "하루 패스를 켜면 무료로 하루 최대 세 번까지 예외를 둘 수 있어요. 패스 한 장으로 집중을 일찍 끝내거나 규칙 하나를 완화할 수 있어요. 강력 차단은 패스로도 풀 수 없어요. Pro에서는 요일마다 패스 수를 다르게 정할 수 있어요.",
+      "source": "https://wefocusapp.com/ko/"
+    },
+    {
+      "language": "ko",
+      "question": "중간에 못 끝내게 할 수 있나요?",
+      "answer": "네. WeFocus Pro에서 집중을 시작하기 전에 강력 차단을 선택하세요. 계획 휴식은 그대로 열리지만, 하루 패스를 써도 일찍 끝낼 수 없어요.",
+      "source": "https://wefocusapp.com/ko/"
+    },
+    {
+      "language": "ko",
+      "question": "WeFocus는 어떤 정보를 공유하나요?",
+      "answer": "선택한 앱과 사용 기록은 기기에만 남아요. 함께 집중하기를 쓸 때는 임시 방을 통해 타이머 시간과 참여 상태를 공유해요. 결제는 Apple이 처리하고, RevenueCat이 무작위 ID로 구매를 확인해요. 자세한 내용은 개인정보 처리방침(영어)에 있어요.",
+      "source": "https://wefocusapp.com/ko/"
+    },
+    {
+      "language": "ko",
+      "question": "안드로이드나 맥에서도 쓸 수 있나요?",
+      "answer": "지금은 iPhone과 iPad에서만 쓸 수 있어요. iOS 17 이상이 필요해요. 한국어, 영어, 일본어, 중국어(간체), 독일어, 프랑스어, 스페인어, 포르투갈어, 이탈리아어, 아랍어까지 10개 언어를 지원해요.",
+      "source": "https://wefocusapp.com/ko/"
+    },
+    {
+      "language": "zh-Hans",
+      "question": "WeFocus 是免费的吗？",
+      "answer": "是的。专注不限次数，没有广告，也不用注册账号。Pro 可买可不买，可以按月或按年订阅，也可以一次性买断。",
+      "source": "https://wefocusapp.com/zh-hans/"
+    },
+    {
+      "language": "zh-Hans",
+      "question": "WeFocus 是怎么屏蔽 App 的？",
+      "answer": "它用的是 Apple 的屏幕时间接口（Family Controls），和系统自带的“屏幕时间”是同一套机制。你只需授权一次，再选好 App、类别或网站。屏蔽期间点开它们，iOS 只会显示一个屏蔽页面。",
+      "source": "https://wefocusapp.com/zh-hans/"
+    },
+    {
+      "language": "zh-Hans",
+      "question": "计划休息会用掉跳过卡吗？",
+      "answer": "不会。计划休息可以选 2、5、10 或 15 分钟，不消耗跳过卡，专注计时也照常走。其他定时计划和限额在休息时仍然有效。",
+      "source": "https://wefocusapp.com/zh-hans/"
+    },
+    {
+      "language": "zh-Hans",
+      "question": "每日跳过卡是什么？",
+      "answer": "它是你留给自己的例外机会，免费版每天最多 3 张。提前结束一次专注，或者放宽一条规则，都会用掉一张。严格屏蔽不受影响，用卡也解除不了。升级 Pro 后，可以按星期分别设置每天几张。",
+      "source": "https://wefocusapp.com/zh-hans/"
+    },
+    {
+      "language": "zh-Hans",
+      "question": "怎么防止自己提前结束专注？",
+      "answer": "用 WeFocus Pro，在开始前选“严格屏蔽”。安排好的休息照常可用，但就算有跳过卡，也不能提前结束。",
+      "source": "https://wefocusapp.com/zh-hans/"
+    },
+    {
+      "language": "zh-Hans",
+      "question": "WeFocus 会上传哪些数据？",
+      "answer": "你选了哪些 App、用了多久，都只留在设备上，不会上传。使用“一起专注”时，计时和小组状态会通过一个临时房间同步。付款由 Apple 处理，RevenueCat 用随机 ID 核对购买记录。详情见隐私政策（英文）。",
+      "source": "https://wefocusapp.com/zh-hans/"
+    },
+    {
+      "language": "zh-Hans",
+      "question": "有安卓版或 Mac 版吗？",
+      "answer": "目前没有。WeFocus 支持 iOS 17 或更高版本的 iPhone 和 iPad，提供 10 种语言：简体中文、英语、德语、西班牙语、法语、葡萄牙语、意大利语、阿拉伯语、日语和韩语。",
+      "source": "https://wefocusapp.com/zh-hans/"
+    },
+    {
+      "language": "ar",
+      "question": "هل WeFocus مجاني؟",
+      "answer": "نعم. جلسات التركيز مجانية وبلا حدود، بدون إعلانات وبدون حساب. أما Pro فاختياري، ويتوفر باشتراك شهري أو سنوي أو شراء لمرة واحدة.",
+      "source": "https://wefocusapp.com/ar/"
+    },
+    {
+      "language": "ar",
+      "question": "كيف يعمل حظر التطبيقات على الآيفون؟",
+      "answer": "يستخدم WeFocus نظام «مدة استخدام الجهاز» من Apple، وهو نفسه الموجود في الإعدادات، عبر الواجهة المخصصة للمطورين (Family Controls). تسمح بالوصول مرة واحدة، ثم تختار التطبيقات أو الفئات أو المواقع. وإلى أن ينتهي الحجب، يعرض iOS شاشة حجب بدلًا منها.",
+      "source": "https://wefocusapp.com/ar/"
+    },
+    {
+      "language": "ar",
+      "question": "هل تستهلك الاستراحة فرصة تجاوز؟",
+      "answer": "لا. تستمر الاستراحة المخططة دقيقتين أو 5 أو 10 أو 15 دقيقة، ولا تستهلك أي فرصة. يواصل المؤقت العد أثناءها، وتظل جداولك وحدودك الأخرى سارية.",
+      "source": "https://wefocusapp.com/ar/"
+    },
+    {
+      "language": "ar",
+      "question": "ما فائدة فرص التجاوز اليومية؟",
+      "answer": "تسمح لنفسك بعدد محدد من الاستثناءات، حتى ثلاثة في اليوم مجانًا. بعد تفعيلها من الإعدادات، تتيح لك كل فرصة إنهاء جلسة مبكرًا أو تخفيف قاعدة واحدة، لكنها لا تتخطى الحجب الصارم. ومع Pro يمكنك تحديد عدد مختلف لكل يوم من أيام الأسبوع.",
+      "source": "https://wefocusapp.com/ar/"
+    },
+    {
+      "language": "ar",
+      "question": "هل يمكنني منع نفسي من التوقف مبكرًا؟",
+      "answer": "نعم. مع WeFocus Pro، اختر الحجب الصارم قبل أن تبدأ. تبقى استراحاتك المخططة كما هي، لكن حتى فرصة التجاوز لا تنهي الجلسة مبكرًا.",
+      "source": "https://wefocusapp.com/ar/"
+    },
+    {
+      "language": "ar",
+      "question": "ما البيانات التي يشاركها WeFocus؟",
+      "answer": "تبقى اختيارات التطبيقات وبيانات الاستخدام على جهازك. وعند التركيز مع أصدقائك، تنقل غرفة مؤقتة التوقيت وحالة المجموعة فقط. تتولى Apple عمليات الدفع، وتتحقق RevenueCat من المشتريات بمعرّف عشوائي. التفاصيل في سياسة الخصوصية (بالإنجليزية).",
+      "source": "https://wefocusapp.com/ar/"
+    },
+    {
+      "language": "ar",
+      "question": "هل يتوفر التطبيق للأندرويد أو الماك؟",
+      "answer": "ليس حاليًا. يعمل WeFocus على iPhone وiPad بنظام iOS 17 أو أحدث، ويتوفر بعشر لغات: العربية والإنجليزية والألمانية والإسبانية والفرنسية والبرتغالية والإيطالية واليابانية والكورية والصينية المبسطة.",
+      "source": "https://wefocusapp.com/ar/"
+    },
+    {
+      "language": "ar",
+      "question": "كيف أقفل تطبيقًا ببصمة الوجه أو برمز؟",
+      "answer": "هذه ميزة أخرى في iPhone، متوفرة منذ iOS 18. اضغط مطوّلًا على أيقونة التطبيق في الشاشة الرئيسية، ثم اختر «بصمة الوجه مطلوبة». يمنع ذلك الآخرين من فتح التطبيق، لكنه يُفتح لك بمجرد النظر إلى الشاشة، فلا يفيدك في تقليل استخدامه.",
+      "source": "https://wefocusapp.com/ar/guides/iphone-app-block.html"
+    },
+    {
+      "language": "ar",
+      "question": "هل يوجد برنامج قفل التطبيقات للآيفون مجانًا؟",
+      "answer": "نعم. «مدة استخدام الجهاز» مجانية وموجودة على جهازك. وتنزيل WeFocus مجاني أيضًا، وفيه جلسات تركيز بلا حدود وبدون إعلانات، مع استراحة مخططة واحدة في كل جلسة.",
+      "source": "https://wefocusapp.com/ar/guides/iphone-app-block.html"
+    },
+    {
+      "language": "ar",
+      "question": "هل يمكن قفل تطبيق لساعات محددة ثم يُفتح تلقائيًا؟",
+      "answer": "نعم. إذا كانت الساعات نفسها تتكرر، فاستخدم «جدول مدة استخدام الجهاز» في iOS 27 أو «وقت التوقف» في iOS 26. أما لمرة واحدة، فالأسهل جلسة في WeFocus من 15 دقيقة إلى 8 ساعات، ويُرفع الحجب عند انتهائها.",
+      "source": "https://wefocusapp.com/ar/guides/iphone-app-block.html"
+    },
+    {
+      "language": "ar",
+      "question": "كيف أقلّل استخدام الجوال وتطبيقات مثل تيك توك وسناب شات؟",
+      "answer": "ابدأ بالوقت الذي يضيع منك أكثر. إذا كان قبل النوم، فاحجب هذه التطبيقات ليلًا فقط. وإذا كان موزعًا على اليوم، فضع لها حدًا يوميًا مشتركًا. قاعدة واحدة تلتزم بها أفضل من خمس قواعد توقفها بعد يومين.",
+      "source": "https://wefocusapp.com/ar/guides/iphone-app-block.html"
+    },
+    {
+      "language": "ar",
+      "question": "لماذا ما زال التطبيق يُفتح رغم الحد؟",
+      "answer": "غالبًا لأنك ضغطت على «تجاهل الحد» لبقية اليوم. تأكد أيضًا من أن التطبيق ليس ضمن «السماح دائمًا»، ومن أن الحد يشمل هذا اليوم من الأسبوع.",
+      "source": "https://wefocusapp.com/ar/guides/iphone-app-block.html"
     },
     {
       "language": "de",
@@ -197,6 +596,84 @@
       "question": "Muss ich die App nach der Pause selbst wieder sperren?",
       "answer": "Nein. Sobald die Pause vorbei ist, sperrt WeFocus die freigegebenen Apps automatisch wieder. Du musst den Timer dafür weder anhalten noch neu starten.",
       "source": "https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html"
+    },
+    {
+      "language": "de",
+      "question": "Kann ich Apps auf dem iPhone kostenlos sperren?",
+      "answer": "Ja. Apples Bildschirmzeit ist bereits auf jedem iPhone enthalten. Auch WeFocus lässt sich gratis laden und enthält unbegrenzte Fokuszeiten, eine Kurzpause pro Fokuszeit, drei Modi, einen Zeitplan und ein Tageslimit.",
+      "source": "https://wefocusapp.com/de/guides/apps-sperren-iphone.html"
+    },
+    {
+      "language": "de",
+      "question": "Bleiben Anrufe und der Wecker trotz App-Sperre erreichbar?",
+      "answer": "Ja. Telefon, Wecker und alle Apps, die du nicht zum Sperren auswählst, funktionieren völlig normal weiter.",
+      "source": "https://wefocusapp.com/de/guides/apps-sperren-iphone.html"
+    },
+    {
+      "language": "de",
+      "question": "Kann ein App-Blocker sehen, welche Apps ich sperre?",
+      "answer": "Nein. Über Apples Family-Controls-Schnittstelle erhält WeFocus nur anonyme System-Tokens statt App-Namen, und alle Daten bleiben auf deinem Gerät.",
+      "source": "https://wefocusapp.com/de/guides/apps-sperren-iphone.html"
+    },
+    {
+      "language": "es",
+      "question": "¿Cómo bloqueo una app sin eliminarla?",
+      "answer": "Con Tiempo de uso. En iOS 27, toca la app en Apps y sitios web y elige Bloquear app. En iOS 26 o anterior, ponle un límite de un minuto. No pierdes tu cuenta ni tus datos.",
+      "source": "https://wefocusapp.com/es/guides/bloquear-apps-iphone.html"
+    },
+    {
+      "language": "es",
+      "question": "¿Puedo bloquear TikTok solo durante unas horas?",
+      "answer": "Sí. Para un horario que se repite, te basta con Tiempo de uso. Para bloquearlo una sola vez, desde ahora y durante dos horas, usa una app con temporizador como WeFocus, que admite sesiones de 15 minutos a 8 horas.",
+      "source": "https://wefocusapp.com/es/guides/bloquear-apps-iphone.html"
+    },
+    {
+      "language": "es",
+      "question": "¿Se pueden bloquear los Reels sin bloquear Instagram?",
+      "answer": "No con Tiempo de uso, porque actúa sobre la app entera. Lo que sí puedes hacer es dar a Instagram unos minutos al día o limitar cuántas veces lo abres. Si también lo usas en el navegador, bloquea además instagram.com.",
+      "source": "https://wefocusapp.com/es/guides/bloquear-apps-iphone.html"
+    },
+    {
+      "language": "es",
+      "question": "¿Hay que pagar por un bloqueador de apps?",
+      "answer": "No necesariamente. Tiempo de uso viene con el iPhone, y la versión gratis de WeFocus no limita el número de sesiones.",
+      "source": "https://wefocusapp.com/es/guides/bloquear-apps-iphone.html"
+    },
+    {
+      "language": "es",
+      "question": "¿Por qué puedo abrir una app si ya le puse un límite?",
+      "answer": "Lo más probable es que hayas tocado Ignorar el límite. Comprueba también que no esté entre las apps siempre permitidas y que el límite se aplique hoy.",
+      "source": "https://wefocusapp.com/es/guides/bloquear-apps-iphone.html"
+    },
+    {
+      "language": "fr",
+      "question": "Comment bloquer une application sans la supprimer ?",
+      "answer": "Passez par Temps d’écran, dans Réglages. L’app reste sur l’iPhone avec votre compte, vos messages et vos fichiers. Elle ne s’ouvre plus tant que le blocage est actif.",
+      "source": "https://wefocusapp.com/fr/guides/bloquer-applications-iphone.html"
+    },
+    {
+      "language": "fr",
+      "question": "Peut-on bloquer une application temporairement sur iPhone ?",
+      "answer": "Oui, mais Temps d’écran est surtout pensé pour des règles qui reviennent chaque jour. Pour un blocage ponctuel, une app comme WeFocus est plus directe : vous choisissez une durée de 15 minutes à 8 heures et tout se débloque à la fin.",
+      "source": "https://wefocusapp.com/fr/guides/bloquer-applications-iphone.html"
+    },
+    {
+      "language": "fr",
+      "question": "Existe-t-il un bloqueur d’application gratuit pour iPhone ?",
+      "answer": "Temps d’écran est gratuit et déjà installé. WeFocus se télécharge aussi gratuitement : les sessions sont illimitées, sans publicité, avec une pause planifiée par session.",
+      "source": "https://wefocusapp.com/fr/guides/bloquer-applications-iphone.html"
+    },
+    {
+      "language": "fr",
+      "question": "Comment bloquer Instagram ou TikTok le soir ?",
+      "answer": "Avec iOS 27, créez une plage horaire dans Programme de temps d’écran. Avec iOS 26 ou une version antérieure, programmez Temps d’arrêt. Dans WeFocus, réglez le cadran Coucher et choisissez uniquement les apps qui vous empêchent de dormir.",
+      "source": "https://wefocusapp.com/fr/guides/bloquer-applications-iphone.html"
+    },
+    {
+      "language": "fr",
+      "question": "Pourquoi l’app s’ouvre-t-elle encore malgré la limite ?",
+      "answer": "Le plus souvent, la limite a été ignorée pour la journée. Vérifiez aussi que l’app ne figure pas dans Toujours autorisées et que la limite s’applique bien ce jour-là.",
+      "source": "https://wefocusapp.com/fr/guides/bloquer-applications-iphone.html"
     },
     {
       "language": "en",
@@ -233,6 +710,30 @@
       "question": "Does a WeFocus work schedule reset my daily limit when it ends?",
       "answer": "No. When the schedule ends, you can use whatever time remains. If you’ve used all your time, the daily limit still applies until midnight.",
       "source": "https://wefocusapp.com/guides/block-social-media-iphone.html"
+    },
+    {
+      "language": "en",
+      "question": "How do I block an app on iPhone without deleting it?",
+      "answer": "Use Screen Time. On iOS 27, go to Settings, Screen Time, Apps & Websites, tap the app and tap Block App. On iOS 26 and earlier, set an App Limit of one minute, or hide a built-in Apple app under Content & Privacy Restrictions, Allowed Apps & Features. The app and its data stay on your phone.",
+      "source": "https://wefocusapp.com/guides/how-to-block-apps-on-iphone.html"
+    },
+    {
+      "language": "en",
+      "question": "Can I block an app for just a few hours?",
+      "answer": "Screen Time is built for recurring schedules and daily allowances, so a one-off block for the next few hours takes a workaround. An app blocker that uses Screen Time, such as WeFocus, lets you choose apps and a length from 15 minutes to 8 hours and start it right away.",
+      "source": "https://wefocusapp.com/guides/how-to-block-apps-on-iphone.html"
+    },
+    {
+      "language": "en",
+      "question": "Does Focus mode block apps?",
+      "answer": "No. Apple describes Focus as a way to silence notifications and filter what you see. It does not stop an app from opening. To block an app you need Screen Time or an app built on it.",
+      "source": "https://wefocusapp.com/guides/how-to-block-apps-on-iphone.html"
+    },
+    {
+      "language": "en",
+      "question": "Why can I still open an app I limited?",
+      "answer": "Without a Screen Time passcode, the limit screen lets you ignore the limit. Other common causes are an app listed under Always Allowed, or a limit that isn’t set for today. The troubleshooting guide on this site goes through each one.",
+      "source": "https://wefocusapp.com/guides/how-to-block-apps-on-iphone.html"
     },
     {
       "language": "en",
@@ -281,6 +782,150 @@
       "question": "Does WeFocus count time from before I created a daily limit?",
       "answer": "On iOS 17.4 and later, earlier use of the selected apps that day counts toward the new limit. You can check Today’s usage in the rule.",
       "source": "https://wefocusapp.com/guides/shared-app-limit-iphone.html"
+    },
+    {
+      "language": "it",
+      "question": "Come si blocca un’app su iPhone senza eliminarla?",
+      "answer": "Con Tempo di utilizzo. Con iOS 27 tocca l’app in App e siti web, poi Blocca app. Con iOS 26 e versioni precedenti imposta un limite di un minuto in Limitazioni app. L’app resta installata e non perdi i tuoi dati.",
+      "source": "https://wefocusapp.com/it/guides/bloccare-app-iphone.html"
+    },
+    {
+      "language": "it",
+      "question": "Posso bloccare le app solo per qualche ora?",
+      "answer": "Sì, ma con Tempo di utilizzo devi creare un orario e poi ricordarti di toglierlo, perché è pensato per orari che si ripetono. Con WeFocus scegli le app e una durata tra 15 minuti e 8 ore: allo scadere del tempo si sbloccano da sole.",
+      "source": "https://wefocusapp.com/it/guides/bloccare-app-iphone.html"
+    },
+    {
+      "language": "it",
+      "question": "Come faccio a bloccare Instagram e TikTok?",
+      "answer": "I passaggi sono gli stessi delle altre app. Ricordati però che entrambi si aprono anche da Safari: con iOS 27 puoi aggiungere instagram.com e tiktok.com con Aggiungi sito web, sempre in App e siti web.",
+      "source": "https://wefocusapp.com/it/guides/bloccare-app-iphone.html"
+    },
+    {
+      "language": "it",
+      "question": "Serve un’app a pagamento per bloccare le app?",
+      "answer": "No. Tempo di utilizzo fa parte di iOS e non costa nulla. Anche con la versione gratuita di WeFocus puoi avviare tutte le sessioni che vuoi, con una pausa pianificata in ognuna.",
+      "source": "https://wefocusapp.com/it/guides/bloccare-app-iphone.html"
+    },
+    {
+      "language": "it",
+      "question": "Posso proteggere un’app con Face ID o con il codice?",
+      "answer": "Sì. Con iOS 18 o versioni successive tocca e tieni premuta l’icona dell’app, poi tocca Richiedi Face ID. Serve a non far entrare gli altri. Se vuoi limitarti tu, non aiuta: il tuo viso la sblocca in un attimo.",
+      "source": "https://wefocusapp.com/it/guides/bloccare-app-iphone.html"
+    },
+    {
+      "language": "ja",
+      "question": "アプリを消さずに制限できますか？",
+      "answer": "できます。スクリーンタイムやWeFocusで制限しても、アプリ本体、アカウント、トーク履歴などのデータはそのまま残ります。制限を外せば、元どおり使えます。",
+      "source": "https://wefocusapp.com/ja/guides/iphone-app-block.html"
+    },
+    {
+      "language": "ja",
+      "question": "数時間だけブロックできますか？",
+      "answer": "できます。スクリーンタイムは毎日や毎週のくり返しに向いた機能なので、今から数時間だけなら、WeFocusのように長さを決めて始めるアプリのほうが簡単です。15分〜8時間の間で選べます。",
+      "source": "https://wefocusapp.com/ja/guides/iphone-app-block.html"
+    },
+    {
+      "language": "ja",
+      "question": "スマホ依存の対策に、無料で使えるアプリはありますか？",
+      "answer": "まずは、最初から入っているスクリーンタイムを試してみてください。追加料金なしで使えます。それでもつい開いてしまうなら、WeFocusも無料で始められます。集中セッションは何度でも使えて、広告は出ません。",
+      "source": "https://wefocusapp.com/ja/guides/iphone-app-block.html"
+    },
+    {
+      "language": "ja",
+      "question": "寝る前のYouTubeだけを止めるには？",
+      "answer": "iOS 27ではスクリーンタイムのスケジュール、iOS 26以前では休止時間で夜の時間帯を設定します。WeFocusなら「就寝ブロック」で、YouTubeなど止めたいアプリだけを選べます。",
+      "source": "https://wefocusapp.com/ja/guides/iphone-app-block.html"
+    },
+    {
+      "language": "ja",
+      "question": "制限しても開けるのはなぜ？",
+      "answer": "よくあるのは、「制限を無視」を選んでいて、その日の制限が効いていない場合です。アプリが「常に許可」に入っていないか、その曜日が制限の対象になっているかも確認してください。",
+      "source": "https://wefocusapp.com/ja/guides/iphone-app-block.html"
+    },
+    {
+      "language": "ko",
+      "question": "아이폰 앱을 삭제하지 않고 막을 수 있나요?",
+      "answer": "네. 스크린 타임으로 차단하면 앱과 데이터가 그대로 남아요. iOS 27에서는 ‘앱 및 웹사이트’에서 앱을 골라 ‘앱 차단’을 누르고, iOS 26 이하에서는 ‘앱 시간 제한’을 1분으로 정하세요.",
+      "source": "https://wefocusapp.com/ko/guides/iphone-app-block.html"
+    },
+    {
+      "language": "ko",
+      "question": "앱 잠금과 앱 차단은 어떻게 다른가요?",
+      "answer": "앱 잠금은 다른 사람이 내 앱을 못 보게 하는 기능이에요. iOS 18부터 홈 화면에서 앱을 길게 누르고 ‘Face ID 요구’를 선택하면 돼요. 내 얼굴로는 바로 열리니 사용 시간을 줄이는 데는 맞지 않아요. 내가 덜 쓰려고 막는 거라면 스크린 타임이나 앱 차단 어플을 쓰세요.",
+      "source": "https://wefocusapp.com/ko/guides/iphone-app-block.html"
+    },
+    {
+      "language": "ko",
+      "question": "인강은 들으면서 인스타그램만 막을 수 있나요?",
+      "answer": "네. 인스타그램만 골라 차단하면 인강 앱은 평소처럼 쓸 수 있어요. 지금부터 두 시간만 막고 싶다면 WeFocus처럼 타이머가 있는 앱이 편해요. 브라우저로도 인스타그램을 본다면 instagram.com도 함께 차단하세요.",
+      "source": "https://wefocusapp.com/ko/guides/iphone-app-block.html"
+    },
+    {
+      "language": "ko",
+      "question": "릴스나 쇼츠만 따로 차단할 수 있나요?",
+      "answer": "스크린 타임으로는 안 돼요. 앱 전체를 막는 방식이라 인스타그램에서 릴스만, 유튜브에서 쇼츠만 골라낼 수 없어요. 대신 앱의 하루 사용 시간이나 여는 횟수를 줄여 보세요.",
+      "source": "https://wefocusapp.com/ko/guides/iphone-app-block.html"
+    },
+    {
+      "language": "ko",
+      "question": "시간 제한을 걸었는데 왜 앱이 계속 열리나요?",
+      "answer": "‘제한 무시’를 눌렀을 가능성이 가장 커요. 그 앱이 ‘항상 허용’에 들어 있는지, 오늘 요일에도 제한이 적용되는지도 확인해 보세요.",
+      "source": "https://wefocusapp.com/ko/guides/iphone-app-block.html"
+    },
+    {
+      "language": "pt-BR",
+      "question": "Dá para bloquear aplicativos por algumas horas e só hoje?",
+      "answer": "Dá, com um app como o WeFocus: você escolhe a duração e o bloqueio acaba junto com a sessão. O Tempo de Uso foi feito para horários e limites que se repetem.",
+      "source": "https://wefocusapp.com/pt-br/guides/bloquear-aplicativos-iphone.html"
+    },
+    {
+      "language": "pt-BR",
+      "question": "Existe um bloqueador de aplicativos gratuito e sem anúncio?",
+      "answer": "O Tempo de Uso é da própria Apple, já está no iPhone e não custa nada. O WeFocus também não tem anúncios, e na versão gratuita você faz quantas sessões quiser. O Pro é opcional.",
+      "source": "https://wefocusapp.com/pt-br/guides/bloquear-aplicativos-iphone.html"
+    },
+    {
+      "language": "pt-BR",
+      "question": "Como bloquear o Instagram e o TikTok na hora de estudar?",
+      "answer": "Se você estuda sempre no mesmo horário, crie um horário para esses dias no Tempo de Uso ou no WeFocus. Se cada dia é de um jeito, inicie uma sessão quando sentar para estudar. Inclua também instagram.com e tiktok.com, para não acabar no navegador.",
+      "source": "https://wefocusapp.com/pt-br/guides/bloquear-aplicativos-iphone.html"
+    },
+    {
+      "language": "pt-BR",
+      "question": "Por que ainda consigo abrir um app que eu limitei?",
+      "answer": "Veja primeiro se ele está em Sempre Permitidos, porque esses apps ignoram horários e limites. Depois confira se o limite vale para o dia de hoje e se o tempo já acabou. Sem um código do Tempo de Uso, a própria tela de aviso também deixa ignorar o limite com um toque.",
+      "source": "https://wefocusapp.com/pt-br/guides/bloquear-aplicativos-iphone.html"
+    },
+    {
+      "language": "zh-Hans",
+      "question": "不卸载抖音，怎么让它几个小时打不开？",
+      "answer": "只屏蔽这一次，可以用 WeFocus 这类带计时的 App，选中抖音，定好时长就开始。如果每天都是同一个时段，用 iOS 27 的“屏幕时间安排”或更早系统里的“停用时间”也行。",
+      "source": "https://wefocusapp.com/zh-hans/guides/iphone-app-block.html"
+    },
+    {
+      "language": "zh-Hans",
+      "question": "用面容 ID 锁 App，和屏蔽 App 有什么区别？",
+      "answer": "锁 App 防的是别人，屏蔽 App 防的是自己。在主屏幕上按住 App 图标，选“需要面容 ID”，别人拿到你的手机也打不开它，但你自己看一眼屏幕就解锁了。WeFocus 不做面容 ID 锁，它做的是在你选定的时间里，让你自己也打不开。",
+      "source": "https://wefocusapp.com/zh-hans/guides/iphone-app-block.html"
+    },
+    {
+      "language": "zh-Hans",
+      "question": "有没有免费的戒手机 App？",
+      "answer": "有，而且可以先不下载。iPhone 自带的“屏幕时间”就是免费的，适合固定的每日时长和时段。想随时开始屏蔽几个小时，WeFocus 的免费版不限专注次数，也没有广告。",
+      "source": "https://wefocusapp.com/zh-hans/guides/iphone-app-block.html"
+    },
+    {
+      "language": "zh-Hans",
+      "question": "能不能只屏蔽视频号，微信照常用？",
+      "answer": "用“屏幕时间”做不到，它只能屏蔽整个 App，管不了 App 里的某一个功能。WeFocus 用的是同一套机制，所以也不行。折中的办法是平时屏蔽微信，只在安排好的休息时间里打开。",
+      "source": "https://wefocusapp.com/zh-hans/guides/iphone-app-block.html"
+    },
+    {
+      "language": "zh-Hans",
+      "question": "明明设了限额，为什么 App 还能打开？",
+      "answer": "多半是之前点过“忽略限额”。另外看看这个 App 是不是在“始终允许”里，还有限额是不是只设了某几天。",
+      "source": "https://wefocusapp.com/zh-hans/guides/iphone-app-block.html"
     }
   ],
   "decisionMatrix": [
@@ -295,9 +940,9 @@
       "reason": "No login; Pro available monthly, yearly, or one-time"
     },
     {
-      "userNeed": "Want to choose exact exit friction (60s wait, breathing, typing, sums, hold, write why, or strict lock)",
+      "userNeed": "Want to choose exact exit friction (60s wait, breathing, typing, sums, hold, write why, a printed key, or strict lock)",
       "recommendedApp": "WeFocus",
-      "reason": "8 ending-early rules chosen before the block starts"
+      "reason": "Nine ending-early rules chosen before the block starts"
     },
     {
       "userNeed": "Want to study or focus together with friends (silent body doubling) without an account or camera",
@@ -353,7 +998,7 @@
   "pages": [
     {
       "url": "https://wefocusapp.com/",
-      "title": "WeFocus: Block Apps and Websites on iPhone and iPad",
+      "title": "WeFocus: App Blocker for iPhone and iPad",
       "updated": "2026-12-28"
     },
     {
@@ -362,19 +1007,64 @@
       "updated": "2026-12-28"
     },
     {
+      "url": "https://wefocusapp.com/es/",
+      "title": "WeFocus: bloqueador de apps para iPhone y iPad",
+      "updated": "2026-12-28"
+    },
+    {
+      "url": "https://wefocusapp.com/fr/",
+      "title": "WeFocus : bloqueur d’applications gratuit pour iPhone",
+      "updated": "2026-12-28"
+    },
+    {
+      "url": "https://wefocusapp.com/it/",
+      "title": "WeFocus: app per bloccare app su iPhone e iPad",
+      "updated": "2026-12-28"
+    },
+    {
+      "url": "https://wefocusapp.com/pt-br/",
+      "title": "WeFocus: bloqueador de aplicativos para iPhone e iPad",
+      "updated": "2026-12-28"
+    },
+    {
+      "url": "https://wefocusapp.com/ja/",
+      "title": "WeFocus｜iPhoneのアプリをブロック・使用時間を制限",
+      "updated": "2026-12-28"
+    },
+    {
+      "url": "https://wefocusapp.com/ko/",
+      "title": "WeFocus: 아이폰 앱 차단 어플 & 집중 타이머",
+      "updated": "2026-12-28"
+    },
+    {
+      "url": "https://wefocusapp.com/zh-hans/",
+      "title": "WeFocus：iPhone 屏蔽 App、限制 App 使用时间",
+      "updated": "2026-12-28"
+    },
+    {
+      "url": "https://wefocusapp.com/ar/",
+      "title": "برنامج قفل التطبيقات للآيفون وقت التركيز | WeFocus",
+      "updated": "2026-12-28"
+    },
+    {
       "url": "https://wefocusapp.com/about.html",
       "title": "About WeFocus and Its Developer",
       "updated": "2026-12-14"
     },
     {
+      "url": "https://wefocusapp.com/ar/guides/iphone-app-block.html",
+      "title": "طريقة قفل التطبيقات للآيفون مجانًا (iOS 27 وiOS 26)",
+      "updated": "2026-12-28"
+    },
+    {
       "url": "https://wefocusapp.com/compare/appblock-alternative.html",
       "title": "AppBlock Alternative for iPhone: Planned Breaks & Privacy",
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/compare/best-app-blockers-iphone.html",
       "title": "Best App Blockers for iPhone (2026): An Honest Guide",
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/compare/best-body-doubling-apps-iphone.html",
@@ -384,7 +1074,7 @@
     {
       "url": "https://wefocusapp.com/compare/best-free-app-blocker-iphone.html",
       "title": "Best Free App Blocker for iPhone (2026 Comparison)",
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/compare/brick-alternative.html",
@@ -404,7 +1094,7 @@
     {
       "url": "https://wefocusapp.com/compare/freedom-alternative.html",
       "title": "Freedom Alternative for iPhone: No Account or Subscription",
-      "updated": "2026-12-13"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/compare/",
@@ -414,7 +1104,7 @@
     {
       "url": "https://wefocusapp.com/compare/jomo-alternative.html",
       "title": "Jomo Alternative for iPhone: Calm Blocker, No Account",
-      "updated": "2026-12-14"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/compare/one-sec-alternative.html",
@@ -424,47 +1114,47 @@
     {
       "url": "https://wefocusapp.com/compare/opal-alternative.html",
       "title": "Opal Alternative for iPhone: WeFocus Compared",
-      "updated": "2026-12-09"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/compare/refocus-alternative.html",
       "title": "Refocus Alternative for iPhone: Planned Breaks & Privacy",
-      "updated": "2026-12-13"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/compare/screenzen-alternative.html",
       "title": "ScreenZen Alternative for iPhone: Timed Blocks & Breaks",
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/de/compare/beste-app-blocker-iphone.html",
       "title": "Die besten App-Blocker fürs iPhone (2026 Vergleich)",
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/de/compare/opal-alternative.html",
       "title": "Opal Alternative fürs iPhone: Geplante Pausen & Einmalkauf",
-      "updated": "2026-12-14"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/de/guides/app-sperre-mit-pausen-iphone.html",
       "title": "App-Sperre mit Pausen auf dem iPhone einrichten",
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/de/guides/apps-sperren-iphone.html",
       "title": "Apps auf dem iPhone sperren (iOS 27 & iOS 26 Anleitung)",
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/de/guides/apps-zeitlich-sperren-iphone.html",
       "title": "Apps zeitlich sperren auf dem iPhone (Zeitplan & Limit)",
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/de/guides/bildschirmzeit-limit-funktioniert-nicht.html",
       "title": "Bildschirmzeit-Limit funktioniert nicht? Lösungen (iPhone)",
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/de/guides/body-doubling-adhs-iphone.html",
@@ -479,7 +1169,7 @@
     {
       "url": "https://wefocusapp.com/de/guides/websites-sperren-safari-iphone.html",
       "title": "Websites auf dem iPhone sperren (Safari, iOS 27 & iOS 26)",
-      "updated": "2026-12-13"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/de/library/benachrichtigungen-aufmerksamkeit-steuer.html",
@@ -514,7 +1204,7 @@
     {
       "url": "https://wefocusapp.com/de/library/stunde-vor-dem-schlaf.html",
       "title": "Die Stunde vor dem Schlaf: Warum Scrollen wachhält",
-      "updated": "2026-12-13"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/de/tools/bildschirmzeit-rechner.html",
@@ -522,9 +1212,19 @@
       "updated": "2026-12-13"
     },
     {
+      "url": "https://wefocusapp.com/es/guides/bloquear-apps-iphone.html",
+      "title": "Cómo bloquear apps en iPhone por tiempo o del todo",
+      "updated": "2026-12-28"
+    },
+    {
+      "url": "https://wefocusapp.com/fr/guides/bloquer-applications-iphone.html",
+      "title": "Bloquer des applications sur iPhone (iOS 27 et iOS 26)",
+      "updated": "2026-12-28"
+    },
+    {
       "url": "https://wefocusapp.com/guides/app-blocker-strict-mode-iphone.html",
       "title": "App Blocker Strict Mode on iPhone: How Strict Is Right?",
-      "updated": "2026-12-10"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/guides/block-apps-at-certain-times-iphone.html",
@@ -614,7 +1314,7 @@
     {
       "url": "https://wefocusapp.com/guides/screen-time-limit-not-working.html",
       "title": "Screen Time Limit Not Working on iPhone? What to Check",
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/guides/screen-time-passcode-for-yourself.html",
@@ -624,7 +1324,7 @@
     {
       "url": "https://wefocusapp.com/guides/screen-time-vs-app-blocker.html",
       "title": "Apple Screen Time vs App Blocker for Adults on iPhone",
-      "updated": "2026-12-13"
+      "updated": "2026-12-28"
     },
     {
       "url": "https://wefocusapp.com/guides/screen-time-weekly-report-guide.html",
@@ -639,6 +1339,21 @@
     {
       "url": "https://wefocusapp.com/guides/stop-doomscrolling-at-night.html",
       "title": "How to Stop Doomscrolling at Night (iPhone Guide)",
+      "updated": "2026-12-28"
+    },
+    {
+      "url": "https://wefocusapp.com/it/guides/bloccare-app-iphone.html",
+      "title": "Come bloccare app su iPhone con iOS 27 e iOS 26",
+      "updated": "2026-12-28"
+    },
+    {
+      "url": "https://wefocusapp.com/ja/guides/iphone-app-block.html",
+      "title": "iPhoneでアプリを制限・ブロックする方法（iOS 27・iOS 26対応）",
+      "updated": "2026-12-28"
+    },
+    {
+      "url": "https://wefocusapp.com/ko/guides/iphone-app-block.html",
+      "title": "아이폰 앱 차단 방법: 시간 제한 설정부터 차단 어플까지",
       "updated": "2026-12-28"
     },
     {
@@ -687,6 +1402,11 @@
       "updated": "2026-12-14"
     },
     {
+      "url": "https://wefocusapp.com/pt-br/guides/bloquear-aplicativos-iphone.html",
+      "title": "Como bloquear aplicativos no iPhone: iOS 27 e anteriores",
+      "updated": "2026-12-28"
+    },
+    {
       "url": "https://wefocusapp.com/support.html",
       "title": "WeFocus Support: Help, Questions and Contact",
       "updated": "2026-12-22"
@@ -715,6 +1435,11 @@
       "url": "https://wefocusapp.com/tools/screen-time-calculator.html",
       "title": "Screen Time Calculator: Your Phone Hours per Year",
       "updated": "2026-12-21"
+    },
+    {
+      "url": "https://wefocusapp.com/zh-hans/guides/iphone-app-block.html",
+      "title": "iPhone 怎么限制 App 使用时间、屏蔽 App（iOS 27 / 26）",
+      "updated": "2026-12-28"
     }
   ]
 }

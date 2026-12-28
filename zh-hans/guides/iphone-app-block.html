@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>iPhone 怎么限制 App 使用时间、屏蔽 App（iOS 27 / 26）</title>
+<meta name="description" content="不用卸载，也能让抖音、小红书打不开。iOS 27 和 iOS 26 的“屏幕时间”设置步骤，限额为什么总被自己忽略，以及怎么只屏蔽几个小时。">
+<link rel="canonical" href="https://wefocusapp.com/zh-hans/guides/iphone-app-block.html">
+<link rel="alternate" hreflang="en" href="https://wefocusapp.com/guides/how-to-block-apps-on-iphone.html">
+<link rel="alternate" hreflang="de" href="https://wefocusapp.com/de/guides/apps-sperren-iphone.html">
+<link rel="alternate" hreflang="es" href="https://wefocusapp.com/es/guides/bloquear-apps-iphone.html">
+<link rel="alternate" hreflang="fr" href="https://wefocusapp.com/fr/guides/bloquer-applications-iphone.html">
+<link rel="alternate" hreflang="it" href="https://wefocusapp.com/it/guides/bloccare-app-iphone.html">
+<link rel="alternate" hreflang="pt-BR" href="https://wefocusapp.com/pt-br/guides/bloquear-aplicativos-iphone.html">
+<link rel="alternate" hreflang="ja" href="https://wefocusapp.com/ja/guides/iphone-app-block.html">
+<link rel="alternate" hreflang="ko" href="https://wefocusapp.com/ko/guides/iphone-app-block.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://wefocusapp.com/zh-hans/guides/iphone-app-block.html">
+<link rel="alternate" hreflang="ar" href="https://wefocusapp.com/ar/guides/iphone-app-block.html">
+<link rel="alternate" hreflang="x-default" href="https://wefocusapp.com/guides/how-to-block-apps-on-iphone.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6748588045">
+<meta name="theme-color" content="#F1EDE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E0E0D" media="(prefers-color-scheme: dark)">
+<meta name="author" content="Mohamed Elatabany">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="WeFocus">
+<meta property="og:title" content="iPhone 怎么限制 App 使用时间、屏蔽 App（iOS 27 / 26）">
+<meta property="og:description" content="不用卸载，也能让抖音、小红书打不开。iOS 27 和 iOS 26 的“屏幕时间”设置步骤，限额为什么总被自己忽略，以及怎么只屏蔽几个小时。">
+<meta property="og:url" content="https://wefocusapp.com/zh-hans/guides/iphone-app-block.html">
+<meta property="og:image" content="https://wefocusapp.com/assets/og-zh-hans.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="WeFocus：黄色背景前，一只黑猫抱着装满 App 的 iPhone">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="iPhone 怎么限制 App 使用时间、屏蔽 App（iOS 27 / 26）">
+<meta name="twitter:description" content="不用卸载，也能让抖音、小红书打不开。iOS 27 和 iOS 26 的“屏幕时间”设置步骤，限额为什么总被自己忽略，以及怎么只屏蔽几个小时。">
+<meta name="twitter:image" content="https://wefocusapp.com/assets/og-zh-hans.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="alternate" type="text/plain" title="WeFocus LLM summary" href="https://wefocusapp.com/llms.txt">
+<link rel="alternate" type="application/json" title="WeFocus verified facts" href="https://wefocusapp.com/facts.json">
+<link rel="alternate" type="application/atom+xml" title="WeFocus guides and tools" href="https://wefocusapp.com/feed.xml">
+<link rel="stylesheet" href="../../assets/style.css?v=11">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://wefocusapp.com/about.html#author",
+   "name": "Mohamed Elatabany",
+   "url": "https://wefocusapp.com/about.html",
+   "jobTitle": "Independent iOS developer",
+   "knowsAbout": [
+    "iOS development",
+    "Apple Screen Time API",
+    "Family Controls",
+    "Digital wellbeing"
+   ],
+   "sameAs": [
+    "https://github.com/Atabany"
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "iPhone 怎么限制 App 使用时间",
+   "description": "不用卸载，也能让抖音、小红书打不开。iOS 27 和 iOS 26 的“屏幕时间”设置步骤，限额为什么总被自己忽略，以及怎么只屏蔽几个小时。",
+   "url": "https://wefocusapp.com/zh-hans/guides/iphone-app-block.html",
+   "image": "https://wefocusapp.com/assets/og-zh-hans.png",
+   "datePublished": "2026-12-28",
+   "dateModified": "2026-12-28",
+   "inLanguage": "zh-Hans",
+   "author": {
+    "@id": "https://wefocusapp.com/about.html#author"
+   },
+   "publisher": {
+    "@id": "https://wefocusapp.com/about.html#author"
+   },
+   "mainEntityOfPage": "https://wefocusapp.com/zh-hans/guides/iphone-app-block.html",
+   "about": {
+    "@type": "Thing",
+    "name": "在 iPhone 上屏蔽让人分心的 App"
+   },
+   "mentions": {
+    "@id": "https://wefocusapp.com/#app"
+   },
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     "h1",
+     ".answer"
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "url": "https://wefocusapp.com/zh-hans/guides/iphone-app-block.html",
+   "inLanguage": "zh-Hans",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "不卸载抖音，怎么让它几个小时打不开？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "只屏蔽这一次，可以用 WeFocus 这类带计时的 App，选中抖音，定好时长就开始。如果每天都是同一个时段，用 iOS 27 的“屏幕时间安排”或更早系统里的“停用时间”也行。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "用面容 ID 锁 App，和屏蔽 App 有什么区别？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "锁 App 防的是别人，屏蔽 App 防的是自己。在主屏幕上按住 App 图标，选“需要面容 ID”，别人拿到你的手机也打不开它，但你自己看一眼屏幕就解锁了。WeFocus 不做面容 ID 锁，它做的是在你选定的时间里，让你自己也打不开。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "有没有免费的戒手机 App？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "有，而且可以先不下载。iPhone 自带的“屏幕时间”就是免费的，适合固定的每日时长和时段。想随时开始屏蔽几个小时，WeFocus 的免费版不限专注次数，也没有广告。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "能不能只屏蔽视频号，微信照常用？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "用“屏幕时间”做不到，它只能屏蔽整个 App，管不了 App 里的某一个功能。WeFocus 用的是同一套机制，所以也不行。折中的办法是平时屏蔽微信，只在安排好的休息时间里打开。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "明明设了限额，为什么 App 还能打开？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "多半是之前点过“忽略限额”。另外看看这个 App 是不是在“始终允许”里，还有限额是不是只设了某几天。"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://wefocusapp.com/zh-hans/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "iPhone 怎么限制 App 使用时间",
+     "item": "https://wefocusapp.com/zh-hans/guides/iphone-app-block.html"
+    }
+   ]
+  }
+ ]
+}</script>
+<script src="../../assets/app-bar.js?v=5" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到<wbr>正文</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="../../zh-hans/"><img src="../../assets/icon-96.png" width="32" height="32" alt=""><span>WeFocus</span></a>
+    <nav class="main-nav" aria-label="主导航"><a href="../../zh-hans/guides/iphone-app-block.html">屏蔽教程</a><a href="../../zh-hans/#pro">免费<wbr>版<wbr>与 Pro</a><a href="../../zh-hans/#questions">常<wbr>见问题</a></nav>
+    <details class="nav-menu lang-menu"><summary aria-label="语言: 简体中文">ZH</summary><nav aria-label="语言"><a href="../../guides/how-to-block-apps-on-iphone.html" hreflang="en" lang="en">English</a><a href="../../de/guides/apps-sperren-iphone.html" hreflang="de" lang="de">Deutsch</a><a href="../../es/guides/bloquear-apps-iphone.html" hreflang="es" lang="es">Español</a><a href="../../fr/guides/bloquer-applications-iphone.html" hreflang="fr" lang="fr">Français</a><a href="../../it/guides/bloccare-app-iphone.html" hreflang="it" lang="it">Italiano</a><a href="../../pt-br/guides/bloquear-aplicativos-iphone.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../../ja/guides/iphone-app-block.html" hreflang="ja" lang="ja">日<wbr>本<wbr>語</a><a href="../../ko/guides/iphone-app-block.html" hreflang="ko" lang="ko">한국어</a><a href="../../zh-hans/guides/iphone-app-block.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体<wbr>中<wbr>文</a><a href="../../ar/guides/iphone-app-block.html" hreflang="ar" lang="ar">العربية</a></nav></details>
+    <details class="nav-menu page-menu"><summary>菜单</summary><nav aria-label="菜单"><a href="../../zh-hans/guides/iphone-app-block.html">屏蔽教程</a><a href="../../zh-hans/#pro">免费<wbr>版<wbr>与 Pro</a><a href="../../zh-hans/#questions">常<wbr>见问题</a><a href="../../support.html" hreflang="en">支持</a></nav></details>
+    <a class="badge-link header-badge" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-zh-hans-g-iphone-app-block&amp;mt=8"><img src="../../assets/app-store-badge-zh-Hans.svg" width="120" height="40" alt="在 App Store 下载"></a>
+  </div>
+</header>
+<main id="main" class="wrap article">
+  <nav class="crumbs" aria-label="当前位置"><a href="../../zh-hans/">首页</a> <span aria-hidden="true">/</span> <span aria-current="page">iPhone 怎么<wbr>限制 App 使用<wbr>时间</span></nav>
+  <article>
+    <h1>iPhone 怎么<wbr>限制 App 使用<wbr>时间</h1>
+    <p class="lead">抖音、<wbr>小红书<wbr>一刷<wbr>就<wbr>停不<wbr>下来，<wbr>又<wbr>不想<wbr>卸载？<wbr>先用 iPhone 自带<wbr>的<wbr>“屏幕<wbr>时间”。<wbr>如果<wbr>限额<wbr>总<wbr>被<wbr>自己<wbr>点掉，<wbr>后面<wbr>还有<wbr>更<wbr>管用<wbr>的<wbr>办法。</p>
+    <p class="byline">作者：<a href="../../about.html" rel="author" hreflang="en">Mohamed Elatabany</a>，<wbr>We<wbr>Focus 开发者 · 更新于 <time datetime="2026-12-28">2026 年 12 月</time></p>
+    <nav class="toc" aria-label="本页内容"><p class="toc-title">本<wbr>页内容</p><ol><li><a href="#ios-27">iOS 27：<wbr>屏蔽 App，<wbr>或<wbr>限制<wbr>每天<wbr>用<wbr>多久</a></li><li><a href="#ios-26">iOS 26 及<wbr>更早：<wbr>用 App 限额</a></li><li><a href="#focus-mode">打开<wbr>专注模式，<wbr>能屏蔽 App 吗？</a></li><li><a href="#ignore-limit">为什么<wbr>设<wbr>了<wbr>限额，<wbr>还是<wbr>管不住<wbr>自己</a></li><li><a href="#wefocus">只想<wbr>屏蔽<wbr>几个<wbr>小时：<wbr>用 WeFocus</a></li><li><a href="#faq">大家<wbr>常问<wbr>的</a></li><li><a href="#sources">参考资料</a></li></ol></nav>
+    <div class="answer"><p><strong>简单<wbr>说：</strong>在 iOS 27 上，<wbr>打开 <span class="path">设置 → 屏幕<wbr>时间 → App<wbr>与<wbr>网站</span>，<wbr>点进想<wbr>屏蔽<wbr>的 A<wbr>pp，<wbr>再点<strong>屏蔽App</strong>。<wbr>iOS 26 及<wbr>更早<wbr>的<wbr>系统<wbr>没有<wbr>这个<wbr>按钮，<wbr>可以<wbr>在<strong>App限额</strong>里<wbr>把<wbr>每天<wbr>的<wbr>时间<wbr>设成 1 分钟。<wbr>如果<wbr>只想<wbr>在<wbr>学习<wbr>或<wbr>上班<wbr>的<wbr>几个<wbr>小时<wbr>里<wbr>屏蔽，<wbr>用<wbr>带<wbr>计时<wbr>的<wbr>屏蔽类 App 更方便。</p></div>
+
+<p>有些<wbr>教程<wbr>里<wbr>写<wbr>的<wbr>是<wbr>“屏幕<wbr>使用<wbr>时间”，<wbr>那<wbr>是<wbr>老系<wbr>统里<wbr>的<wbr>叫法，<wbr>和<wbr>现在<wbr>的<wbr>“屏幕<wbr>时间”<wbr>是<wbr>同<wbr>一个<wbr>功能。<wbr>各<wbr>版本<wbr>的<wbr>菜单<wbr>不太<wbr>一样，<wbr>先<wbr>在 <span class="path">设置 → 通用 → 关于<wbr>本机</span> 里<wbr>看看<wbr>自己<wbr>的 iOS 版本，<wbr>再往<wbr>下找。</p>
+
+<h2 id="ios-27">iOS 27：<wbr>屏蔽 App，<wbr>或<wbr>限制<wbr>每天<wbr>用<wbr>多久</h2>
+<p>如果<wbr>从<wbr>没<wbr>用<wbr>过<wbr>“屏幕<wbr>时间”，<wbr>先进<wbr>去<wbr>点<wbr>一下<strong>打开<wbr>App<wbr>与网站<wbr>活动</strong>。<wbr>然后：</p>
+<ol class="steps">
+  <li>打开 <span class="path">设置 → 屏幕<wbr>时间 → App<wbr>与<wbr>网站</span>。</li>
+  <li>找到<wbr>要<wbr>屏蔽<wbr>的 A<wbr>pp，<wbr>比如抖音，<wbr>点<wbr>进去。</li>
+  <li>点<strong>屏蔽App</strong>。<wbr>之后<wbr>它<wbr>就<wbr>打<wbr>不开<wbr>了，<wbr>直到<wbr>你<wbr>重新<wbr>允许。<wbr>账号<wbr>和<wbr>数据<wbr>都<wbr>还在。</li>
+</ol>
+<p>不想<wbr>完全<wbr>屏蔽，<wbr>还有<wbr>两种<wbr>办法，<wbr>也<wbr>都<wbr>在<wbr>“屏幕<wbr>时间”<wbr>里：</p>
+<ul class="tight">
+  <li><strong>限制<wbr>每天<wbr>的<wbr>时长：</strong>用<strong>时间<wbr>额度</strong>。<wbr>它<wbr>按类<wbr>别<wbr>计算，<wbr>比如<wbr>“社交<wbr>媒体”<wbr>或<wbr>“游戏”。<wbr>想单<wbr>独限制<wbr>一个 App，<wbr>就<wbr>在<strong>App<wbr>与<wbr>网站</strong>里<wbr>点<wbr>进<wbr>它，<wbr>选<strong>移动到<wbr>新类别</strong>，<wbr>再给<wbr>这个<wbr>类别<wbr>设定<wbr>时间。</li>
+  <li><strong>只<wbr>在<wbr>固定<wbr>时段<wbr>限制：</strong>用<strong>屏幕<wbr>时间<wbr>安排</strong>。<wbr>可以<wbr>给<wbr>工作、<wbr>晚餐、<wbr>睡前<wbr>各设<wbr>一个<wbr>时间<wbr>窗口，<wbr>再选<wbr>每个<wbr>窗口<wbr>里<wbr>能<wbr>用<wbr>哪些<wbr>类别。</li>
+</ul>
+
+<h2 id="ios-26">iOS 26 及<wbr>更早：<wbr>用 App 限额</h2>
+<p>自己<wbr>下载<wbr>的 App 没有<wbr>一键<wbr>屏蔽，<wbr>常用<wbr>的<wbr>办法<wbr>是<wbr>把<wbr>每天<wbr>的<wbr>限额<wbr>设到<wbr>最短：</p>
+<ol class="steps">
+  <li>打开 <span class="path">设置 → 屏幕<wbr>时间 → App限额</span>，<wbr>点<strong>添加限额</strong>。</li>
+  <li>选<wbr>一<wbr>整<wbr>个<wbr>类别，<wbr>或者<wbr>展开<wbr>类别，<wbr>只勾<wbr>选<wbr>一个 App。</li>
+  <li>设定<wbr>每天<wbr>能<wbr>用<wbr>的<wbr>时间，<wbr>最短 1 分钟。<wbr>周末<wbr>想<wbr>放宽<wbr>一些，<wbr>可以<wbr>用<strong>自定义<wbr>每日<wbr>时<wbr>长</strong>。</li>
+</ol>
+<p>晚上<wbr>或<wbr>上课<wbr>时<wbr>不想<wbr>用<wbr>手机，<wbr>可以<wbr>设置<strong>停用<wbr>时间</strong>。<wbr>Safari 浏览器、<wbr>相机<wbr>这<wbr>类系统<wbr>自带<wbr>的 A<wbr>pp，<wbr>可以<wbr>在 <span class="path">屏幕<wbr>时间 → 内容<wbr>与<wbr>隐私限制 → 允许<wbr>的<wbr>Ap<wbr>p<wbr>与<wbr>功能</span> 里<wbr>关掉，<wbr>图<wbr>标会<wbr>从<wbr>主屏幕上<wbr>消失，<wbr>重新<wbr>打开<wbr>就会<wbr>回来。</p>
+
+<h2 id="focus-mode">打开<wbr>专注模式，<wbr>能屏蔽 App 吗？</h2>
+<p>不能。<wbr>iPhone 的<wbr>“专注模式”<wbr>管<wbr>的<wbr>是<wbr>通知，<wbr>消息<wbr>不弹<wbr>了，<wbr>但抖音<wbr>还是<wbr>一点<wbr>就开。<wbr>想让 App 真的<wbr>打不开，<wbr>只能<wbr>靠<wbr>“屏幕<wbr>时间”。<wbr>App Store 里<wbr>的<wbr>屏蔽类 App 也<wbr>都是<wbr>用<wbr>它<wbr>实现<wbr>的，<wbr>We<wbr>Focus 也是。</p>
+
+<h2 id="ignore-limit">为什么<wbr>设<wbr>了<wbr>限额，<wbr>还是<wbr>管不住<wbr>自己</h2>
+<p>因为<wbr>太容易<wbr>放行<wbr>了。<wbr>没有<wbr>设<wbr>“屏幕<wbr>时间”<wbr>密码<wbr>的<wbr>话，<wbr>时间<wbr>用<wbr>完后，<wbr>屏幕上<wbr>就<wbr>有<wbr>一个<strong>忽略限<wbr>额</strong>，<wbr>点<wbr>一下<wbr>又<wbr>能<wbr>接着<wbr>刷。<wbr>偏偏<wbr>那<wbr>正是<wbr>最<wbr>不<wbr>想<wbr>停<wbr>的<wbr>时候。</p>
+<p>可以<wbr>在<strong>锁定<wbr>屏幕<wbr>时间<wbr>设置</strong>里<wbr>设<wbr>一个<wbr>密码。<wbr>iOS 26 及<wbr>更早<wbr>的<wbr>系统，<wbr>还要<wbr>在<wbr>限额<wbr>里<wbr>打开<strong>达到<wbr>限额<wbr>时<wbr>阻止<wbr>使用</strong>。<wbr>密码<wbr>最好<wbr>请<wbr>家人<wbr>或<wbr>信<wbr>得<wbr>过<wbr>的<wbr>朋友<wbr>来设，<wbr>别让<wbr>自己<wbr>知道。<wbr>麻烦<wbr>的<wbr>是，<wbr>以后<wbr>每次<wbr>想<wbr>改设置，<wbr>都<wbr>得<wbr>找<wbr>对<wbr>方<wbr>帮忙。</p>
+
+<h2 id="wefocus">只想<wbr>屏蔽<wbr>几个<wbr>小时：<wbr>用 WeFocus</h2>
+<p>WeFocus 是<wbr>我<wbr>开发<wbr>的，<wbr>专<wbr>门<wbr>用<wbr>来<wbr>应付<wbr>“接下来<wbr>两小时<wbr>别<wbr>让<wbr>我<wbr>刷手机”<wbr>这种<wbr>情况。<wbr>选好<wbr>要<wbr>屏蔽<wbr>的 A<wbr>pp、<wbr>类别<wbr>或<wbr>网站，<wbr>定个<wbr>时长，<wbr>15 分钟<wbr>到 8 小时<wbr>都<wbr>行，<wbr>马上<wbr>就能<wbr>开始。<wbr>平时<wbr>也<wbr>用<wbr>网页<wbr>版刷<wbr>的<wbr>话，<wbr>记得<wbr>把<wbr>网站<wbr>一起<wbr>选上。</p>
+
+<h3 id="break">中<wbr>途只<wbr>开<wbr>微信，<wbr>休息 5 分钟</h3>
+<p>比如<wbr>打算学 45 分钟，<wbr>中间<wbr>得<wbr>回几<wbr>条<wbr>微信。<wbr>开始<wbr>前<wbr>先<wbr>安排<wbr>一次<wbr>休息，<wbr>定好<wbr>什么<wbr>时候<wbr>休息，<wbr>时长选 2、<wbr>5、<wbr>10 或 15 分钟，<wbr>再勾<wbr>上<wbr>微信。<wbr>到<wbr>时间<wbr>只有<wbr>微信<wbr>能<wbr>打开，<wbr>抖音<wbr>和<wbr>小<wbr>红书<wbr>照样<wbr>打不开。<wbr>休息<wbr>一<wbr>结束，<wbr>微信<wbr>自动<wbr>重新<wbr>屏蔽，<wbr>专注计时<wbr>一直<wbr>在<wbr>走。</p>
+<p>免费<wbr>版<wbr>每次<wbr>专注<wbr>可以<wbr>安排<wbr>一次，<wbr>Pro 最多<wbr>三次。</p>
+
+<h3 id="strict">让<wbr>自己<wbr>没<wbr>那么<wbr>容易<wbr>提前<wbr>结束</h3>
+<p>趁<wbr>还没<wbr>开始、<wbr>头脑<wbr>清醒<wbr>的<wbr>时候，<wbr>先选好<wbr>提前<wbr>结束<wbr>要<wbr>过哪<wbr>一关。<wbr>免费<wbr>版<wbr>有<wbr>两种：<wbr>随时<wbr>可停，<wbr>或者<wbr>等待 60 秒。<wbr>Pro 还有<wbr>这些：</p>
+<ul class="tight">
+  <li>跟着<wbr>节奏呼吸 1 分钟</li>
+  <li>抄写<wbr>一句话</li>
+  <li>解三道<wbr>算术题</li>
+  <li>长按 10 秒</li>
+  <li>写下为什么<wbr>想<wbr>结束</li>
+  <li>扫描<wbr>打印<wbr>出来<wbr>的<wbr>钥匙，<wbr>可以<wbr>把<wbr>它<wbr>放在<wbr>别<wbr>的<wbr>房间</li>
+</ul>
+<p>还不<wbr>放心，<wbr>就选 Pro 里<wbr>的<strong>严格屏蔽</strong>：<wbr>时间<wbr>不到，<wbr>不能<wbr>提前<wbr>结束。<wbr>事先<wbr>安<wbr>排好<wbr>的<wbr>休息<wbr>不受<wbr>影响。</p>
+
+<h3 id="schedule">按<wbr>时段<wbr>屏蔽，<wbr>或<wbr>限制<wbr>每天<wbr>用<wbr>多久</h3>
+<p>天天<wbr>都<wbr>要<wbr>屏蔽<wbr>的<wbr>时段，<wbr>设成<wbr>规则<wbr>就<wbr>不用<wbr>总惦记。<wbr>规则<wbr>有<wbr>三种：</p>
+<ul class="tight">
+  <li><strong>定<wbr>时<wbr>计划：</strong>选好<wbr>星期<wbr>几<wbr>和<wbr>几点<wbr>到<wbr>几点，<wbr>比如<wbr>工作<wbr>日<wbr>上班<wbr>时间。<wbr>睡前<wbr>那段，<wbr>拖动<wbr>“就寝<wbr>时间”<wbr>的<wbr>表盘<wbr>就能<wbr>设好。</li>
+  <li><strong>每<wbr>日<wbr>限额：</strong>几个 App 共用<wbr>一份<wbr>时间，<wbr>比如抖音、<wbr>小红书<wbr>和 B站<wbr>一共 30 分钟。<wbr>用完<wbr>以后，<wbr>一直<wbr>屏蔽到<wbr>零点。</li>
+  <li><strong>次<wbr>数限制：</strong>规定<wbr>一个 App 每天能<wbr>打开<wbr>几次、<wbr>每次<wbr>能<wbr>用<wbr>多久。<wbr>适合<wbr>总忍不住<wbr>点<wbr>开微博<wbr>看<wbr>一眼<wbr>的<wbr>人。</li>
+</ul>
+<p>免费<wbr>版<wbr>每种<wbr>能<wbr>设<wbr>一条，<wbr>Pro 总共最多 12 条。</p>
+
+<h3 id="together">和<wbr>同学、<wbr>同事<wbr>一起<wbr>专注</h3>
+<p>一个<wbr>人<wbr>坐<wbr>不住，<wbr>就<wbr>叫<wbr>上<wbr>别人。<wbr>“一起<wbr>专注”<wbr>最多<wbr>六<wbr>个人<wbr>共用<wbr>一个<wbr>计时器，<wbr>发个<wbr>链接<wbr>或<wbr>亮出<wbr>二维<wbr>码<wbr>就能<wbr>加入，<wbr>不用<wbr>注册<wbr>账号。<wbr>每个<wbr>人<wbr>在<wbr>自己<wbr>的<wbr>手机<wbr>上<wbr>选要<wbr>屏蔽<wbr>的 A<wbr>pp，<wbr>互不<wbr>影响。<wbr>有人<wbr>来<wbr>晚<wbr>了<wbr>也<wbr>没<wbr>关系，<wbr>只要<wbr>还剩至少 15 分钟，<wbr>就能<wbr>加<wbr>进来。</p>
+
+<aside class="cta" aria-label="下载 WeFocus">
+  <img src="../../assets/icon-96.png" width="64" height="64" alt="" class="cta-icon">
+  <div class="cta-body">
+    <p class="cta-title">这<wbr>两个<wbr>小时，<wbr>先<wbr>不刷手机</p>
+    <p class="cta-text">选好 App、<wbr>时长<wbr>和<wbr>休息，<wbr>点<wbr>开始<wbr>就行。<wbr>免费<wbr>下载，<wbr>没有<wbr>广告，<wbr>不用<wbr>注册<wbr>账号。</p>
+    <p class="rating"><span class="stars" style="--fill:94%" aria-hidden="true">★★★★★</span> App Store <strong>4.7</strong> 分 · <span style="white-space:nowrap">24 个<wbr>评分</span></p>
+  </div>
+  <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-zh-hans-g-iphone-app-block&amp;mt=8"><img src="../../assets/app-store-badge-zh-Hans.svg" width="150" height="50" alt="在 App Store 下载"></a>
+</aside>
+
+<h2 id="faq">大家<wbr>常问<wbr>的</h2>
+<details><summary>不卸载抖音，<wbr>怎么<wbr>让它<wbr>几个<wbr>小时<wbr>打不开？</summary><p>只屏蔽<wbr>这<wbr>一次，<wbr>可以<wbr>用 WeFocus 这类<wbr>带计时<wbr>的 A<wbr>pp，<wbr>选<wbr>中<wbr>抖音，<wbr>定好<wbr>时<wbr>长<wbr>就<wbr>开始。<wbr>如果<wbr>每天<wbr>都是<wbr>同<wbr>一个<wbr>时段，<wbr>用 iOS 27 的<wbr>“屏幕<wbr>时间<wbr>安排”<wbr>或<wbr>更早系<wbr>统里<wbr>的<wbr>“停用<wbr>时间”<wbr>也行。</p></details>
+<details><summary>用面容 ID 锁 App，<wbr>和<wbr>屏蔽 App 有<wbr>什么<wbr>区别？</summary><p>锁 App 防<wbr>的<wbr>是<wbr>别人，<wbr>屏蔽 App 防<wbr>的<wbr>是<wbr>自己。<wbr>在<wbr>主屏<wbr>幕上<wbr>按住 App 图标，<wbr>选<wbr>“需要面容 ID”，<wbr>别人<wbr>拿到<wbr>你<wbr>的<wbr>手机<wbr>也<wbr>打不开<wbr>它，<wbr>但<wbr>你<wbr>自己<wbr>看<wbr>一眼<wbr>屏幕<wbr>就<wbr>解锁<wbr>了。<wbr>We<wbr>Focus 不做面容 ID 锁，<wbr>它<wbr>做<wbr>的<wbr>是<wbr>在<wbr>你<wbr>选定<wbr>的<wbr>时间<wbr>里，<wbr>让<wbr>你<wbr>自己<wbr>也<wbr>打不开。</p></details>
+<details><summary>有<wbr>没有<wbr>免费<wbr>的<wbr>戒手<wbr>机 App？</summary><p>有，<wbr>而且<wbr>可以<wbr>先<wbr>不下载。<wbr>iPhone 自带<wbr>的<wbr>“屏幕<wbr>时间”<wbr>就是<wbr>免费<wbr>的，<wbr>适合<wbr>固定<wbr>的<wbr>每日<wbr>时<wbr>长<wbr>和<wbr>时段。<wbr>想随时<wbr>开始<wbr>屏蔽<wbr>几个<wbr>小时，<wbr>We<wbr>Focus 的<wbr>免费<wbr>版<wbr>不限<wbr>专注次数，<wbr>也<wbr>没有<wbr>广告。</p></details>
+<details><summary>能<wbr>不能<wbr>只屏<wbr>蔽视<wbr>频号，<wbr>微信<wbr>照常<wbr>用？</summary><p>用<wbr>“屏幕<wbr>时间”<wbr>做不到，<wbr>它<wbr>只能<wbr>屏蔽<wbr>整个 App，<wbr>管不了 App 里<wbr>的<wbr>某<wbr>一个<wbr>功能。<wbr>We<wbr>Focus 用<wbr>的<wbr>是<wbr>同<wbr>一套<wbr>机制，<wbr>所以<wbr>也<wbr>不行。<wbr>折中<wbr>的<wbr>办法<wbr>是<wbr>平时<wbr>屏蔽<wbr>微信，<wbr>只<wbr>在<wbr>安排<wbr>好<wbr>的<wbr>休息<wbr>时间<wbr>里<wbr>打开。</p></details>
+<details><summary>明<wbr>明<wbr>设<wbr>了<wbr>限额，<wbr>为什么 App 还能<wbr>打开？</summary><p>多<wbr>半<wbr>是<wbr>之前<wbr>点过<wbr>“忽略限<wbr>额”。<wbr>另外<wbr>看看<wbr>这个 App 是<wbr>不是<wbr>在<wbr>“始终<wbr>允许”<wbr>里，<wbr>还有<wbr>限额<wbr>是<wbr>不是<wbr>只设<wbr>了<wbr>某<wbr>几天。</p></details>
+
+<h2 id="sources">参考资料</h2>
+<ul class="tight">
+  <li>Apple 支持：<a href="https://support.apple.com/zh-cn/guide/iphone/iphb0c7313c9/ios">设定<wbr>时间<wbr>安排<wbr>和<wbr>时间<wbr>额度</a></li>
+  <li>Apple 支持：<a href="https://support.apple.com/zh-cn/guide/iphone/iphbfa595995/ios">在 iPhone 上为<wbr>你<wbr>自己<wbr>设置<wbr>“屏幕<wbr>时间”</a></li>
+  <li>Apple 支持：<a href="https://support.apple.com/zh-cn/guide/iphone/iphd6288a67f/ios">在 iPhone 上设置<wbr>专注模式</a></li>
+  <li>Apple 支持：<a href="https://support.apple.com/zh-cn/guide/iphone/iph00f208d05/ios">在 iPhone 上<wbr>锁定<wbr>或<wbr>隐藏 App</a></li>
+  <li>文<wbr>中<wbr>的<wbr>菜单<wbr>名称于 2026 年 12 月 28 日<wbr>在 iOS 27.2 上<wbr>核对，<wbr>旧<wbr>版菜<wbr>单取自 iOS 26.5。</li>
+</ul>
+
+    <aside class="cta" aria-label="下载 WeFocus">
+  <img src="../../assets/icon-96.png" width="64" height="64" alt="" class="cta-icon">
+  <div class="cta-body">
+    <p class="cta-title">用 WeFocus 屏蔽</p>
+    <p class="cta-text">免费<wbr>下载，<wbr>不用<wbr>注册<wbr>账号。<wbr>你<wbr>选<wbr>了<wbr>哪些 App、<wbr>用<wbr>了<wbr>多久，<wbr>都<wbr>只<wbr>留<wbr>在<wbr>自己<wbr>的 iPhone 上。</p>
+    <p class="rating"><span class="stars" style="--fill:94%" aria-hidden="true">★★★★★</span> App Store <strong>4.7</strong> 分 · <span style="white-space:nowrap">24 个<wbr>评分</span></p>
+  </div>
+  <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-zh-hans-g-iphone-app-block&amp;mt=8"><img src="../../assets/app-store-badge-zh-Hans.svg" width="150" height="50" alt="在 App Store 下载"></a>
+</aside>
+    <section class="facts" aria-labelledby="facts-h">
+  <h2 id="facts-h">关于 WeFocus</h2>
+  <p>WeFocus 是 Mohamed Elatabany 为 iPhone 和 iPad 开发<wbr>的 A<wbr>pp，<wbr>用来<wbr>屏蔽<wbr>让人<wbr>分心<wbr>的 App 和<wbr>网站，<wbr>需要 iOS 17 或<wbr>更高<wbr>版本。<wbr>它<wbr>基于 Apple 的<wbr>“屏幕<wbr>时间”，<wbr>可以<wbr>开始<wbr>一次 15 分钟<wbr>到 8 小时<wbr>的<wbr>专注，<wbr>也<wbr>可以<wbr>设置定<wbr>时<wbr>计划、<wbr>多个 App 共用<wbr>的<wbr>每日<wbr>限额，<wbr>以及<wbr>每天能<wbr>打开<wbr>几次<wbr>的<wbr>次<wbr>数<wbr>限制。<wbr>计划<wbr>休息<wbr>时，<wbr>可以<wbr>只开<wbr>放<wbr>一个 App，<wbr>也<wbr>可以<wbr>开<wbr>放<wbr>本<wbr>次<wbr>屏蔽<wbr>的<wbr>全部 App，<wbr>或者<wbr>什么<wbr>都<wbr>不开放、<wbr>单纯歇<wbr>一会儿。<wbr>“一起<wbr>专注”<wbr>最多<wbr>六人<wbr>共用<wbr>一个<wbr>计时器。<wbr>你<wbr>选<wbr>了<wbr>哪些 App、<wbr>用<wbr>了<wbr>多久，<wbr>都<wbr>只<wbr>留<wbr>在<wbr>自己<wbr>的<wbr>设备<wbr>上。<wbr>We<wbr>Focus 免费<wbr>下载，<wbr>没有<wbr>广告，<wbr>也不<wbr>用<wbr>注册<wbr>账号。<wbr>Pro 可以<wbr>按月、<wbr>按年<wbr>订阅，<wbr>也<wbr>可以<wbr>一次<wbr>性<wbr>买断。</p>
+</section>
+    <p class="correction">发现<wbr>哪<wbr>里<wbr>过时<wbr>或<wbr>写错<wbr>了？<a href="../../support.html">告诉<wbr>我</a>，<wbr>我<wbr>来<wbr>改。</p>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cta">
+      <img src="../../assets/icon-96.png" width="48" height="48" alt="">
+      <p><strong>WeFocus</strong>，<wbr>用于 iPhone 和 iPad</p>
+      <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-zh-hans-g-iphone-app-block&amp;mt=8"><img src="../../assets/app-store-badge-zh-Hans.svg" width="135" height="45" alt="在 App Store 下载"></a>
+    </div>
+    <nav class="footer-links" aria-label="页脚"><a href="../../zh-hans/">首页</a><a href="../../zh-hans/guides/iphone-app-block.html">屏蔽教程</a><a href="../../about.html" hreflang="en">关于</a><a href="../../support.html" hreflang="en">支持</a><a href="../../privacy.html" hreflang="en">隐私政策</a><a href="../../terms.html" hreflang="en">使用<wbr>条款</a></nav>
+    <p class="fine">© 2026 Mohamed Elatabany。<wbr>Apple、<wbr>Apple 标志、<wbr>iPhone 和 iPad 是 Apple Inc. 在<wbr>美国<wbr>及<wbr>其他<wbr>国家<wbr>和<wbr>地<wbr>区<wbr>注册<wbr>的<wbr>商标。<wbr>App Store 是 Apple Inc. 的<wbr>服务<wbr>标记。</p>
+  </div>
+</footer>
+<div class="app-bar" data-app-bar hidden>
+  <img class="app-bar-icon" src="../../assets/icon-96.png" width="40" height="40" alt="">
+  <p class="app-bar-text"><strong>WeFocus</strong><span><span class="stars" aria-hidden="true">★</span> 4.7<wbr>（24 个<wbr>评分）</span></p>
+  <a class="badge-link" href="https://apps.apple.com/app/apple-store/id6748588045?pt=127826363&amp;ct=web-zh-hans-g-iphone-app-block-bar&amp;mt=8"><img src="../../assets/app-store-badge-zh-Hans.svg" width="120" height="40" alt="在 App Store 下载 WeFocus"></a>
+</div>
+</body>
+</html>
