@@ -85,8 +85,8 @@
 <main id="main" class="wrap page page">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Privacy policy</span></nav>
   <h1>Privacy policy</h1>
-  <p class="lead">The short version: no account, no ads, no tracking. What you block and how you use your phone stays on your device.</p>
-  <p><strong>Last updated:</strong> December 28, 2026. This policy covers the WeFocus app for iPhone and iPad (“WeFocus: Distraction Blocker” on the App Store), the WeFocus app for Android (“WeFocus: Distraction Blocker” on Google Play) and this website, all by Mohamed Elatabany.</p>
+  <p class="lead">No account, ads or tracking. WeFocus keeps your app choices and usage on your device. If you use Focus Together, the group shares a timer and participation status.</p>
+  <p><strong>Last updated:</strong> January 1, 2027. This policy covers the WeFocus app for iPhone and iPad (“WeFocus: Distraction Blocker” on the App Store), the WeFocus app for Android (“WeFocus: Distraction Blocker” on Google Play) and this website, all by Mohamed Elatabany.</p>
 <p>WeFocus helps you manage distractions and focus for a time you choose. On iPhone and iPad it uses Apple’s Screen Time on your device; on Android it uses the Android permissions described below. Both use RevenueCat to manage optional WeFocus Pro purchases.</p>
 
 <h2 id="screen-time">On iPhone and iPad: Screen Time and focus data</h2>
@@ -94,24 +94,27 @@
 <p>The Usage tab displays app and category usage in a separate extension through Apple’s Screen Time framework. These reports are processed on your device. WeFocus does not upload your Screen Time selections or usage reports.</p>
 <p>Your focus blocks, breaks, modes, schedules, daily limits, daily goal, history and Library reading progress are stored on your device. WeFocus widgets and Live Activities display focus information from your device. If you allow notifications, the app schedules reminders locally. You can manage permissions in your device settings. Deleting WeFocus removes the data in the app’s storage. A printed key’s verification record can remain in the device’s Keychain.</p>
 
-<h2 id="printed-key">Printed keys on iPhone and iPad</h2>
-<p>If you choose Scan your key, WeFocus asks for camera access to read a QR code. It checks the code on your device without saving or uploading camera images. The app keeps a verification value in the device’s Keychain. It does not sync that value to your other devices. If you save or print a copy, keep it private.</p>
+<h2 id="printed-key">Printed keys</h2>
+<p>When you scan a printed key, WeFocus checks the QR code on your device. It doesn’t save or upload camera images. Keep your printout and any saved PDF private.</p>
+<p>On iPhone and iPad, WeFocus stores a verification value in the device’s Keychain. It doesn’t sync that value to other devices.</p>
+<p>On Android, WeFocus keeps verification values for your current key and any replacement you’re setting up, along with the time you can recover access. It stores these in private app storage and excludes them from Android backup and device transfer. If you print the key or save a PDF, Android’s print service handles the page.</p>
 <p>Scanning the printout with the system Camera app opens a help page. The code follows the # in the link and is not sent to the web server. Avoid sharing the full address.</p>
 
-<h2 id="together">Focus Together on iPhone and iPad</h2>
-<p>Only if you create or open an invitation, WeFocus connects to our group service on Cloudflare. A temporary room holds the finish time, random session keys and whether each participant joined or left early. Anyone with the invitation link can see the time and group status by symbol. Share it only with people you trust. Leaving early does not stop other people’s timers. Status may be delayed or missing if a phone is offline.</p>
-<p>Rooms expire at the finish time and are scheduled for deletion then. We do not request names, upload contacts, share Screen Time selections or keep a group history on the server. Your device stores a session key to reconnect. Cloudflare processes network information such as your IP address to deliver and protect the service.</p>
+<h2 id="together">Focus Together</h2>
+<p>When you create or open an invitation on iPhone, iPad or Android, WeFocus connects to our group service on Cloudflare. A temporary room holds the finish time, random session keys, participant symbols and whether each person joined or left early. Anyone with the link can see the timer and group status by symbol. Share the link only with people you trust. Leaving early does not stop other people’s timers. Status may be delayed or missing if a phone is offline.</p>
+<p>Your device keeps a session key so you can reconnect. On Android, the session key and group status are excluded from backup and device transfer. Rooms expire at the finish time and are scheduled for deletion then. WeFocus doesn’t ask for names, upload contacts, share your blocked apps or usage, or keep a group history on the server. Cloudflare processes network information such as your IP address to deliver and protect the service.</p>
 
 <h2 id="android">On Android</h2>
-<p>The Android app asks for these permissions, each explained in the app before Android’s own settings page opens:</p>
+<p>WeFocus explains each permission before asking for access.</p>
 <ul>
+<li><strong>Camera</strong> is optional. WeFocus asks for access when you choose to scan a printed key or group invitation. It reads the QR code on your device without saving or uploading camera images.</li>
 <li><strong>Usage access</strong>, to know which app is on screen so it can block only the apps you chose, and to count today’s time for your daily limits and the Usage tab.</li>
 <li><strong>Display over other apps</strong>, to cover a blocked app with the block screen. WeFocus draws nothing else over your apps.</li>
 <li><strong>Notifications</strong>, for the notification that shows what is blocked and until when, and for the notice when a block ends.</li>
 <li><strong>Alarms &amp; reminders</strong>, so schedules start and end on time.</li>
 </ul>
-<p>To let you choose apps, WeFocus reads the list of apps on your phone that you can open from the home screen, with their names and icons. Your app choices, your usage data, your focus blocks, breaks, modes, schedules, daily limits, daily goal, history and Library reading progress are processed and stored on your phone only. WeFocus does not upload them, and it uses no accessibility service and no VPN.</p>
-<p>If Android backup is turned on for your Google Account, Android may include WeFocus’s settings and history in your device backup, so they come back on a new phone. Android manages that backup; WeFocus can’t read it. Uninstalling WeFocus removes its data from your phone.</p>
+<p>To let you choose apps, WeFocus reads the names and icons of apps you can open from your home screen. It keeps your selections, usage, focus blocks, breaks, modes, schedules, daily limits, open limits, passes, daily goal, history and Library progress on your device. When you use Focus Together, the group service receives the session details described above. WeFocus uses no accessibility service or VPN.</p>
+<p>If you enable Android backup, your settings and history, including limits and passes, can be restored on a new phone. Android manages the backup. WeFocus can’t read it. Uninstalling WeFocus removes its app data from your phone.</p>
 
 <h2 id="purchases">Purchases</h2>
 <p>Apple (on iPhone and iPad) or Google Play (on Android) processes payments for WeFocus Pro. WeFocus uses RevenueCat to validate purchases, check subscription status and restore access. RevenueCat receives a randomly generated app user ID, App Store or Google Play purchase information and technical information used to provide its service. WeFocus uses the purchase status to unlock Pro. See <a href="https://www.revenuecat.com/privacy">RevenueCat’s privacy policy</a>.</p>
@@ -121,7 +124,7 @@
 <p>This site has no cookies, analytics or trackers. It is hosted on GitHub Pages, which may log IP addresses for security, as described in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. App Store links carry a page name so App Store Connect can count downloads per page, without identifying you.</p>
 
 <h2 id="support">Support and privacy requests</h2>
-<p>If you email support, your email address and any details you choose to include are used to respond. Contact <a href="mailto:atabany.apps@gmail.com">atabany.apps@gmail.com</a> with privacy questions or requests about information you provided.</p>
+<p>When you contact support from the app, you can edit the draft before sending. It includes the app version, language, device model, system version and Pro status, which may show as unknown. If you send the email, your email address and any details you choose to include are used to respond. Contact <a href="mailto:atabany.apps@gmail.com">atabany.apps@gmail.com</a> with privacy questions or requests about information you provided.</p>
 
 <h2 id="changes">Changes</h2>
 <p>Changes will be posted on this page with a new date above.</p>

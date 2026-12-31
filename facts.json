@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "name": "WeFocus",
   "appStoreName": {
     "en": "WeFocus: App & Website Blocker",
@@ -1399,7 +1399,7 @@
     {
       "url": "https://wefocusapp.com/privacy.html",
       "title": "WeFocus Privacy Policy",
-      "updated": "2026-12-14"
+      "updated": "2027-01-01"
     },
     {
       "url": "https://wefocusapp.com/pt-br/guides/bloquear-aplicativos-iphone.html",
