@@ -8655,7 +8655,7 @@ If you enable Android backup, your settings and history, including limits and pa
 
 ## Purchases
 
-Apple (on iPhone and iPad) or Google Play (on Android) processes payments for WeFocus Pro. WeFocus uses RevenueCat to validate purchases, check subscription status and restore access. RevenueCat receives a randomly generated app user ID, App Store or Google Play purchase information and technical information used to provide its service. WeFocus uses the purchase status to unlock Pro. See RevenueCat’s privacy policy.
+Apple (on iPhone and iPad) or Google Play (on Android) processes payments for WeFocus Pro. WeFocus uses RevenueCat to validate purchases, check subscription status and restore access. RevenueCat receives a randomly generated app user ID, App Store or Google Play purchase information and technical information used to provide its service. It also uses your IP address to work out which country you are in, for purchase statistics. It doesn’t receive your precise location. WeFocus uses the purchase status to unlock Pro. See RevenueCat’s privacy policy.
 
 WeFocus does not use your information for advertising or cross-app tracking. Using WeFocus does not require creating an account.
 
